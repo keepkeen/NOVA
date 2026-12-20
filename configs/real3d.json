@@ -1,0 +1,22 @@
+{
+  "dataset": "Real3D-AD",
+  "training_categories_file": "configs/splits/real3d.json",
+  "evaluation_categories_file": "configs/splits/real3d.json",
+  "points": 16384,
+  "pairs_per_category": 32,
+  "evidence_epochs": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "evidence_seeds": [
+    20260915,
+    20260916,
+    20260917
+  ],
+  "normal_frozen": true,
+  "score_output": "scoring",
+  "point_rule": "k16_twohop_mean_z; softplus of the scoring response only",
+  "object_rule": "point_k16_max",
+  "manifest_only": "Scientific contract, not an executable end-to-end pipeline config."
+}

@@ -1,0 +1,576 @@
+{
+  "scope": "archived project source closure; new public wrapper files are separately versioned",
+  "files": [
+    {
+      "file": "src/core/phase1/__init__.py",
+      "original_sha256": "2a7fd76697b4f13b400fbfe08c18d269485814341f507168b5c12893255401ff",
+      "release_sha256": "2a7fd76697b4f13b400fbfe08c18d269485814341f507168b5c12893255401ff",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase1/normal_residual_chart.py",
+      "original_sha256": "a273d0d4875cad238dd7e842a1bc9d2fd719e930abdcb3f45d7e6aa53612e04f",
+      "release_sha256": "a273d0d4875cad238dd7e842a1bc9d2fd719e930abdcb3f45d7e6aa53612e04f",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase1/normal_residual_chart_v2.py",
+      "original_sha256": "c716f086047dca17c3d3c11f226c19b791ada11835affce23979cf17ef06d279",
+      "release_sha256": "f59f93b8760f55ac7796cfc6ead4559087c49a190c3eff8a85e855e1702187dc",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "c716f086047dca17c3d3c11f226c19b791ada11835affce23979cf17ef06d279"
+    },
+    {
+      "file": "src/core/phase1/normal_residual_chart_v3.py",
+      "original_sha256": "437896a17aea73ca53df90b9cbd0ef75494cb02204a15cc8b958b01a2867e14f",
+      "release_sha256": "6e0d021d67daf7b49b8f6e3e4d9c015edc3d3b99b3878fa742e6a7d8a0ab460e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "437896a17aea73ca53df90b9cbd0ef75494cb02204a15cc8b958b01a2867e14f"
+    },
+    {
+      "file": "src/core/phase2/__init__.py",
+      "original_sha256": "8ddb4826f345ce14c2179330e60e4b216f19d76cb60c5c55f9a64d5112bf0a38",
+      "release_sha256": "8ddb4826f345ce14c2179330e60e4b216f19d76cb60c5c55f9a64d5112bf0a38",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase2/conditional_style_flow.py",
+      "original_sha256": "3f1280b4e5f6fc8ae9ea80141b9ac61fe51c1f3639c07822bda52e68a0841790",
+      "release_sha256": "3f1280b4e5f6fc8ae9ea80141b9ac61fe51c1f3639c07822bda52e68a0841790",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase5_ad/__init__.py",
+      "original_sha256": "bd4f88adfd35fb80e7c91ec027aa47444b11972f71b5c940981cfb22ef3d3a64",
+      "release_sha256": "81a7020f45da766cadb25f233a2fbba76c9b79467e3479a39d1cfdb00445530f",
+      "change": "remove eager imports of unrelated historical baselines from package initializer"
+    },
+    {
+      "file": "src/core/phase5_ad/anomaly_evidence_branch.py",
+      "original_sha256": "f3e30fb1ae68aa0e15a3ae73153e93434411bc99a0cde9cd4f9ec256a4e36b6d",
+      "release_sha256": "c03abcb35d62eab886689d34137dec5339e1f2c821cdf7e9898dc9e392e11789",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "f3e30fb1ae68aa0e15a3ae73153e93434411bc99a0cde9cd4f9ec256a4e36b6d"
+    },
+    {
+      "file": "src/core/phase5_ad/dataset.py",
+      "original_sha256": "6f1ed1e737249af59453722bad5c9d0bbec46add4029399e4b09c657824c469a",
+      "release_sha256": "b5d52f005fb41007d754b40cc2f2814d68e35be41f19a07a4b6506defcde0639",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6c3fd7376bf5cf98168fef105e2d0441253907ef64dc218dad44db6acebbd98b"
+    },
+    {
+      "file": "src/core/phase5_ad/e3_lco_conditional_tail.py",
+      "original_sha256": "026db047dff8a63be20d512a70c79fa09f8e427b2e38bb1ba8761e5249c1f807",
+      "release_sha256": "026db047dff8a63be20d512a70c79fa09f8e427b2e38bb1ba8761e5249c1f807",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase5_ad/e3_lco_reference_shape_covariance_field.py",
+      "original_sha256": "95a185c78f1ebd81f21a99d7fb0f8dbeeccb184b6daff61fb06b6f3b49fd8da6",
+      "release_sha256": "1288374c08f259bdc7d31b06615d69fb809969975ee733b2fc26f38bfdf41bcb",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "95a185c78f1ebd81f21a99d7fb0f8dbeeccb184b6daff61fb06b6f3b49fd8da6"
+    },
+    {
+      "file": "src/core/phase5_ad/e3_lco_spatial_conditional_tail.py",
+      "original_sha256": "da3fab02d7a3479b5a844c85c01be50515ff458102c7b1838fd8ef41c9692b94",
+      "release_sha256": "9ce4ffeed055822da262f700d864c4608a86f62dd0a24f49ed41d060dbfd7ecb",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "da3fab02d7a3479b5a844c85c01be50515ff458102c7b1838fd8ef41c9692b94"
+    },
+    {
+      "file": "src/core/phase5_ad/e3_leave_center_out_covariance_field.py",
+      "original_sha256": "6d15cbefdc4cfcb41e2007f1ad87f5a07832d87d648b3e7ed9a9579f9004435c",
+      "release_sha256": "39e3d3da3ad0f819b7058d7a39f87a525acebacb649daad6f36fe034e2cafdf4",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6d15cbefdc4cfcb41e2007f1ad87f5a07832d87d648b3e7ed9a9579f9004435c"
+    },
+    {
+      "file": "src/core/phase5_ad/e3_reference_mixture_normality_field.py",
+      "original_sha256": "4a2182d640496ffa574518b7d95a6fa43419d265e3e1bcefca1cc3dd67022279",
+      "release_sha256": "86b9a9622e172d61043a4fa76f875b726fc95d544bb58122a02805f32eb9beee",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "4a2182d640496ffa574518b7d95a6fa43419d265e3e1bcefca1cc3dd67022279"
+    },
+    {
+      "file": "src/core/phase5_ad/f13_all12_exact_quota.py",
+      "original_sha256": "af0d52334e459171c90dd1096636413c718e9c8775aaff0a65b948af38b1e76a",
+      "release_sha256": "681f4da8784092a9939c15b27255b22ddb4bacb70e0fffcc712432db71eecaff",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "af0d52334e459171c90dd1096636413c718e9c8775aaff0a65b948af38b1e76a"
+    },
+    {
+      "file": "src/core/phase5_ad/f3_task_utility.py",
+      "original_sha256": "08b6a069b1ed9be5ad49f3ee9dcfcc5736efc32ce9f10542eef12d267c08a075",
+      "release_sha256": "676aecdef46ed597a77374dfca49a1744eafe6d65237f071449d44dd89d9cfa1",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "08b6a069b1ed9be5ad49f3ee9dcfcc5736efc32ce9f10542eef12d267c08a075"
+    },
+    {
+      "file": "src/core/phase5_ad/flow_canonical_offset_repair.py",
+      "original_sha256": "6674be7b5e93e7229254d5320593abb3dac3aef57c796267890a6483a30a9db2",
+      "release_sha256": "6ef317c075aa22159d832c4b82af79faf408d796be3b72463f3b81263240f0a0",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6674be7b5e93e7229254d5320593abb3dac3aef57c796267890a6483a30a9db2"
+    },
+    {
+      "file": "src/core/phase5_ad/frozen_fps_contract.py",
+      "original_sha256": "07bc1782a8bc7072faf4576a2739ba97fa1143fb86da44680cbfac430bdc0950",
+      "release_sha256": "28e2da72071e0e8aace2c20d174b530632c65cd21fedb591409bbd374b248742",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "07bc1782a8bc7072faf4576a2739ba97fa1143fb86da44680cbfac430bdc0950"
+    },
+    {
+      "file": "src/core/phase5_ad/io.py",
+      "original_sha256": "7e73061a321fb23c7e974c3c3c4a1e26754aaaff82f40835abaabcd9e5042e84",
+      "release_sha256": "92cc6d23b0878265dbdb0946929c1fd48e3129c8e784be3ff1d78d267be2c33d",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "3230bc7832a23d1209745c2452da1968fcd6a400c21bd989511827f90e3d7755"
+    },
+    {
+      "file": "src/core/phase5_ad/metrics.py",
+      "original_sha256": "2ce60d1ae77f04a316b73cef14bc2ebb830c24e32f4fcde671a8ecda7140cce1",
+      "release_sha256": "cfdba93bd64f57b11e5fbbaf1deddd056818d7102bf1c931e2c137ba24c21700",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "2ce60d1ae77f04a316b73cef14bc2ebb830c24e32f4fcde671a8ecda7140cce1"
+    },
+    {
+      "file": "src/core/phase5_ad/object_pooling_ablation.py",
+      "original_sha256": "81d65fb613884af8585e6941277e11f9aea35426a84dccab5ba7e88e8692a40a",
+      "release_sha256": "8124b7b78f9d1d8ef7c59f7d86331d27f1b1b8ebad5afae10a1ba495ce8ef38e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "81d65fb613884af8585e6941277e11f9aea35426a84dccab5ba7e88e8692a40a"
+    },
+    {
+      "file": "src/core/phase5_ad/paired_counterfactual_data_description.py",
+      "original_sha256": "cada92f2b550a52a210bf7a359edb74d8ed945bbf7ff564b05afa0f978c63fcb",
+      "release_sha256": "f615bd1752460d08eda5a9b4a0afb126dbcd9eb043abf0c578d453057500382a",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "cada92f2b550a52a210bf7a359edb74d8ed945bbf7ff564b05afa0f978c63fcb"
+    },
+    {
+      "file": "src/core/phase5_ad/physical_patch_repair.py",
+      "original_sha256": "ca7a447e0181cd46be9115769b60bb2ceeee01b7e67f6c045269751949c01ee7",
+      "release_sha256": "494ae57e36308e1e59f4cf99464cfbf27a0d7c168c5281db227966b61dd840e0",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "ca7a447e0181cd46be9115769b60bb2ceeee01b7e67f6c045269751949c01ee7"
+    },
+    {
+      "file": "src/core/phase5_ad/po3ad_norm_as.py",
+      "original_sha256": "b12a057558741a11a0c44e675a84c74e82ab979b7fa576cfa8f4231e64029dd7",
+      "release_sha256": "cd32414dfe85f97ae9133f60883960c5457e153e30cf382ed1cade37520aaf5c",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "b12a057558741a11a0c44e675a84c74e82ab979b7fa576cfa8f4231e64029dd7"
+    },
+    {
+      "file": "src/core/phase5_ad/protected_repair_head.py",
+      "original_sha256": "2f5b66fbb7c30dcdcb1f28903104d1c4a3d68ae4b67226f1f1de168fd1a05234",
+      "release_sha256": "2f5b66fbb7c30dcdcb1f28903104d1c4a3d68ae4b67226f1f1de168fd1a05234",
+      "change": "none"
+    },
+    {
+      "file": "src/core/phase5_ad/repro_archive_v1.py",
+      "original_sha256": "e23e4d8736cea7ee0526b674111d81052e738b7dbf240a384084300aa0aa1a2e",
+      "release_sha256": "1c35708260b323d4e425d29a00aaed5261d5405ce5bf2d8214fd6731898cb794",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "e23e4d8736cea7ee0526b674111d81052e738b7dbf240a384084300aa0aa1a2e"
+    },
+    {
+      "file": "src/core/phase5_ad/small_archive_pairs.py",
+      "original_sha256": "b80bcb3373c883062b45a2f63d2f4117df710ea5160d8128b2993f1f3239c40d",
+      "release_sha256": "94686669945b3c379bf01820e2c133d18b20c8e7e2a1b69ace4562f4e76ed1d9",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "b80bcb3373c883062b45a2f63d2f4117df710ea5160d8128b2993f1f3239c40d"
+    },
+    {
+      "file": "src/core/phase5_ad/topology_generator_b.py",
+      "original_sha256": "20da9958ba99d24c368b8f4869b1db93ff67afca6eba98d474a4ac2646ef0add",
+      "release_sha256": "72b74ac9fd3971cd20e6c76f66653896fabe6e9c59b04e3694e0c38e52c9d042",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "20da9958ba99d24c368b8f4869b1db93ff67afca6eba98d474a4ac2646ef0add"
+    },
+    {
+      "file": "src/entries/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "change": "none"
+    },
+    {
+      "file": "src/entries/analyze_real3d12_residual_support_identifiability.py",
+      "original_sha256": "e8976cb347a9ecf69f33e0aa69b0f4f16b2387517eaf7b81a6cca5722e848940",
+      "release_sha256": "6a31b04d5020dc4b57a0aee5602b54a857d3db4e4ef02f31872693687bfa46bc",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "e8976cb347a9ecf69f33e0aa69b0f4f16b2387517eaf7b81a6cca5722e848940"
+    },
+    {
+      "file": "src/entries/analyze_stage8f_response_space_coverage.py",
+      "original_sha256": "36fadd333662f4345060c752ce33d8fb0b096a4c21ffbeb76f77722492ff72cd",
+      "release_sha256": "7ed88435e767b4e03b8bfa39531368244fa83b384ad9a2aad89db9cdeab7d398",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "36fadd333662f4345060c752ce33d8fb0b096a4c21ffbeb76f77722492ff72cd"
+    },
+    {
+      "file": "src/entries/analyze_stage9a_counterfactual_patch_verifier.py",
+      "original_sha256": "9208de1ff4291d8eccd9b4dee770bb47e95fe3cbaef84148284418b2f2571665",
+      "release_sha256": "1c716bdf39ef3229c20a6443d633bb8c46aa54693785aad64e9b4b41df86075e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "9208de1ff4291d8eccd9b4dee770bb47e95fe3cbaef84148284418b2f2571665"
+    },
+    {
+      "file": "src/entries/analyze_stage9f_archive_count_scaling.py",
+      "original_sha256": "86566e7e0b6d257b1d7486151713297055032449fa5cdb0d5a42c76c6c986e8f",
+      "release_sha256": "ac4e7117bd5cad23a9d9775c376369eda994da0a24ea4877ac6c06ce37d01ffd",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "86566e7e0b6d257b1d7486151713297055032449fa5cdb0d5a42c76c6c986e8f"
+    },
+    {
+      "file": "src/entries/build_current_normal_residual_pool.py",
+      "original_sha256": "2f98b5983ea560af6a9558ec8e08f8529c423ad2b2103e1a6a326b55a02c6c9f",
+      "release_sha256": "97a903336d06e234ebaebccda95540826e3172839d4fe6aa067ef259c833edbf",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "268cda1aaddcdc8a1f51ada124f7bb31e5ad97b5ff106abda143481489c77ebd"
+    },
+    {
+      "file": "src/entries/build_real3d12_f15_ecrmf_cache.py",
+      "original_sha256": "78ff24985b6b44c097935359193d8bfcacd16879836fc7bf2efd42463d92e77b",
+      "release_sha256": "01ae0e882bb02b3b481cd57b0806f26b1fd0361553e6e5393cad6950a830f258",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "78ff24985b6b44c097935359193d8bfcacd16879836fc7bf2efd42463d92e77b"
+    },
+    {
+      "file": "src/entries/build_real3d12_flow_anomaly_count_pool.py",
+      "original_sha256": "a12881377ed20a9ade642990233df77cc7ce9885c1334b58e53b0a15d20e6d71",
+      "release_sha256": "0eeb5b0b550b1babc31b8a03834552654e16d34af1b438e9efdb4662a47acd9e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "a12881377ed20a9ade642990233df77cc7ce9885c1334b58e53b0a15d20e6d71"
+    },
+    {
+      "file": "src/entries/build_real3d12_flow_archive_ecrmf_cache.py",
+      "original_sha256": "fcd20b4dcac1dd10ee3db49ea367dcd93425c283ec460e8ebac00750114256a3",
+      "release_sha256": "e94173b55a29b7d61912c44b779908e83420a34df6400e9aa6204a9c11f4566e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "fcd20b4dcac1dd10ee3db49ea367dcd93425c283ec460e8ebac00750114256a3"
+    },
+    {
+      "file": "src/entries/build_real3d12_normal_residual_bank.py",
+      "original_sha256": "2c23160c74136fc6419b3a7d88ec22994c1d6d8979dcb2270e927c81d8b51ea0",
+      "release_sha256": "2c23160c74136fc6419b3a7d88ec22994c1d6d8979dcb2270e927c81d8b51ea0",
+      "change": "none"
+    },
+    {
+      "file": "src/entries/build_real3d12_normal_residual_lco_pool.py",
+      "original_sha256": "e8c03bc792c9d10fbbdfb626fba7eff7a753bbf113e69ca65178589c313a0282",
+      "release_sha256": "b71c360e70bcfbe1d02905c704d0929f700fe466c38acd4435fd197eef9b88d8",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "e8c03bc792c9d10fbbdfb626fba7eff7a753bbf113e69ca65178589c313a0282"
+    },
+    {
+      "file": "src/entries/build_real3d12_rank_honest_normal_residual_bank.py",
+      "original_sha256": "a3e26b59cc60eaaafcd85560adff50489a48e78c5351a2e01b6ffbe84997769c",
+      "release_sha256": "4c7bb3c2e3786d84eb483af962727e861d3de8024c5eba8129335add83d2e64f",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "a3e26b59cc60eaaafcd85560adff50489a48e78c5351a2e01b6ffbe84997769c"
+    },
+    {
+      "file": "src/entries/cache_core_all_normal_evidence_features.py",
+      "original_sha256": "9308f527a602dbad09878cef435942ac254213034f5d0227724f4982eeb73a5a",
+      "release_sha256": "ba43364492445920f0277b98da8f57ae7d262ff1961e7029910b1589bcf9e683",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "9308f527a602dbad09878cef435942ac254213034f5d0227724f4982eeb73a5a"
+    },
+    {
+      "file": "src/entries/cache_core_all_normal_evidence_features_memmap.py",
+      "original_sha256": "6217361a4341db0ccbfae2133770645a3eb6ff6a6ea4cd6821d242c55ce91a7f",
+      "release_sha256": "aa1c27394d73804226b577f681370239c8133212b8c82171f4470b510d71660d",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6217361a4341db0ccbfae2133770645a3eb6ff6a6ea4cd6821d242c55ce91a7f"
+    },
+    {
+      "file": "src/entries/cache_core_joint_residual_loo_features_memmap.py",
+      "original_sha256": "7f56866b27a98dc4ef4313661bad153c11d05137100c43048673cb07ad8a88f4",
+      "release_sha256": "43b2062b68c4cb8f9f422260e621ddc04a11f23438efa158695c53f9512a7670",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "7f56866b27a98dc4ef4313661bad153c11d05137100c43048673cb07ad8a88f4"
+    },
+    {
+      "file": "src/entries/cache_ncrf_f15_vs_ppaper_v7_all12.py",
+      "original_sha256": "93d7a2ba727d04d4e27dbaeb580dd896b637299fc335bdc2ea7b85263015eeae",
+      "release_sha256": "3b373a37de674eec66e4c9cb982aba4e41ee8b99b1e93fa0e627cdabe466be34",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "93d7a2ba727d04d4e27dbaeb580dd896b637299fc335bdc2ea7b85263015eeae"
+    },
+    {
+      "file": "src/entries/cache_ncrf_flow_canonical_offset_repair.py",
+      "original_sha256": "a614e9c27c3c40bffe104a265fabc4f6c3b9de6fe6ff9b17ecc14669dba2ec09",
+      "release_sha256": "51d3c24046ff6abc6a12967348e242ffffc88725d61c2a78c7fa93c6f27d6c4b",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "a614e9c27c3c40bffe104a265fabc4f6c3b9de6fe6ff9b17ecc14669dba2ec09"
+    },
+    {
+      "file": "src/entries/cache_ncrf_paired_counterfactual_data_description_q500.py",
+      "original_sha256": "972522f59ec95b0cba5de41d49978d22c9ed13cfe0bf58d35ad72924f0c5db90",
+      "release_sha256": "69d4ace7129090497e8395dded326cf450c14af1a55339effd18a240482bf2d8",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "332cf95922578a690425ba488513105b9fa850d47c3eb60d18b52180af2bb172"
+    },
+    {
+      "file": "src/entries/cache_ncrf_physical_patches.py",
+      "original_sha256": "dc25e723da5083cf30d826e173e43a2952bda99599d63746bb4f2dc9da528fc0",
+      "release_sha256": "22df6075d10dbfe836a8420ed94de1a75cdcdec572b85d30acc790701e2d4508",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "dc25e723da5083cf30d826e173e43a2952bda99599d63746bb4f2dc9da528fc0"
+    },
+    {
+      "file": "src/entries/cache_ncrf_po3ad_paper_patches.py",
+      "original_sha256": "41ce025849811c689af4faa206ab5c87ea110cc6961f1f38de136a02396fb7de",
+      "release_sha256": "758ca3bd6f0daf450046c13696e9d67185832121315294e7d7d49352f43599f3",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "41ce025849811c689af4faa206ab5c87ea110cc6961f1f38de136a02396fb7de"
+    },
+    {
+      "file": "src/entries/cache_stage8_existing_synthetic_features.py",
+      "original_sha256": "66a7695a2985a238b6cba541fcb291d123592bdfba9c399e30c9cb90697a5aad",
+      "release_sha256": "e0b85847bb753766ca7f3e1c3236fcbfa3792a64e74c5ae1a938624c6709be27",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "66a7695a2985a238b6cba541fcb291d123592bdfba9c399e30c9cb90697a5aad"
+    },
+    {
+      "file": "src/entries/cache_stage8i_support_frequency_rows.py",
+      "original_sha256": "c4da6829074b7381500fb0c46967c6190778606c1df602047875a137aff5f11c",
+      "release_sha256": "35b818062c02fa30c92a388ee797f9ea60ea87206049e6372ba67aaa43e43326",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "c4da6829074b7381500fb0c46967c6190778606c1df602047875a137aff5f11c"
+    },
+    {
+      "file": "src/entries/cache_stage9f_archive_patch_triplets.py",
+      "original_sha256": "4d0eec2ea172c0488eeb5df555f9f421f6d1e75e880d6b523d5f42530a31e079",
+      "release_sha256": "0c806c0eeb828abae6432a9e1fe9cc4213e860a969792d3038d9053a36a3eb65",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "4d0eec2ea172c0488eeb5df555f9f421f6d1e75e880d6b523d5f42530a31e079"
+    },
+    {
+      "file": "src/entries/cache_stage9g_archive_hard_negative_patches.py",
+      "original_sha256": "bb747c417ea69effc32dea0c480e8a6befadcb42dff6e3a782633c9e37278ac3",
+      "release_sha256": "874c003fab8b4913235f912de24715a97f5ce60d20e7f21d4c6127afac1f66bc",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "bb747c417ea69effc32dea0c480e8a6befadcb42dff6e3a782633c9e37278ac3"
+    },
+    {
+      "file": "src/entries/evaluate_core_all_normal_cross_dataset.py",
+      "original_sha256": "114b6814751c14f0a3e92b6ff0c02653741cf8870422f9292729ff7711531e0e",
+      "release_sha256": "29916252f97cbd90b54c7f2361fd14917eaba0e4977e569d4595b1f6dd46cb29",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6e4bb4cb8badbfca74410f99e228fcddb3b9cfc00e8bef7a06e1e49c2e774175"
+    },
+    {
+      "file": "src/entries/evaluate_core_all_normal_real3d12.py",
+      "original_sha256": "884fd00df0b121fff6a0d3f5bf23d12763c3b43af899bcbb6310d87a745741b4",
+      "release_sha256": "37df511f98ef08e44fe882b3e621ca0a6fa81b951bcb66b5b79a81a6708d8238",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "884fd00df0b121fff6a0d3f5bf23d12763c3b43af899bcbb6310d87a745741b4"
+    },
+    {
+      "file": "src/entries/evaluate_ncrf_flow_canonical_offset_repair.py",
+      "original_sha256": "0b3d7ef15be4f0d41bce1934259639331a0dbc2cfd288ff97fa86bd5cdc18e8f",
+      "release_sha256": "ee3bcf38fb272bc15b540a4b25dbbeddfd970c891ac13c22157c63ae0d40a12c",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "0b3d7ef15be4f0d41bce1934259639331a0dbc2cfd288ff97fa86bd5cdc18e8f"
+    },
+    {
+      "file": "src/entries/evaluate_real3d12_ecrmf_lco_covariance.py",
+      "original_sha256": "12888625fb4ab52951b00c2b5f6a05ca20fdb898c72a54acc141e53f1cc573b7",
+      "release_sha256": "3f5fd9925a35a9f01460a9f27c8ac74c9a880af5ee270be3690aa3d8eead48cd",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "12888625fb4ab52951b00c2b5f6a05ca20fdb898c72a54acc141e53f1cc573b7"
+    },
+    {
+      "file": "src/entries/evaluate_real3d12_ecrmf_lco_spatial_conditional_tail_v2_upper_bound.py",
+      "original_sha256": "e91d10e92a0993fa8b31ada8c65bb47c99227c5caf8fb2f29b049af90ef3e516",
+      "release_sha256": "1c7df986ba10390c5c5e96171a8f06fff605b877ad3cc5aec6fb645c35e0b284",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "e91d10e92a0993fa8b31ada8c65bb47c99227c5caf8fb2f29b049af90ef3e516"
+    },
+    {
+      "file": "src/entries/evaluate_real3d12_flow_archive_ecrmf.py",
+      "original_sha256": "43bd65227bd8e0a76551d13cf8d64f9c3d38a724e507a70795c6bef4cd412aeb",
+      "release_sha256": "76c8e99a16d768e804fe3ac3120b6d3a5182e10286f86f52c5343727b680a1d3",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "43bd65227bd8e0a76551d13cf8d64f9c3d38a724e507a70795c6bef4cd412aeb"
+    },
+    {
+      "file": "src/entries/generate_phase5_scan_hard_negatives.py",
+      "original_sha256": "33e1ef028a2b623350ccf55c49acdf0aa2f44422dfa2b1807fa517565c288a68",
+      "release_sha256": "75a97f7bd3501d408e710fe2dc038004071d6dcfb9fa4978b4745f7d8e9cc100",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "33e1ef028a2b623350ccf55c49acdf0aa2f44422dfa2b1807fa517565c288a68"
+    },
+    {
+      "file": "src/entries/materialize_core_normal_residual_ablation_panel.py",
+      "original_sha256": "2699e03edf8cb733086bdd251da131227abf6c83cb28df556bd610c5515fa2a6",
+      "release_sha256": "31a03a6002ed387be5eed8db40e3341557f232f4c970398fc87e1ff3086d242d",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "2699e03edf8cb733086bdd251da131227abf6c83cb28df556bd610c5515fa2a6"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_consensus_upper_bound_panel.py",
+      "original_sha256": "42c2e25721b6b57b82138cb027258f38e579115001eeaf7ce0155a30f24a2907",
+      "release_sha256": "b5d75bcf31ae68d05db4488806368eb49e1056b3da70fc1911ca18deb87db4a0",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "42c2e25721b6b57b82138cb027258f38e579115001eeaf7ce0155a30f24a2907"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_no_flow_normal_residual_panel.py",
+      "original_sha256": "21a4b3f4b6632da48fe32695c3437ad7f1bb6b55ae5a87b11c0571382f9fffee",
+      "release_sha256": "8f5ce8ab5bd40ae994922912001cae3da96f5e5ad489dd7291101259321987e4",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "621f8d98cab9fcb1a694ccadaa47b048bb81fffb74e33cad48a387e6aeb14f58"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_normal_residual_flow.py",
+      "original_sha256": "d4bdab073bc14ac2409980e399dd2b756698b3184fbcc7cdf83976805ac91c32",
+      "release_sha256": "d4bdab073bc14ac2409980e399dd2b756698b3184fbcc7cdf83976805ac91c32",
+      "change": "none"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_residual_shape_tail_panel.py",
+      "original_sha256": "d6bb53905d84aa0849da121b9dd63fb5d170f95b1461ba1c87dae58120172463",
+      "release_sha256": "fcbc708416fecbc67fb282f7ad232c4cbd928c158199b6a40e85f15dddc1fe8c",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "d6bb53905d84aa0849da121b9dd63fb5d170f95b1461ba1c87dae58120172463"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_residual_tail_panel.py",
+      "original_sha256": "943f5717c3c2ea13b226759be9484a60943c13590b688ebb28fbe6d7e3b3f002",
+      "release_sha256": "805f0478d33572bfe578ca9974bb17b4fc27a54f13a926ce652f6124fab09226",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "943f5717c3c2ea13b226759be9484a60943c13590b688ebb28fbe6d7e3b3f002"
+    },
+    {
+      "file": "src/entries/materialize_real3d12_tail_contrast_panel.py",
+      "original_sha256": "4d59af452853a2e0ea33a4281b0e6be22b00f93f30aa48fca42dd1c82b03fac0",
+      "release_sha256": "5b5fc76936ea4102c8539ba3ede6e29920f7de2fb860a6b1e878ecd3ef08edda",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "4d59af452853a2e0ea33a4281b0e6be22b00f93f30aa48fca42dd1c82b03fac0"
+    },
+    {
+      "file": "src/entries/prepare_real3d12_flow_archive_e3rmf.py",
+      "original_sha256": "155e8d6aba1b4e8dab766ba7d968459937c7fa99bec7a777620b831b411c285e",
+      "release_sha256": "26667fd25b2ecc95964f323d4399eb550452f4aa026dde30021d71c5f5f1b47c",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "155e8d6aba1b4e8dab766ba7d968459937c7fa99bec7a777620b831b411c285e"
+    },
+    {
+      "file": "src/entries/run_align_norm_only_train_test_v2_20260707.py",
+      "original_sha256": "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf",
+      "release_sha256": "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf",
+      "change": "none; recovered ASN alignment source from retained preprocessing bundle, independently of the detector snapshot"
+    },
+    {
+      "file": "src/entries/run_ncrf_flow_canonical_offset_repair.py",
+      "original_sha256": "4d50b0d6cacbeda4f76249832108bfc25efef99b50fb57d6ab8626d6d3e77d63",
+      "release_sha256": "5bb01fa6f0bc98a73accc8474e59f5a44ee1b7da4ea466c1ea913b09c8b0a6c0",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "4d50b0d6cacbeda4f76249832108bfc25efef99b50fb57d6ab8626d6d3e77d63"
+    },
+    {
+      "file": "src/entries/run_real3d12_ecrmf_lco_conditional_tail_flow_repair.py",
+      "original_sha256": "48856314633cba4ddaadb8555c6a8aa7309621d2fcfea5075b95695308efd8de",
+      "release_sha256": "fc070365fd04c595c160bcf756d30dd14f5f08d7126ad2ed73cc414cee70356c",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "48856314633cba4ddaadb8555c6a8aa7309621d2fcfea5075b95695308efd8de"
+    },
+    {
+      "file": "src/entries/run_real3d12_ecrmf_lco_covariance_synthesis_source_comparison.py",
+      "original_sha256": "6fe850bd156898b777a82245223b21e1730662ad976317e0656a3bb6d0bf414d",
+      "release_sha256": "4196329405301bbbcfb91a90bf0684a2c1e74ec11325f73c6df93d43317361f7",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "6fe850bd156898b777a82245223b21e1730662ad976317e0656a3bb6d0bf414d"
+    },
+    {
+      "file": "src/entries/run_real3d12_ecrmf_lco_spatial_conditional_tail_v2_upper_bound.py",
+      "original_sha256": "8f882d9c07cccf3bf56d4f066394d44391ea4a9dd9e6044cf86ca25c99024c8a",
+      "release_sha256": "0242715cc7de8336edb6afca43419dfd0d2c209a9c49b510442eca32da2043b6",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "8f882d9c07cccf3bf56d4f066394d44391ea4a9dd9e6044cf86ca25c99024c8a"
+    },
+    {
+      "file": "src/entries/run_real3d12_ecrmf_leave_center_out_covariance_feasibility.py",
+      "original_sha256": "007cc73061df6419a685fa3b8888c602facd3de84eb05bb857171dc7b2ac3d29",
+      "release_sha256": "16087e653bf89e95148f0a82d5eb80d44efdae33b9b35603bdbfc9830ce5f5cb",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "007cc73061df6419a685fa3b8888c602facd3de84eb05bb857171dc7b2ac3d29"
+    },
+    {
+      "file": "src/entries/run_real3d12_ecrmf_synthesis_source_comparison.py",
+      "original_sha256": "3fa0f05f4ed2e7a9babcd6f95dee353709e76a11df6dba59f2c60246b0b26494",
+      "release_sha256": "106070c0ac64c06802b5548e90b13f49f722c6a8b32efb3971141547d0ccab24",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "3fa0f05f4ed2e7a9babcd6f95dee353709e76a11df6dba59f2c60246b0b26494"
+    },
+    {
+      "file": "src/entries/run_real3d12_flow_archive_ecrmf.py",
+      "original_sha256": "8a9919ede2f7f7aaa85b1f13666b5594411b0bbe48738c6783726114a2f2503c",
+      "release_sha256": "3e2f856d7bfc4b00105ea1724d687c570a02602bf11138105820424e95e9b692",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "8a9919ede2f7f7aaa85b1f13666b5594411b0bbe48738c6783726114a2f2503c"
+    },
+    {
+      "file": "src/entries/run_real3d12_flow_synthesis_matched_update_normal_control.py",
+      "original_sha256": "35602e601c700d703d130e3e95dcf836259f7fef381634f638abeaadfd4ee4a4",
+      "release_sha256": "f6bbd00b9f41cc92f8b432a29927b6fd0048df6737daa819a3b739ea55d5ac64",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "35602e601c700d703d130e3e95dcf836259f7fef381634f638abeaadfd4ee4a4"
+    },
+    {
+      "file": "src/entries/run_real3d12_protected_repair_detector.py",
+      "original_sha256": "4a9568de51adf6ac2c0fc8f8c3b6ab0af4c64dcebaff6781c02fdfd811a4b9e1",
+      "release_sha256": "159e39bfc5387ae3f8654e3e5e7424eaa031b2e6bf49984c3294d048fd0a12bd",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "4a9568de51adf6ac2c0fc8f8c3b6ab0af4c64dcebaff6781c02fdfd811a4b9e1"
+    },
+    {
+      "file": "src/entries/select_real3d12_ecrmf_lco_spatial_tail_v2_score.py",
+      "original_sha256": "684950afe8dfff33ff8325dd8c613aca77daa1e6505beec6b303223b06024279",
+      "release_sha256": "b11a9eceb9a00582da056b363d7eab811f908bd19cbec281c5da7db4b52c6841",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "684950afe8dfff33ff8325dd8c613aca77daa1e6505beec6b303223b06024279"
+    },
+    {
+      "file": "src/entries/train_core_all_normal_evidence_ablation.py",
+      "original_sha256": "b23b6081338c7faeed5d70e51c880b60170e26826f34aaba7eced877aa0ee6a4",
+      "release_sha256": "baa64d759c4a46c17701c58ffabe1bc52823bda82a367e8fb5a79ea2e27bc562",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "b23b6081338c7faeed5d70e51c880b60170e26826f34aaba7eced877aa0ee6a4"
+    },
+    {
+      "file": "src/entries/train_core_all_normal_evidence_ablation_memmap.py",
+      "original_sha256": "80d3aa8b0a3c0ccb209cac450c59aa0f3269d7ccdc561f136046be679ce37a4c",
+      "release_sha256": "6fb0b8cfe93ddf8e64c8dcab24e038e312ed73e5c571686164d9473cc8f6507e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "80d3aa8b0a3c0ccb209cac450c59aa0f3269d7ccdc561f136046be679ce37a4c"
+    },
+    {
+      "file": "src/entries/train_core_all_normal_lco_base.py",
+      "original_sha256": "3a2844ebc1a532f670bf79052e8cef627dc0224f15c5810d5632e33f36cc987b",
+      "release_sha256": "cf47fedaf497bfc47c3e007aaef920f65a4f2d937b1da47508b9b14bddbd3f0a",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "fca100fbd954c08736bdba95b598b329251b3649d8eeced5fb50a556bfd753f4"
+    },
+    {
+      "file": "src/entries/train_core_joint_residual_count_ablation.py",
+      "original_sha256": "87d03d2ab7c4d8b2fd23394c65468465ae334a21d2a5012dbc3782d6cff23d7d",
+      "release_sha256": "c06704067e0688ba4471b18c753c962a1caacf6bd5a257d2d9a5db70141a544e",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "87d03d2ab7c4d8b2fd23394c65468465ae334a21d2a5012dbc3782d6cff23d7d"
+    },
+    {
+      "file": "src/entries/train_phase1_support_separated_normal_residual_chart.py",
+      "original_sha256": "3307d3b1149bca4360e7e4c98e58d36302226224dc5aceff162752a3dc60999c",
+      "release_sha256": "ccac34f2c0d1f10af1f1233c6c7dfb5ddfa42fe483a8d52adca63185df529196",
+      "change": "Formatting only relative to review snapshot (AST verified)",
+      "review_sha256": "3307d3b1149bca4360e7e4c98e58d36302226224dc5aceff162752a3dc60999c"
+    }
+  ],
+  "overview_sha256": "02234212e403be7ccb94f84ae751b8c173edf241a03986d7a6ccdbf4346cd432"
+}

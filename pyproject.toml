@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nova-3dad"
+version = "0.1.0"
+description = "Variation-driven point-cloud anomaly synthesis and paired detection"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = ["numpy>=1.26,<3", "scipy==1.14.1; sys_platform == 'darwin'", "scipy>=1.11,<2; sys_platform != 'darwin'", "scikit-learn>=1.4,<2", "torch>=2.6,<2.7", "plyfile==1.1.2"]
+
+[project.optional-dependencies]
+data = ["open3d==0.18.0", "numpy>=1.26,<2"]
+dev = ["pytest>=8,<9"]
+legacy = ["torch-geometric>=2.6,<3"]
+
+[project.scripts]
+nova = "nova.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nova*", "core*", "entries*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+nova = ["resources/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[project.urls]
+Repository = "https://github.com/keepkeen/NOVA"
+Paper = "https://openreview.net/forum?id=z4bzVxEI0L"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["src/entries/run_align_norm_only_train_test_v2_20260707.py"]

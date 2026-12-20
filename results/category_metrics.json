@@ -1,0 +1,4771 @@
+{
+  "score_output": "scoring",
+  "object_rule": "point_k16_max",
+  "normal_model_and_synthesis_fixed": true,
+  "datasets": {
+    "real3d": {
+      "8": {
+        "20260915": {
+          "airplane": {
+            "object_auroc": 0.8436,
+            "object_ap": 0.8702923011569297,
+            "point_auroc": 0.9383819026213485,
+            "point_ap": 0.33494890933617943
+          },
+          "candybar": {
+            "object_auroc": 0.9836,
+            "object_ap": 0.9878187072222027,
+            "point_auroc": 0.9625054401004463,
+            "point_ap": 0.62440650354068
+          },
+          "car": {
+            "object_auroc": 0.8799999999999999,
+            "object_ap": 0.9175330347514397,
+            "point_auroc": 0.9742801722588913,
+            "point_ap": 0.650525550991414
+          },
+          "chicken": {
+            "object_auroc": 0.8165954415954416,
+            "object_ap": 0.761126438950657,
+            "point_auroc": 0.90571832927135,
+            "point_ap": 0.41113711603351494
+          },
+          "diamond": {
+            "object_auroc": 0.992,
+            "object_ap": 0.992888881518464,
+            "point_auroc": 0.9775759230530996,
+            "point_ap": 0.7394193392356696
+          },
+          "duck": {
+            "object_auroc": 0.8612,
+            "object_ap": 0.7433970944686473,
+            "point_auroc": 0.9655375744826824,
+            "point_ap": 0.10419300758866823
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945949712732993,
+            "point_ap": 0.8854057238483093
+          },
+          "gemstone": {
+            "object_auroc": 0.7956,
+            "object_ap": 0.6870945032117729,
+            "point_auroc": 0.9108857765867766,
+            "point_ap": 0.06430449428072252
+          },
+          "seahorse": {
+            "object_auroc": 0.9952,
+            "object_ap": 0.9953927580256422,
+            "point_auroc": 0.9711077924486281,
+            "point_ap": 0.7757233560843755
+          },
+          "shell": {
+            "object_auroc": 0.9435096153846154,
+            "object_ap": 0.8705857035398742,
+            "point_auroc": 0.9826925624823396,
+            "point_ap": 0.703226429676814
+          },
+          "starfish": {
+            "object_auroc": 0.9736,
+            "object_ap": 0.9727914648378682,
+            "point_auroc": 0.9768534220542286,
+            "point_ap": 0.7449657600045431
+          },
+          "toffees": {
+            "object_auroc": 0.9391999999999999,
+            "object_ap": 0.9547692609638091,
+            "point_auroc": 0.9621233882192162,
+            "point_ap": 0.1909358594092087
+          }
+        },
+        "20260916": {
+          "airplane": {
+            "object_auroc": 0.8188000000000001,
+            "object_ap": 0.8437283095310215,
+            "point_auroc": 0.9468107765767566,
+            "point_ap": 0.3115308158291995
+          },
+          "candybar": {
+            "object_auroc": 0.9739999999999999,
+            "object_ap": 0.9810099013959844,
+            "point_auroc": 0.9575632694594702,
+            "point_ap": 0.5882765531243729
+          },
+          "car": {
+            "object_auroc": 0.89,
+            "object_ap": 0.9251157000729562,
+            "point_auroc": 0.9792485953507878,
+            "point_ap": 0.6569358070485627
+          },
+          "chicken": {
+            "object_auroc": 0.8251424501424501,
+            "object_ap": 0.7772590029792721,
+            "point_auroc": 0.9104488099309992,
+            "point_ap": 0.4503670093384137
+          },
+          "diamond": {
+            "object_auroc": 0.9928,
+            "object_ap": 0.9938383403006593,
+            "point_auroc": 0.9741219924771478,
+            "point_ap": 0.7197299470115587
+          },
+          "duck": {
+            "object_auroc": 0.844,
+            "object_ap": 0.7324876122645675,
+            "point_auroc": 0.9624298919791556,
+            "point_ap": 0.09627019443611569
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9947823564463933,
+            "point_ap": 0.8975097574954509
+          },
+          "gemstone": {
+            "object_auroc": 0.7936,
+            "object_ap": 0.684461315129427,
+            "point_auroc": 0.9082151342854469,
+            "point_ap": 0.05820618098789216
+          },
+          "seahorse": {
+            "object_auroc": 0.9936,
+            "object_ap": 0.9937083608625217,
+            "point_auroc": 0.9711612686412571,
+            "point_ap": 0.7937495218494706
+          },
+          "shell": {
+            "object_auroc": 0.9427083333333333,
+            "object_ap": 0.8696302986506458,
+            "point_auroc": 0.9825851405426465,
+            "point_ap": 0.715273972744462
+          },
+          "starfish": {
+            "object_auroc": 0.968,
+            "object_ap": 0.9681055431125933,
+            "point_auroc": 0.9777474184890735,
+            "point_ap": 0.7654208888381615
+          },
+          "toffees": {
+            "object_auroc": 0.9319999999999999,
+            "object_ap": 0.9511850394703336,
+            "point_auroc": 0.9621378780691467,
+            "point_ap": 0.18080517234904903
+          }
+        },
+        "20260917": {
+          "airplane": {
+            "object_auroc": 0.8216,
+            "object_ap": 0.8468499205784276,
+            "point_auroc": 0.9377168629779172,
+            "point_ap": 0.3064813717446126
+          },
+          "candybar": {
+            "object_auroc": 0.9792,
+            "object_ap": 0.9857184941895241,
+            "point_auroc": 0.962081864915659,
+            "point_ap": 0.6194272181420166
+          },
+          "car": {
+            "object_auroc": 0.8788,
+            "object_ap": 0.9142892496177448,
+            "point_auroc": 0.9740539901052341,
+            "point_ap": 0.6545372075095968
+          },
+          "chicken": {
+            "object_auroc": 0.8176638176638178,
+            "object_ap": 0.7685769896462175,
+            "point_auroc": 0.9012712099924791,
+            "point_ap": 0.4113446422659476
+          },
+          "diamond": {
+            "object_auroc": 0.9915999999999999,
+            "object_ap": 0.9929151572035633,
+            "point_auroc": 0.9769289445929179,
+            "point_ap": 0.7362363025760313
+          },
+          "duck": {
+            "object_auroc": 0.8568,
+            "object_ap": 0.7423874095357242,
+            "point_auroc": 0.9643533560109193,
+            "point_ap": 0.10198780762339713
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9941749924819281,
+            "point_ap": 0.8874085684148977
+          },
+          "gemstone": {
+            "object_auroc": 0.7856000000000001,
+            "object_ap": 0.6770560692932318,
+            "point_auroc": 0.9057924419412002,
+            "point_ap": 0.060277516151861006
+          },
+          "seahorse": {
+            "object_auroc": 0.9908,
+            "object_ap": 0.9909461132052779,
+            "point_auroc": 0.9699680058829899,
+            "point_ap": 0.7726539861150548
+          },
+          "shell": {
+            "object_auroc": 0.9411057692307692,
+            "object_ap": 0.8666035852823936,
+            "point_auroc": 0.9831935278366936,
+            "point_ap": 0.7032356019500818
+          },
+          "starfish": {
+            "object_auroc": 0.9696,
+            "object_ap": 0.9683171805002064,
+            "point_auroc": 0.9769197723413136,
+            "point_ap": 0.7503941940657669
+          },
+          "toffees": {
+            "object_auroc": 0.9199999999999998,
+            "object_ap": 0.9436177167052857,
+            "point_auroc": 0.9606957710358833,
+            "point_ap": 0.18526537839214186
+          }
+        }
+      },
+      "16": {
+        "20260915": {
+          "airplane": {
+            "object_auroc": 0.8148,
+            "object_ap": 0.8361388211686054,
+            "point_auroc": 0.9487343595393805,
+            "point_ap": 0.31507957305585915
+          },
+          "candybar": {
+            "object_auroc": 0.972,
+            "object_ap": 0.9780140811421817,
+            "point_auroc": 0.9603139597125698,
+            "point_ap": 0.5694279601638768
+          },
+          "car": {
+            "object_auroc": 0.8908000000000001,
+            "object_ap": 0.9232635055073136,
+            "point_auroc": 0.9774420989500725,
+            "point_ap": 0.6567416575498195
+          },
+          "chicken": {
+            "object_auroc": 0.8262108262108262,
+            "object_ap": 0.8028432690867878,
+            "point_auroc": 0.9078991660270375,
+            "point_ap": 0.46015348928806526
+          },
+          "diamond": {
+            "object_auroc": 0.9915999999999999,
+            "object_ap": 0.992798827829004,
+            "point_auroc": 0.9754906267755801,
+            "point_ap": 0.7191251389512
+          },
+          "duck": {
+            "object_auroc": 0.8388,
+            "object_ap": 0.7290360735686322,
+            "point_auroc": 0.9638506870764536,
+            "point_ap": 0.09646172584305789
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9948079139945918,
+            "point_ap": 0.9002753482741032
+          },
+          "gemstone": {
+            "object_auroc": 0.7952,
+            "object_ap": 0.6910394183637544,
+            "point_auroc": 0.9113307238665989,
+            "point_ap": 0.05778667613886507
+          },
+          "seahorse": {
+            "object_auroc": 0.9912,
+            "object_ap": 0.9912707885299533,
+            "point_auroc": 0.9717642917011751,
+            "point_ap": 0.8005099014781761
+          },
+          "shell": {
+            "object_auroc": 0.937099358974359,
+            "object_ap": 0.8581807169479175,
+            "point_auroc": 0.985548212402231,
+            "point_ap": 0.7207026898463775
+          },
+          "starfish": {
+            "object_auroc": 0.968,
+            "object_ap": 0.9681072715716721,
+            "point_auroc": 0.9785028994818912,
+            "point_ap": 0.7817058840912725
+          },
+          "toffees": {
+            "object_auroc": 0.9272,
+            "object_ap": 0.9486564434315372,
+            "point_auroc": 0.9647057799504596,
+            "point_ap": 0.1778048460069507
+          }
+        },
+        "20260916": {
+          "airplane": {
+            "object_auroc": 0.8316,
+            "object_ap": 0.8572633103428959,
+            "point_auroc": 0.9495293179278899,
+            "point_ap": 0.3678943673786744
+          },
+          "candybar": {
+            "object_auroc": 0.9823999999999999,
+            "object_ap": 0.9853674267717263,
+            "point_auroc": 0.9633428516281244,
+            "point_ap": 0.6108510911288451
+          },
+          "car": {
+            "object_auroc": 0.8916000000000001,
+            "object_ap": 0.9234929342612466,
+            "point_auroc": 0.9770712800062906,
+            "point_ap": 0.6668469605484184
+          },
+          "chicken": {
+            "object_auroc": 0.8390313390313391,
+            "object_ap": 0.8004480100344089,
+            "point_auroc": 0.9080093388665278,
+            "point_ap": 0.4729657270481055
+          },
+          "diamond": {
+            "object_auroc": 0.9912000000000001,
+            "object_ap": 0.9925584432136194,
+            "point_auroc": 0.9772913306854552,
+            "point_ap": 0.7370745306969491
+          },
+          "duck": {
+            "object_auroc": 0.86,
+            "object_ap": 0.7407541155961462,
+            "point_auroc": 0.9656740347109769,
+            "point_ap": 0.10064447891624771
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945978599704342,
+            "point_ap": 0.895181960082754
+          },
+          "gemstone": {
+            "object_auroc": 0.7892,
+            "object_ap": 0.6844964595732422,
+            "point_auroc": 0.9123675244657837,
+            "point_ap": 0.05969095615351494
+          },
+          "seahorse": {
+            "object_auroc": 0.9944000000000001,
+            "object_ap": 0.9945594246923088,
+            "point_auroc": 0.9711436354674039,
+            "point_ap": 0.7903602347102406
+          },
+          "shell": {
+            "object_auroc": 0.9411057692307693,
+            "object_ap": 0.8666480216013398,
+            "point_auroc": 0.984600234134042,
+            "point_ap": 0.7164705291386089
+          },
+          "starfish": {
+            "object_auroc": 0.9683999999999999,
+            "object_ap": 0.9684281464351966,
+            "point_auroc": 0.9767166906334197,
+            "point_ap": 0.774081773018401
+          },
+          "toffees": {
+            "object_auroc": 0.9448,
+            "object_ap": 0.9591933513214874,
+            "point_auroc": 0.9658659446975033,
+            "point_ap": 0.1827532464585054
+          }
+        },
+        "20260917": {
+          "airplane": {
+            "object_auroc": 0.8140000000000001,
+            "object_ap": 0.8390860834883618,
+            "point_auroc": 0.948518011987699,
+            "point_ap": 0.32551611127217234
+          },
+          "candybar": {
+            "object_auroc": 0.9703999999999999,
+            "object_ap": 0.9762566002229213,
+            "point_auroc": 0.9593770175054908,
+            "point_ap": 0.5600514301607609
+          },
+          "car": {
+            "object_auroc": 0.8912000000000001,
+            "object_ap": 0.9236676553583119,
+            "point_auroc": 0.9770900941280332,
+            "point_ap": 0.6534828506384843
+          },
+          "chicken": {
+            "object_auroc": 0.8322649572649573,
+            "object_ap": 0.8088156001787994,
+            "point_auroc": 0.9052979795540078,
+            "point_ap": 0.4702706048671966
+          },
+          "diamond": {
+            "object_auroc": 0.9920000000000001,
+            "object_ap": 0.9930468437020199,
+            "point_auroc": 0.9750445603293354,
+            "point_ap": 0.7116195176605321
+          },
+          "duck": {
+            "object_auroc": 0.8456,
+            "object_ap": 0.7344665398261138,
+            "point_auroc": 0.96304329955619,
+            "point_ap": 0.09590164544442878
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9946616937817936,
+            "point_ap": 0.9037812771948589
+          },
+          "gemstone": {
+            "object_auroc": 0.8012,
+            "object_ap": 0.6938412428321109,
+            "point_auroc": 0.9087334832179084,
+            "point_ap": 0.05645410295267893
+          },
+          "seahorse": {
+            "object_auroc": 0.9972,
+            "object_ap": 0.997397504456328,
+            "point_auroc": 0.9711212606406484,
+            "point_ap": 0.8052784802394221
+          },
+          "shell": {
+            "object_auroc": 0.9399038461538461,
+            "object_ap": 0.8704305964591491,
+            "point_auroc": 0.9845163321926402,
+            "point_ap": 0.724897663955129
+          },
+          "starfish": {
+            "object_auroc": 0.9680000000000001,
+            "object_ap": 0.9686695892769464,
+            "point_auroc": 0.978398862608284,
+            "point_ap": 0.7820867294121159
+          },
+          "toffees": {
+            "object_auroc": 0.9208000000000001,
+            "object_ap": 0.9460304972804974,
+            "point_auroc": 0.9638118023649368,
+            "point_ap": 0.1748838320267395
+          }
+        }
+      },
+      "32": {
+        "20260915": {
+          "airplane": {
+            "object_auroc": 0.8088000000000001,
+            "object_ap": 0.831877633424109,
+            "point_auroc": 0.9454668146755787,
+            "point_ap": 0.32103034821145
+          },
+          "candybar": {
+            "object_auroc": 0.9672,
+            "object_ap": 0.9736392014662272,
+            "point_auroc": 0.9620546527775837,
+            "point_ap": 0.5466427603127788
+          },
+          "car": {
+            "object_auroc": 0.8896000000000001,
+            "object_ap": 0.9206446076898513,
+            "point_auroc": 0.9721462258822492,
+            "point_ap": 0.6528291665513805
+          },
+          "chicken": {
+            "object_auroc": 0.8368945868945867,
+            "object_ap": 0.8313506201058095,
+            "point_auroc": 0.8991914488518955,
+            "point_ap": 0.4755175303977905
+          },
+          "diamond": {
+            "object_auroc": 0.9888,
+            "object_ap": 0.9903176609401005,
+            "point_auroc": 0.9772097503031554,
+            "point_ap": 0.7094956478965339
+          },
+          "duck": {
+            "object_auroc": 0.8412,
+            "object_ap": 0.732453602596458,
+            "point_auroc": 0.9640267798937434,
+            "point_ap": 0.09766516319884568
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9936570001262656,
+            "point_ap": 0.9039245350682485
+          },
+          "gemstone": {
+            "object_auroc": 0.7928,
+            "object_ap": 0.6874614838031707,
+            "point_auroc": 0.9071856298953023,
+            "point_ap": 0.054721407054958364
+          },
+          "seahorse": {
+            "object_auroc": 0.9976,
+            "object_ap": 0.9977342047930283,
+            "point_auroc": 0.9703388746323408,
+            "point_ap": 0.8051556862882816
+          },
+          "shell": {
+            "object_auroc": 0.936698717948718,
+            "object_ap": 0.863269836844156,
+            "point_auroc": 0.9867144206553631,
+            "point_ap": 0.7300248053753626
+          },
+          "starfish": {
+            "object_auroc": 0.9716,
+            "object_ap": 0.9723540951758242,
+            "point_auroc": 0.9770933340674415,
+            "point_ap": 0.790576503391597
+          },
+          "toffees": {
+            "object_auroc": 0.916,
+            "object_ap": 0.9456920933829661,
+            "point_auroc": 0.960738491972201,
+            "point_ap": 0.17414222803308213
+          }
+        },
+        "20260916": {
+          "airplane": {
+            "object_auroc": 0.8024,
+            "object_ap": 0.8287978829275776,
+            "point_auroc": 0.9484159280778959,
+            "point_ap": 0.32051759411415676
+          },
+          "candybar": {
+            "object_auroc": 0.9788,
+            "object_ap": 0.9816305810656648,
+            "point_auroc": 0.9649755807561423,
+            "point_ap": 0.5829506969498144
+          },
+          "car": {
+            "object_auroc": 0.8880000000000001,
+            "object_ap": 0.9189176235628671,
+            "point_auroc": 0.971297317892706,
+            "point_ap": 0.6699309797165443
+          },
+          "chicken": {
+            "object_auroc": 0.8415242165242166,
+            "object_ap": 0.8295072175059341,
+            "point_auroc": 0.8985075968403056,
+            "point_ap": 0.4840416265227896
+          },
+          "diamond": {
+            "object_auroc": 0.9900000000000001,
+            "object_ap": 0.9912246707059338,
+            "point_auroc": 0.9784810710534801,
+            "point_ap": 0.7253773316919337
+          },
+          "duck": {
+            "object_auroc": 0.8440000000000001,
+            "object_ap": 0.7323215232941281,
+            "point_auroc": 0.9647043892528158,
+            "point_ap": 0.09845041107265086
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.993369503756876,
+            "point_ap": 0.9034462641455959
+          },
+          "gemstone": {
+            "object_auroc": 0.7948,
+            "object_ap": 0.6875308717014742,
+            "point_auroc": 0.9096374351172326,
+            "point_ap": 0.05598754362022429
+          },
+          "seahorse": {
+            "object_auroc": 0.9964,
+            "object_ap": 0.9966723842195542,
+            "point_auroc": 0.9696161396999428,
+            "point_ap": 0.8027055179410044
+          },
+          "shell": {
+            "object_auroc": 0.9358974358974359,
+            "object_ap": 0.8612443738811931,
+            "point_auroc": 0.9870714668050891,
+            "point_ap": 0.7282113180444204
+          },
+          "starfish": {
+            "object_auroc": 0.9688,
+            "object_ap": 0.9689903984727748,
+            "point_auroc": 0.9781150491600141,
+            "point_ap": 0.8005541957127615
+          },
+          "toffees": {
+            "object_auroc": 0.9288,
+            "object_ap": 0.9515364146320668,
+            "point_auroc": 0.962704549501413,
+            "point_ap": 0.17777053658867048
+          }
+        },
+        "20260917": {
+          "airplane": {
+            "object_auroc": 0.7916,
+            "object_ap": 0.8203636264142958,
+            "point_auroc": 0.9444105027599641,
+            "point_ap": 0.325893507608755
+          },
+          "candybar": {
+            "object_auroc": 0.964,
+            "object_ap": 0.9713273264327331,
+            "point_auroc": 0.9589187094563203,
+            "point_ap": 0.5054838000702436
+          },
+          "car": {
+            "object_auroc": 0.8944000000000001,
+            "object_ap": 0.9265337304297112,
+            "point_auroc": 0.9755338144014642,
+            "point_ap": 0.6361253167960621
+          },
+          "chicken": {
+            "object_auroc": 0.8475783475783476,
+            "object_ap": 0.8497112209885426,
+            "point_auroc": 0.9001971288477347,
+            "point_ap": 0.477024418055741
+          },
+          "diamond": {
+            "object_auroc": 0.9892,
+            "object_ap": 0.9903237652393941,
+            "point_auroc": 0.9733165429462584,
+            "point_ap": 0.6724402077080712
+          },
+          "duck": {
+            "object_auroc": 0.8356,
+            "object_ap": 0.7283576671058166,
+            "point_auroc": 0.9622783910650223,
+            "point_ap": 0.09213461009056939
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9948280797092349,
+            "point_ap": 0.9070469563396075
+          },
+          "gemstone": {
+            "object_auroc": 0.8024,
+            "object_ap": 0.6946960810348496,
+            "point_auroc": 0.9044741813275742,
+            "point_ap": 0.05199104029778984
+          },
+          "seahorse": {
+            "object_auroc": 0.9975999999999999,
+            "object_ap": 0.9977342047930283,
+            "point_auroc": 0.9723485744546692,
+            "point_ap": 0.8114490169320817
+          },
+          "shell": {
+            "object_auroc": 0.938301282051282,
+            "object_ap": 0.8669735405478598,
+            "point_auroc": 0.9868119751985992,
+            "point_ap": 0.734985272165254
+          },
+          "starfish": {
+            "object_auroc": 0.9664,
+            "object_ap": 0.9681734863126069,
+            "point_auroc": 0.9786507849266359,
+            "point_ap": 0.7926924608360371
+          },
+          "toffees": {
+            "object_auroc": 0.9159999999999999,
+            "object_ap": 0.9442904485585337,
+            "point_auroc": 0.961434533305696,
+            "point_ap": 0.16592080258280606
+          }
+        }
+      },
+      "64": {
+        "20260915": {
+          "airplane": {
+            "object_auroc": 0.7707999999999999,
+            "object_ap": 0.7953826682551924,
+            "point_auroc": 0.9350017471136564,
+            "point_ap": 0.2621024091585659
+          },
+          "candybar": {
+            "object_auroc": 0.9504,
+            "object_ap": 0.9610342000665886,
+            "point_auroc": 0.9525908981038009,
+            "point_ap": 0.42308883050204815
+          },
+          "car": {
+            "object_auroc": 0.8908,
+            "object_ap": 0.9202350376526501,
+            "point_auroc": 0.9681939843756469,
+            "point_ap": 0.5918732823012667
+          },
+          "chicken": {
+            "object_auroc": 0.8418803418803419,
+            "object_ap": 0.8562779710670292,
+            "point_auroc": 0.8831537244771983,
+            "point_ap": 0.44188107272694027
+          },
+          "diamond": {
+            "object_auroc": 0.9832000000000001,
+            "object_ap": 0.9848047703033506,
+            "point_auroc": 0.9682310030104218,
+            "point_ap": 0.6134563366930921
+          },
+          "duck": {
+            "object_auroc": 0.8264,
+            "object_ap": 0.720977929807488,
+            "point_auroc": 0.9582870226034198,
+            "point_ap": 0.08669385281835455
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.993606800756297,
+            "point_ap": 0.9064566430602891
+          },
+          "gemstone": {
+            "object_auroc": 0.782,
+            "object_ap": 0.673514632348278,
+            "point_auroc": 0.8960179866829501,
+            "point_ap": 0.048077552335589364
+          },
+          "seahorse": {
+            "object_auroc": 0.9984,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9695989065645749,
+            "point_ap": 0.8130639115716242
+          },
+          "shell": {
+            "object_auroc": 0.9350961538461539,
+            "object_ap": 0.8591495998714576,
+            "point_auroc": 0.9878883137231451,
+            "point_ap": 0.7392038384340911
+          },
+          "starfish": {
+            "object_auroc": 0.968,
+            "object_ap": 0.9710678557050748,
+            "point_auroc": 0.977271955491087,
+            "point_ap": 0.7857149211606013
+          },
+          "toffees": {
+            "object_auroc": 0.8975999999999998,
+            "object_ap": 0.9303891552891553,
+            "point_auroc": 0.9496905361730408,
+            "point_ap": 0.15266844939663568
+          }
+        },
+        "20260916": {
+          "airplane": {
+            "object_auroc": 0.7644,
+            "object_ap": 0.7916796685687916,
+            "point_auroc": 0.934924150072203,
+            "point_ap": 0.27351609926938525
+          },
+          "candybar": {
+            "object_auroc": 0.9504,
+            "object_ap": 0.9612578399281082,
+            "point_auroc": 0.9539447487775015,
+            "point_ap": 0.41326482438341566
+          },
+          "car": {
+            "object_auroc": 0.8936000000000001,
+            "object_ap": 0.9242356831930467,
+            "point_auroc": 0.9724220212713813,
+            "point_ap": 0.5824732122825399
+          },
+          "chicken": {
+            "object_auroc": 0.8532763532763533,
+            "object_ap": 0.8765689706359089,
+            "point_auroc": 0.883905261957371,
+            "point_ap": 0.45197819208319373
+          },
+          "diamond": {
+            "object_auroc": 0.984,
+            "object_ap": 0.9857005590461821,
+            "point_auroc": 0.9685894252314192,
+            "point_ap": 0.6087424220382641
+          },
+          "duck": {
+            "object_auroc": 0.8236,
+            "object_ap": 0.7186369350693012,
+            "point_auroc": 0.9592540834759705,
+            "point_ap": 0.08633429724213741
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9946797620398389,
+            "point_ap": 0.9089000535547995
+          },
+          "gemstone": {
+            "object_auroc": 0.7976000000000001,
+            "object_ap": 0.6837273196138721,
+            "point_auroc": 0.9009171940144547,
+            "point_ap": 0.04865602341035648
+          },
+          "seahorse": {
+            "object_auroc": 0.9984000000000001,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9718988968351079,
+            "point_ap": 0.8143625402811875
+          },
+          "shell": {
+            "object_auroc": 0.938301282051282,
+            "object_ap": 0.8670109860816289,
+            "point_auroc": 0.9886630819607944,
+            "point_ap": 0.742838848581755
+          },
+          "starfish": {
+            "object_auroc": 0.9663999999999999,
+            "object_ap": 0.9697876940752056,
+            "point_auroc": 0.9771663043449554,
+            "point_ap": 0.7853618825528177
+          },
+          "toffees": {
+            "object_auroc": 0.8959999999999999,
+            "object_ap": 0.9298037894354969,
+            "point_auroc": 0.9525822256559862,
+            "point_ap": 0.1510066684404482
+          }
+        },
+        "20260917": {
+          "airplane": {
+            "object_auroc": 0.7812,
+            "object_ap": 0.8074613457556294,
+            "point_auroc": 0.9352652415852748,
+            "point_ap": 0.2596859684657024
+          },
+          "candybar": {
+            "object_auroc": 0.9520000000000001,
+            "object_ap": 0.9630924919559662,
+            "point_auroc": 0.9565177288393418,
+            "point_ap": 0.45630622751089667
+          },
+          "car": {
+            "object_auroc": 0.8952000000000001,
+            "object_ap": 0.9241056117407735,
+            "point_auroc": 0.9751969662720494,
+            "point_ap": 0.6190158220391624
+          },
+          "chicken": {
+            "object_auroc": 0.8344017094017093,
+            "object_ap": 0.8429915936265574,
+            "point_auroc": 0.8803922701070016,
+            "point_ap": 0.44086982200036234
+          },
+          "diamond": {
+            "object_auroc": 0.9863999999999999,
+            "object_ap": 0.9875346110835354,
+            "point_auroc": 0.9718823188520211,
+            "point_ap": 0.6369037921768198
+          },
+          "duck": {
+            "object_auroc": 0.83,
+            "object_ap": 0.7251405978974431,
+            "point_auroc": 0.9616191241193746,
+            "point_ap": 0.09058616815075073
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945622845617393,
+            "point_ap": 0.907693240237627
+          },
+          "gemstone": {
+            "object_auroc": 0.7664,
+            "object_ap": 0.6637293649393997,
+            "point_auroc": 0.8979032210276132,
+            "point_ap": 0.049171869982752775
+          },
+          "seahorse": {
+            "object_auroc": 0.9984000000000001,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9717992232890169,
+            "point_ap": 0.813105815507024
+          },
+          "shell": {
+            "object_auroc": 0.938301282051282,
+            "object_ap": 0.8670109860816289,
+            "point_auroc": 0.9870008749247196,
+            "point_ap": 0.7375408604012329
+          },
+          "starfish": {
+            "object_auroc": 0.968,
+            "object_ap": 0.9706130277403444,
+            "point_auroc": 0.9792372584725884,
+            "point_ap": 0.7926180976676814
+          },
+          "toffees": {
+            "object_auroc": 0.9039999999999999,
+            "object_ap": 0.93703451234878,
+            "point_auroc": 0.9581506831796107,
+            "point_ap": 0.1610667177007176
+          }
+        }
+      },
+      "96": {
+        "20260915": {
+          "airplane": {
+            "object_auroc": 0.7448,
+            "object_ap": 0.7631508939694547,
+            "point_auroc": 0.9355775702455134,
+            "point_ap": 0.215622225992001
+          },
+          "candybar": {
+            "object_auroc": 0.9568000000000001,
+            "object_ap": 0.9642624222279985,
+            "point_auroc": 0.9656853581632538,
+            "point_ap": 0.4406953946483598
+          },
+          "car": {
+            "object_auroc": 0.8904000000000001,
+            "object_ap": 0.9193934003429207,
+            "point_auroc": 0.9665361810096473,
+            "point_ap": 0.6075670429316387
+          },
+          "chicken": {
+            "object_auroc": 0.8404558404558405,
+            "object_ap": 0.8621653272943336,
+            "point_auroc": 0.880687983145607,
+            "point_ap": 0.42912112380645623
+          },
+          "diamond": {
+            "object_auroc": 0.976,
+            "object_ap": 0.977733794854185,
+            "point_auroc": 0.971839539078534,
+            "point_ap": 0.6097676731275306
+          },
+          "duck": {
+            "object_auroc": 0.838,
+            "object_ap": 0.7278675625495444,
+            "point_auroc": 0.9626079866479542,
+            "point_ap": 0.09138269210462067
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9929985042614744,
+            "point_ap": 0.9114034581664447
+          },
+          "gemstone": {
+            "object_auroc": 0.7636,
+            "object_ap": 0.6631023449110995,
+            "point_auroc": 0.8932400348853515,
+            "point_ap": 0.047054901545594004
+          },
+          "seahorse": {
+            "object_auroc": 0.9984000000000001,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9704793060196603,
+            "point_ap": 0.8245644867636609
+          },
+          "shell": {
+            "object_auroc": 0.9350961538461539,
+            "object_ap": 0.8591201908746572,
+            "point_auroc": 0.9894686474323697,
+            "point_ap": 0.7454283476387086
+          },
+          "starfish": {
+            "object_auroc": 0.9783999999999999,
+            "object_ap": 0.979860421259813,
+            "point_auroc": 0.979258183985652,
+            "point_ap": 0.8184903332652511
+          },
+          "toffees": {
+            "object_auroc": 0.9024,
+            "object_ap": 0.9355003596379947,
+            "point_auroc": 0.9526879853217408,
+            "point_ap": 0.16323181759650984
+          }
+        },
+        "20260916": {
+          "airplane": {
+            "object_auroc": 0.7352,
+            "object_ap": 0.756711036532487,
+            "point_auroc": 0.9340160184342946,
+            "point_ap": 0.2250410627927535
+          },
+          "candybar": {
+            "object_auroc": 0.9559999999999998,
+            "object_ap": 0.9648711299636582,
+            "point_auroc": 0.9627432106239379,
+            "point_ap": 0.4516394377906199
+          },
+          "car": {
+            "object_auroc": 0.8924000000000001,
+            "object_ap": 0.9198676296023187,
+            "point_auroc": 0.9659980908710265,
+            "point_ap": 0.6096465727133286
+          },
+          "chicken": {
+            "object_auroc": 0.84508547008547,
+            "object_ap": 0.8666156411636695,
+            "point_auroc": 0.8767079237541864,
+            "point_ap": 0.44343889969376715
+          },
+          "diamond": {
+            "object_auroc": 0.9807999999999999,
+            "object_ap": 0.9825226379817681,
+            "point_auroc": 0.9726185112507503,
+            "point_ap": 0.6328832173088381
+          },
+          "duck": {
+            "object_auroc": 0.834,
+            "object_ap": 0.7259683169688708,
+            "point_auroc": 0.9624278580211578,
+            "point_ap": 0.0919258177457553
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9927624213020738,
+            "point_ap": 0.909318290652717
+          },
+          "gemstone": {
+            "object_auroc": 0.766,
+            "object_ap": 0.659827359354074,
+            "point_auroc": 0.8925932501790287,
+            "point_ap": 0.04904313522175157
+          },
+          "seahorse": {
+            "object_auroc": 0.9984000000000001,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9710539180519369,
+            "point_ap": 0.8223799202461324
+          },
+          "shell": {
+            "object_auroc": 0.9326923076923077,
+            "object_ap": 0.8445846595228482,
+            "point_auroc": 0.9886953929637943,
+            "point_ap": 0.744111799917254
+          },
+          "starfish": {
+            "object_auroc": 0.9752000000000001,
+            "object_ap": 0.9767090425874967,
+            "point_auroc": 0.9788138818643999,
+            "point_ap": 0.8127331112806437
+          },
+          "toffees": {
+            "object_auroc": 0.9072,
+            "object_ap": 0.9378262203338559,
+            "point_auroc": 0.9521042656982396,
+            "point_ap": 0.16205594087730563
+          }
+        },
+        "20260917": {
+          "airplane": {
+            "object_auroc": 0.7316,
+            "object_ap": 0.7488147561664271,
+            "point_auroc": 0.9297160113804783,
+            "point_ap": 0.22708594103569832
+          },
+          "candybar": {
+            "object_auroc": 0.9463999999999999,
+            "object_ap": 0.9579100822369568,
+            "point_auroc": 0.953694216814147,
+            "point_ap": 0.38677882919561435
+          },
+          "car": {
+            "object_auroc": 0.8872000000000001,
+            "object_ap": 0.9198484871726265,
+            "point_auroc": 0.967732097547608,
+            "point_ap": 0.5694886077718442
+          },
+          "chicken": {
+            "object_auroc": 0.8443732193732193,
+            "object_ap": 0.8671524232761912,
+            "point_auroc": 0.8771079944039015,
+            "point_ap": 0.4252079014411475
+          },
+          "diamond": {
+            "object_auroc": 0.978,
+            "object_ap": 0.9797085493203055,
+            "point_auroc": 0.9672430781130507,
+            "point_ap": 0.5846403917319887
+          },
+          "duck": {
+            "object_auroc": 0.8172,
+            "object_ap": 0.7133406697197812,
+            "point_auroc": 0.9569495343696618,
+            "point_ap": 0.08362792698592479
+          },
+          "fish": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.992909512091704,
+            "point_ap": 0.9098702261269407
+          },
+          "gemstone": {
+            "object_auroc": 0.7728,
+            "object_ap": 0.6660891727868667,
+            "point_auroc": 0.8910915375919597,
+            "point_ap": 0.04623282854329153
+          },
+          "seahorse": {
+            "object_auroc": 0.9984,
+            "object_ap": 0.998446455505279,
+            "point_auroc": 0.9702312866060185,
+            "point_ap": 0.8190978691534978
+          },
+          "shell": {
+            "object_auroc": 0.936698717948718,
+            "object_ap": 0.8632241497096532,
+            "point_auroc": 0.9878632301987526,
+            "point_ap": 0.7457329926870749
+          },
+          "starfish": {
+            "object_auroc": 0.9696,
+            "object_ap": 0.9728687215059406,
+            "point_auroc": 0.9783647032642828,
+            "point_ap": 0.7936370408276016
+          },
+          "toffees": {
+            "object_auroc": 0.8999999999999999,
+            "object_ap": 0.9313453279869828,
+            "point_auroc": 0.9477119975221675,
+            "point_ap": 0.14886879622095175
+          }
+        }
+      }
+    },
+    "asn": {
+      "8": {
+        "20260915": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9794459065808194,
+            "point_ap": 0.7584257101061491
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9881887906791037,
+            "point_ap": 0.6700058225229796
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9905063829717519,
+            "point_ap": 0.9408789744620183
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.941288422376589,
+            "point_ap": 0.5503797798622655
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9614028335693803,
+            "point_ap": 0.5611072280376066
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9942728620887253,
+            "point_ap": 0.9288861416187257
+          },
+          "bowl1": {
+            "object_auroc": 0.9703703703703703,
+            "object_ap": 0.9813580246913581,
+            "point_auroc": 0.9682365349702061,
+            "point_ap": 0.8416655740055354
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9762298399933684,
+            "point_ap": 0.8150176856309383
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9918789562429043,
+            "point_ap": 0.8779997285300503
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9941744245182915,
+            "point_ap": 0.9082829852715036
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.995471312086081,
+            "point_ap": 0.9305477465289105
+          },
+          "bucket0": {
+            "object_auroc": 0.9841269841269842,
+            "object_ap": 0.9908424908424911,
+            "point_auroc": 0.8910580655446583,
+            "point_ap": 0.29019772104537034
+          },
+          "bucket1": {
+            "object_auroc": 0.9079365079365078,
+            "object_ap": 0.9522745355452125,
+            "point_auroc": 0.9790151324076536,
+            "point_ap": 0.8372119235454468
+          },
+          "cap0": {
+            "object_auroc": 0.8925925925925927,
+            "object_ap": 0.937054644984065,
+            "point_auroc": 0.9772356899360376,
+            "point_ap": 0.9228906605062076
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350876,
+            "object_ap": 0.9432648856990962,
+            "point_auroc": 0.9737223311922681,
+            "point_ap": 0.8624030849551207
+          },
+          "cap4": {
+            "object_auroc": 0.8947368421052632,
+            "object_ap": 0.9436954455103275,
+            "point_auroc": 0.9630773726148428,
+            "point_ap": 0.7316472881840402
+          },
+          "cap5": {
+            "object_auroc": 0.975438596491228,
+            "object_ap": 0.981088169339758,
+            "point_auroc": 0.9978641501351183,
+            "point_ap": 0.7654813833274169
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980866539408648,
+            "point_ap": 0.8809230735008348
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9812275207903272,
+            "point_ap": 0.8431365008041134
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.992053844350623,
+            "point_ap": 0.9141281997465718
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9731120139230571,
+            "point_ap": 0.37725084754299987
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9762019908688776,
+            "point_ap": 0.5008817712762216
+          },
+          "helmet0": {
+            "object_auroc": 0.8463768115942027,
+            "object_ap": 0.9258177137147519,
+            "point_auroc": 0.9534556787213548,
+            "point_ap": 0.765720829342379
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9894539622727849,
+            "point_ap": 0.8573613427158703
+          },
+          "helmet2": {
+            "object_auroc": 0.8289855072463768,
+            "object_ap": 0.9156487629649943,
+            "point_auroc": 0.9415931491895838,
+            "point_ap": 0.7656769821242421
+          },
+          "helmet3": {
+            "object_auroc": 0.990909090909091,
+            "object_ap": 0.993793097548038,
+            "point_auroc": 0.9985845380185785,
+            "point_ap": 0.935730094991845
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9313755280487346,
+            "point_ap": 0.2689596027973233
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9855563005490967,
+            "point_ap": 0.8935095510082519
+          },
+          "shelf0": {
+            "object_auroc": 0.8695652173913043,
+            "object_ap": 0.9280573536244612,
+            "point_auroc": 0.9095613163179275,
+            "point_ap": 0.7222632198207648
+          },
+          "tap0": {
+            "object_auroc": 0.9757575757575758,
+            "object_ap": 0.9847314049586775,
+            "point_auroc": 0.9875788678271428,
+            "point_ap": 0.8542338884611124
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.988022415161331,
+            "point_ap": 0.670775265896088
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9899970189922327,
+            "point_ap": 0.8848636706844273
+          },
+          "vase1": {
+            "object_auroc": 0.9952380952380953,
+            "object_ap": 0.995238095238095,
+            "point_auroc": 0.8784358348764734,
+            "point_ap": 0.6671114822724252
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.979879742640493,
+            "point_ap": 0.31860151571285333
+          },
+          "vase3": {
+            "object_auroc": 0.8575757575757577,
+            "object_ap": 0.9285888576878565,
+            "point_auroc": 0.9737082763974794,
+            "point_ap": 0.8520484820655244
+          },
+          "vase4": {
+            "object_auroc": 0.9696969696969697,
+            "object_ap": 0.9833463949843257,
+            "point_auroc": 0.9860397634625445,
+            "point_ap": 0.9243786949718402
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9903485798937101,
+            "point_ap": 0.9181797250880197
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9987605614528889,
+            "point_ap": 0.9241842756731261
+          },
+          "vase8": {
+            "object_auroc": 0.8363636363636364,
+            "object_ap": 0.9193157855056249,
+            "point_auroc": 0.975835601550925,
+            "point_ap": 0.8780134468562933
+          },
+          "vase9": {
+            "object_auroc": 0.8999999999999999,
+            "object_ap": 0.9441833648321734,
+            "point_auroc": 0.9618976084040227,
+            "point_ap": 0.885374263235537
+          }
+        },
+        "20260916": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9801860119442345,
+            "point_ap": 0.7599196384919171
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9879184953100647,
+            "point_ap": 0.6856949180897012
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9882440673744401,
+            "point_ap": 0.9371211370544903
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9417973510569578,
+            "point_ap": 0.5540280569179106
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9616261230168635,
+            "point_ap": 0.5670789849932805
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9938207355868036,
+            "point_ap": 0.932067187483756
+          },
+          "bowl1": {
+            "object_auroc": 0.9592592592592593,
+            "object_ap": 0.9770723104056438,
+            "point_auroc": 0.9679333821606819,
+            "point_ap": 0.8440503752728531
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.978547953470724,
+            "point_ap": 0.8377066593270309
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.989779950902248,
+            "point_ap": 0.8710372207359866
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9919020431667216,
+            "point_ap": 0.8992547763693912
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9956981349166157,
+            "point_ap": 0.9314256813965797
+          },
+          "bucket0": {
+            "object_auroc": 0.9777777777777777,
+            "object_ap": 0.9880952380952384,
+            "point_auroc": 0.8885163546017243,
+            "point_ap": 0.29104510948036466
+          },
+          "bucket1": {
+            "object_auroc": 0.9015873015873016,
+            "object_ap": 0.9492066547672522,
+            "point_auroc": 0.97824300067343,
+            "point_ap": 0.8376299525215685
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851851,
+            "object_ap": 0.932077309598532,
+            "point_auroc": 0.9772894702023973,
+            "point_ap": 0.9242177865857243
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350876,
+            "object_ap": 0.9421521172733085,
+            "point_auroc": 0.9757469970502564,
+            "point_ap": 0.8642705962811812
+          },
+          "cap4": {
+            "object_auroc": 0.8877192982456141,
+            "object_ap": 0.9404393336281878,
+            "point_auroc": 0.962999178976031,
+            "point_ap": 0.7301125626022563
+          },
+          "cap5": {
+            "object_auroc": 0.9719298245614035,
+            "object_ap": 0.9783361913555819,
+            "point_auroc": 0.9978321328932949,
+            "point_ap": 0.7640471151755152
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.998056684638949,
+            "point_ap": 0.8805025081689282
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9837200448386131,
+            "point_ap": 0.8448583622302099
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9887871308919427,
+            "point_ap": 0.9166232423793923
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9738881249599687,
+            "point_ap": 0.3823621618831355
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9761500253717542,
+            "point_ap": 0.5083330348334607
+          },
+          "helmet0": {
+            "object_auroc": 0.8405797101449275,
+            "object_ap": 0.9256215711845132,
+            "point_auroc": 0.9518795151334811,
+            "point_ap": 0.7662666949845949
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9894888160190873,
+            "point_ap": 0.8579023972354456
+          },
+          "helmet2": {
+            "object_auroc": 0.8376811594202899,
+            "object_ap": 0.9192361992326927,
+            "point_auroc": 0.9449914203735199,
+            "point_ap": 0.7681453399694975
+          },
+          "helmet3": {
+            "object_auroc": 0.990909090909091,
+            "object_ap": 0.993793097548038,
+            "point_auroc": 0.9984583368140566,
+            "point_ap": 0.9354231698702915
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9316617592057699,
+            "point_ap": 0.27005351114147
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.984393769006051,
+            "point_ap": 0.9007096816209518
+          },
+          "shelf0": {
+            "object_auroc": 0.8608695652173912,
+            "object_ap": 0.9243721729262205,
+            "point_auroc": 0.8994825890565671,
+            "point_ap": 0.7065596377055202
+          },
+          "tap0": {
+            "object_auroc": 0.9666666666666668,
+            "object_ap": 0.9780100561320655,
+            "point_auroc": 0.9880237137719404,
+            "point_ap": 0.8592772377293466
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.9866223244937015,
+            "point_ap": 0.6612031969969966
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9901804565406498,
+            "point_ap": 0.8837382915591954
+          },
+          "vase1": {
+            "object_auroc": 0.9904761904761905,
+            "object_ap": 0.9910714285714284,
+            "point_auroc": 0.8766748066701542,
+            "point_ap": 0.6579470484088643
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798845607684512,
+            "point_ap": 0.32138466269586813
+          },
+          "vase3": {
+            "object_auroc": 0.8696969696969696,
+            "object_ap": 0.9323688076629251,
+            "point_auroc": 0.9716528926336574,
+            "point_ap": 0.8523776583469898
+          },
+          "vase4": {
+            "object_auroc": 0.9757575757575758,
+            "object_ap": 0.9878787878787878,
+            "point_auroc": 0.9867879532687905,
+            "point_ap": 0.9239418844604855
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9911432880101957,
+            "point_ap": 0.9205410915758307
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986197100322138,
+            "point_ap": 0.9212227941099359
+          },
+          "vase8": {
+            "object_auroc": 0.8484848484848484,
+            "object_ap": 0.92282784155414,
+            "point_auroc": 0.9792690551226894,
+            "point_ap": 0.8783970137851779
+          },
+          "vase9": {
+            "object_auroc": 0.9060606060606061,
+            "object_ap": 0.9466888179054074,
+            "point_auroc": 0.9597804246594189,
+            "point_ap": 0.8853746409605009
+          }
+        },
+        "20260917": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9792476835502195,
+            "point_ap": 0.7609315176848075
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9865549394889302,
+            "point_ap": 0.6842606558549458
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9899547509950402,
+            "point_ap": 0.9401407194942788
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9450973704733392,
+            "point_ap": 0.5739902406388964
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9636345787213195,
+            "point_ap": 0.5835088949751601
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9941936272279088,
+            "point_ap": 0.9327335674051802
+          },
+          "bowl1": {
+            "object_auroc": 0.9481481481481481,
+            "object_ap": 0.9736160892074872,
+            "point_auroc": 0.9667517337214562,
+            "point_ap": 0.8357401817707334
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.977903505806506,
+            "point_ap": 0.8304895772949716
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9904560218981481,
+            "point_ap": 0.8728942921475908
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.993317735378697,
+            "point_ap": 0.9061301620100898
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9949900816830577,
+            "point_ap": 0.9287539777710202
+          },
+          "bucket0": {
+            "object_auroc": 0.9841269841269842,
+            "object_ap": 0.9908424908424911,
+            "point_auroc": 0.8934623910324905,
+            "point_ap": 0.3128267627706744
+          },
+          "bucket1": {
+            "object_auroc": 0.9428571428571428,
+            "object_ap": 0.9649956366203507,
+            "point_auroc": 0.9768781470891665,
+            "point_ap": 0.8410764862556981
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851852,
+            "object_ap": 0.9338702649518589,
+            "point_auroc": 0.977956499970319,
+            "point_ap": 0.9245066356509531
+          },
+          "cap3": {
+            "object_auroc": 0.8842105263157894,
+            "object_ap": 0.9374357772007977,
+            "point_auroc": 0.9741934886296687,
+            "point_ap": 0.8665418820527274
+          },
+          "cap4": {
+            "object_auroc": 0.9052631578947369,
+            "object_ap": 0.946115288220551,
+            "point_auroc": 0.9706817710711846,
+            "point_ap": 0.7406630516389725
+          },
+          "cap5": {
+            "object_auroc": 0.9929824561403509,
+            "object_ap": 0.9949874686716791,
+            "point_auroc": 0.9979377110301881,
+            "point_ap": 0.7726977307376303
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980908036220146,
+            "point_ap": 0.8814817358984838
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9793613679654852,
+            "point_ap": 0.8420216755229445
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.989712841828473,
+            "point_ap": 0.920433054590625
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9724274809659444,
+            "point_ap": 0.3793698141591197
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9760965807713625,
+            "point_ap": 0.5048369858865315
+          },
+          "helmet0": {
+            "object_auroc": 0.8405797101449275,
+            "object_ap": 0.922463142328593,
+            "point_auroc": 0.950543410245342,
+            "point_ap": 0.772335670668664
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9884550567682375,
+            "point_ap": 0.8553187573290397
+          },
+          "helmet2": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.9308293099015383,
+            "point_auroc": 0.9351519531661178,
+            "point_ap": 0.7639342715044377
+          },
+          "helmet3": {
+            "object_auroc": 0.9818181818181819,
+            "object_ap": 0.9887763751400114,
+            "point_auroc": 0.9985143181192486,
+            "point_ap": 0.934977942746708
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9309389690854013,
+            "point_ap": 0.268392270300269
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9844543359564346,
+            "point_ap": 0.9042163517878203
+          },
+          "shelf0": {
+            "object_auroc": 0.8579710144927536,
+            "object_ap": 0.9221072938949677,
+            "point_auroc": 0.9144102495165369,
+            "point_ap": 0.7223236445746187
+          },
+          "tap0": {
+            "object_auroc": 0.9787878787878789,
+            "object_ap": 0.986699134199134,
+            "point_auroc": 0.9863885172629034,
+            "point_ap": 0.8601436105063824
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.9883242957524397,
+            "point_ap": 0.6672940693822109
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9899089807280383,
+            "point_ap": 0.8909872675001802
+          },
+          "vase1": {
+            "object_auroc": 0.9952380952380953,
+            "object_ap": 0.995238095238095,
+            "point_auroc": 0.8774026281159862,
+            "point_ap": 0.6611533126497322
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798890098483106,
+            "point_ap": 0.32135281769127955
+          },
+          "vase3": {
+            "object_auroc": 0.8484848484848484,
+            "object_ap": 0.9263227513227512,
+            "point_auroc": 0.9721345793880037,
+            "point_ap": 0.8555730698122227
+          },
+          "vase4": {
+            "object_auroc": 0.9696969696969697,
+            "object_ap": 0.9828412328412328,
+            "point_auroc": 0.9861197408354738,
+            "point_ap": 0.9250176651974956
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9898613109123234,
+            "point_ap": 0.9158417281858999
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9990576566349209,
+            "point_ap": 0.922974017767033
+          },
+          "vase8": {
+            "object_auroc": 0.8636363636363635,
+            "object_ap": 0.934066974192366,
+            "point_auroc": 0.9747470840525461,
+            "point_ap": 0.8763004518193386
+          },
+          "vase9": {
+            "object_auroc": 0.903030303030303,
+            "object_ap": 0.9450746304293214,
+            "point_auroc": 0.9621373475456244,
+            "point_ap": 0.8854475443441174
+          }
+        }
+      },
+      "16": {
+        "20260915": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.979585038640643,
+            "point_ap": 0.7585447257102269
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9868066550778449,
+            "point_ap": 0.6769933291928103
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.988184149592138,
+            "point_ap": 0.9360415388993039
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9420803355878231,
+            "point_ap": 0.5481501228212962
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.962826682818887,
+            "point_ap": 0.5738087767696465
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9941268362463498,
+            "point_ap": 0.9309314756367701
+          },
+          "bowl1": {
+            "object_auroc": 0.9740740740740741,
+            "object_ap": 0.9830246913580247,
+            "point_auroc": 0.9675110467003409,
+            "point_ap": 0.8453301556172148
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9799115494734238,
+            "point_ap": 0.8372306645434588
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9918712948318007,
+            "point_ap": 0.8688729819048343
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9889857066495039,
+            "point_ap": 0.8991618933532615
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9960081780410627,
+            "point_ap": 0.9288784295414849
+          },
+          "bucket0": {
+            "object_auroc": 0.9841269841269842,
+            "object_ap": 0.9908424908424911,
+            "point_auroc": 0.8925505059702584,
+            "point_ap": 0.29833195041022786
+          },
+          "bucket1": {
+            "object_auroc": 0.9269841269841269,
+            "object_ap": 0.9579610250016983,
+            "point_auroc": 0.9772764305969275,
+            "point_ap": 0.8353295857444705
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851852,
+            "object_ap": 0.9318946862637347,
+            "point_auroc": 0.9774958009717725,
+            "point_ap": 0.9235672575096413
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350876,
+            "object_ap": 0.9426626374548812,
+            "point_auroc": 0.9734405676895115,
+            "point_ap": 0.8384218355768867
+          },
+          "cap4": {
+            "object_auroc": 0.8877192982456141,
+            "object_ap": 0.9404393336281878,
+            "point_auroc": 0.9681853159572129,
+            "point_ap": 0.7381665143423953
+          },
+          "cap5": {
+            "object_auroc": 0.9859649122807018,
+            "object_ap": 0.9897243107769422,
+            "point_auroc": 0.9977953137993413,
+            "point_ap": 0.7590011392746305
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980871163497859,
+            "point_ap": 0.8818143484950518
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9848565025652048,
+            "point_ap": 0.847056598906802
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9890522442543109,
+            "point_ap": 0.9153023365573091
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9747980324432888,
+            "point_ap": 0.386450850485629
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9760621838927901,
+            "point_ap": 0.49918005868371884
+          },
+          "helmet0": {
+            "object_auroc": 0.8579710144927536,
+            "object_ap": 0.9306763514008478,
+            "point_auroc": 0.9537382875040318,
+            "point_ap": 0.7664778805287435
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9902372070481248,
+            "point_ap": 0.8563307079638336
+          },
+          "helmet2": {
+            "object_auroc": 0.8405797101449275,
+            "object_ap": 0.9213137679519405,
+            "point_auroc": 0.9468000943784158,
+            "point_ap": 0.7677540664411449
+          },
+          "helmet3": {
+            "object_auroc": 0.9878787878787879,
+            "object_ap": 0.9915203702753108,
+            "point_auroc": 0.9985749014053555,
+            "point_ap": 0.9354189020601144
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9311548576709747,
+            "point_ap": 0.2680170818741149
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9851574486849605,
+            "point_ap": 0.8971896297448892
+          },
+          "shelf0": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.9310700122327555,
+            "point_auroc": 0.9051737686814612,
+            "point_ap": 0.7170047888943386
+          },
+          "tap0": {
+            "object_auroc": 0.9515151515151515,
+            "object_ap": 0.9706961924027733,
+            "point_auroc": 0.9871686681883847,
+            "point_ap": 0.8552289090518717
+          },
+          "tap1": {
+            "object_auroc": 0.9592592592592593,
+            "object_ap": 0.9677823029796715,
+            "point_auroc": 0.9873279897660213,
+            "point_ap": 0.6711843195215128
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9913619866461497,
+            "point_ap": 0.8769195724519292
+          },
+          "vase1": {
+            "object_auroc": 0.9952380952380953,
+            "object_ap": 0.995238095238095,
+            "point_auroc": 0.8757388506080798,
+            "point_ap": 0.6640769410596655
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798708880813938,
+            "point_ap": 0.31769768952647426
+          },
+          "vase3": {
+            "object_auroc": 0.8696969696969696,
+            "object_ap": 0.9330345006207073,
+            "point_auroc": 0.9742254129763287,
+            "point_ap": 0.8542064362690265
+          },
+          "vase4": {
+            "object_auroc": 0.9636363636363637,
+            "object_ap": 0.9818428853754939,
+            "point_auroc": 0.9877127842306207,
+            "point_ap": 0.9243880528945594
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9915891688643931,
+            "point_ap": 0.9218922385967113
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9982282866678938,
+            "point_ap": 0.9214089158946615
+          },
+          "vase8": {
+            "object_auroc": 0.8454545454545455,
+            "object_ap": 0.9254485416383811,
+            "point_auroc": 0.9752545091206044,
+            "point_ap": 0.8767164596828696
+          },
+          "vase9": {
+            "object_auroc": 0.9212121212121211,
+            "object_ap": 0.9523784377331286,
+            "point_auroc": 0.9605113878416236,
+            "point_ap": 0.8848309007725778
+          }
+        },
+        "20260916": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9797634353844522,
+            "point_ap": 0.7602964079895353
+          },
+          "bag0": {
+            "object_auroc": 0.9761904761904763,
+            "object_ap": 0.9760531135531134,
+            "point_auroc": 0.9869503500609453,
+            "point_ap": 0.6574912139128468
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9914796593107336,
+            "point_ap": 0.9393044259032408
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.944603751694498,
+            "point_ap": 0.5689402899596839
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9640909634732773,
+            "point_ap": 0.5826123321314143
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9944057199847954,
+            "point_ap": 0.9277296168776491
+          },
+          "bowl1": {
+            "object_auroc": 0.9703703703703703,
+            "object_ap": 0.9813580246913581,
+            "point_auroc": 0.9684707274520746,
+            "point_ap": 0.8440373689996403
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9757199480876274,
+            "point_ap": 0.8292785255611551
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9918705659939375,
+            "point_ap": 0.877083238300021
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9935204197321046,
+            "point_ap": 0.9092402115626269
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.995491274169501,
+            "point_ap": 0.9295617447667132
+          },
+          "bucket0": {
+            "object_auroc": 0.9809523809523809,
+            "object_ap": 0.9894179894179895,
+            "point_auroc": 0.8963439047598283,
+            "point_ap": 0.3062233277653593
+          },
+          "bucket1": {
+            "object_auroc": 0.9301587301587301,
+            "object_ap": 0.9590362938189028,
+            "point_auroc": 0.9788266420681884,
+            "point_ap": 0.8374930029684756
+          },
+          "cap0": {
+            "object_auroc": 0.8777777777777778,
+            "object_ap": 0.9287103062315287,
+            "point_auroc": 0.9770988389033025,
+            "point_ap": 0.9237231867601556
+          },
+          "cap3": {
+            "object_auroc": 0.8842105263157894,
+            "object_ap": 0.9368342324502748,
+            "point_auroc": 0.9749522821032739,
+            "point_ap": 0.8539657907542642
+          },
+          "cap4": {
+            "object_auroc": 0.8912280701754387,
+            "object_ap": 0.9426065162907269,
+            "point_auroc": 0.9627603790011806,
+            "point_ap": 0.7388089796813814
+          },
+          "cap5": {
+            "object_auroc": 0.975438596491228,
+            "object_ap": 0.981088169339758,
+            "point_auroc": 0.9978270218698165,
+            "point_ap": 0.7623150396090967
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9981822501962889,
+            "point_ap": 0.8823683453022919
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9844010297460661,
+            "point_ap": 0.8458893254584452
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9919773338138651,
+            "point_ap": 0.9142527515409097
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9738816587116959,
+            "point_ap": 0.38561894145205816
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9766132078946904,
+            "point_ap": 0.4964804573117192
+          },
+          "helmet0": {
+            "object_auroc": 0.8434782608695652,
+            "object_ap": 0.9251552795031055,
+            "point_auroc": 0.9539587960340818,
+            "point_ap": 0.7676154299412385
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9896797464137033,
+            "point_ap": 0.8556023159407823
+          },
+          "helmet2": {
+            "object_auroc": 0.8318840579710145,
+            "object_ap": 0.9178691182703881,
+            "point_auroc": 0.9407914945105185,
+            "point_ap": 0.7656600790810475
+          },
+          "helmet3": {
+            "object_auroc": 0.9878787878787879,
+            "object_ap": 0.9915203702753108,
+            "point_auroc": 0.9986939417299104,
+            "point_ap": 0.934519233462008
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9310520337005397,
+            "point_ap": 0.2678117745438073
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9860028241583099,
+            "point_ap": 0.889618453933591
+          },
+          "shelf0": {
+            "object_auroc": 0.8724637681159421,
+            "object_ap": 0.9323873577834991,
+            "point_auroc": 0.9143869795952995,
+            "point_ap": 0.7354731472604261
+          },
+          "tap0": {
+            "object_auroc": 0.9636363636363637,
+            "object_ap": 0.976731249299899,
+            "point_auroc": 0.9870773170991478,
+            "point_ap": 0.8502375225787339
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.9861649171985288,
+            "point_ap": 0.6692156662436661
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9914309470109015,
+            "point_ap": 0.88121067337624
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8774760236083334,
+            "point_ap": 0.6739689115675712
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9799631503656532,
+            "point_ap": 0.31812673634457306
+          },
+          "vase3": {
+            "object_auroc": 0.8696969696969696,
+            "object_ap": 0.9330682161327322,
+            "point_auroc": 0.9719532596545946,
+            "point_ap": 0.853133626172309
+          },
+          "vase4": {
+            "object_auroc": 0.9818181818181818,
+            "object_ap": 0.9902597402597402,
+            "point_auroc": 0.9867918951669382,
+            "point_ap": 0.9249738687194983
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9914955251597243,
+            "point_ap": 0.9226053722174636
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.998675131364555,
+            "point_ap": 0.9238522553102817
+          },
+          "vase8": {
+            "object_auroc": 0.8484848484848486,
+            "object_ap": 0.9275916126648514,
+            "point_auroc": 0.9751975794952913,
+            "point_ap": 0.8765043085698059
+          },
+          "vase9": {
+            "object_auroc": 0.9030303030303031,
+            "object_ap": 0.9447022755115118,
+            "point_auroc": 0.9596478646135294,
+            "point_ap": 0.8853403790256141
+          }
+        },
+        "20260917": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9807009001645233,
+            "point_ap": 0.7640722851592261
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9875309730842693,
+            "point_ap": 0.6893255240488764
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9817439155882162,
+            "point_ap": 0.925488360385602
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9401151793581932,
+            "point_ap": 0.5468966773990246
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9612685426529526,
+            "point_ap": 0.565143276532367
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9943318055908732,
+            "point_ap": 0.9330251507390713
+          },
+          "bowl1": {
+            "object_auroc": 0.9777777777777779,
+            "object_ap": 0.9848362855609234,
+            "point_auroc": 0.966848593539259,
+            "point_ap": 0.8443246359550989
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9772386072163093,
+            "point_ap": 0.8472713757193874
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9919860563166021,
+            "point_ap": 0.8702713730489933
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9907103854668279,
+            "point_ap": 0.9005605867558655
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9966231678241827,
+            "point_ap": 0.9291552445796918
+          },
+          "bucket0": {
+            "object_auroc": 0.9809523809523809,
+            "object_ap": 0.9894179894179895,
+            "point_auroc": 0.8899258484410121,
+            "point_ap": 0.29577577284959955
+          },
+          "bucket1": {
+            "object_auroc": 0.9396825396825397,
+            "object_ap": 0.9639321452129337,
+            "point_auroc": 0.977981148018872,
+            "point_ap": 0.8385186505950468
+          },
+          "cap0": {
+            "object_auroc": 0.8703703703703703,
+            "object_ap": 0.9246905112964019,
+            "point_auroc": 0.9773936333992894,
+            "point_ap": 0.9244076946645198
+          },
+          "cap3": {
+            "object_auroc": 0.8912280701754386,
+            "object_ap": 0.9400031172290666,
+            "point_auroc": 0.9765500671962423,
+            "point_ap": 0.8744359552879948
+          },
+          "cap4": {
+            "object_auroc": 0.8877192982456141,
+            "object_ap": 0.9425696594427242,
+            "point_auroc": 0.9631216168840717,
+            "point_ap": 0.7331491390313174
+          },
+          "cap5": {
+            "object_auroc": 0.975438596491228,
+            "object_ap": 0.981088169339758,
+            "point_auroc": 0.9978496858472531,
+            "point_ap": 0.7643348610272267
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980661976825711,
+            "point_ap": 0.8811419529093603
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9843783676419292,
+            "point_ap": 0.8462211839089281
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9835828449213831,
+            "point_ap": 0.9116596017103662
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9739571639308621,
+            "point_ap": 0.38678677724106036
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9750184551370644,
+            "point_ap": 0.4987679297051521
+          },
+          "helmet0": {
+            "object_auroc": 0.8434782608695651,
+            "object_ap": 0.9262797597078248,
+            "point_auroc": 0.9540078603829223,
+            "point_ap": 0.7720906704392103
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9901006094372158,
+            "point_ap": 0.8573052602638624
+          },
+          "helmet2": {
+            "object_auroc": 0.8115942028985507,
+            "object_ap": 0.9101394223243164,
+            "point_auroc": 0.9345511548404853,
+            "point_ap": 0.7646514238534321
+          },
+          "helmet3": {
+            "object_auroc": 0.9878787878787879,
+            "object_ap": 0.9915203702753108,
+            "point_auroc": 0.9985066370062099,
+            "point_ap": 0.9343163260649499
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9305741419794723,
+            "point_ap": 0.26839334741393195
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.981670873787977,
+            "point_ap": 0.90056264194928
+          },
+          "shelf0": {
+            "object_auroc": 0.8550724637681159,
+            "object_ap": 0.9255460972760003,
+            "point_auroc": 0.9007434704453922,
+            "point_ap": 0.6989475077857562
+          },
+          "tap0": {
+            "object_auroc": 0.9606060606060607,
+            "object_ap": 0.9746749722436221,
+            "point_auroc": 0.9866434156104137,
+            "point_ap": 0.8628910517741524
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.9843277483505569,
+            "point_ap": 0.6726271341939447
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9909836970610468,
+            "point_ap": 0.8846388352696226
+          },
+          "vase1": {
+            "object_auroc": 0.9904761904761905,
+            "object_ap": 0.9910714285714284,
+            "point_auroc": 0.8755662214347483,
+            "point_ap": 0.6580942628040041
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9796679349844591,
+            "point_ap": 0.31807027121394127
+          },
+          "vase3": {
+            "object_auroc": 0.8484848484848485,
+            "object_ap": 0.9250549331194491,
+            "point_auroc": 0.9719614046954868,
+            "point_ap": 0.8527308919067043
+          },
+          "vase4": {
+            "object_auroc": 0.9636363636363636,
+            "object_ap": 0.9793539793539792,
+            "point_auroc": 0.9851181249312617,
+            "point_ap": 0.9198036437127877
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9918653962611689,
+            "point_ap": 0.9206457319653247
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986117299867374,
+            "point_ap": 0.921507876328929
+          },
+          "vase8": {
+            "object_auroc": 0.8424242424242425,
+            "object_ap": 0.9232986833719219,
+            "point_auroc": 0.9691811348736321,
+            "point_ap": 0.8755536059202575
+          },
+          "vase9": {
+            "object_auroc": 0.9060606060606061,
+            "object_ap": 0.9464732318279228,
+            "point_auroc": 0.9603857131910775,
+            "point_ap": 0.8838471635861715
+          }
+        }
+      },
+      "32": {
+        "20260915": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.979763306862377,
+            "point_ap": 0.757753881650115
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.987534643292793,
+            "point_ap": 0.6811767834359741
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9870062849801629,
+            "point_ap": 0.9346235425425297
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9431692739133313,
+            "point_ap": 0.5502366864708849
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9649230742699662,
+            "point_ap": 0.5891583438809881
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945620538012278,
+            "point_ap": 0.9324502916302131
+          },
+          "bowl1": {
+            "object_auroc": 0.9851851851851853,
+            "object_ap": 0.9889770723104057,
+            "point_auroc": 0.9675435826568937,
+            "point_ap": 0.8479239906802174
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9846489349594006,
+            "point_ap": 0.8660393583637094
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9909582975300568,
+            "point_ap": 0.8730371165100207
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9877231545995075,
+            "point_ap": 0.8971136045018541
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9963222183127576,
+            "point_ap": 0.9281597735401337
+          },
+          "bucket0": {
+            "object_auroc": 0.9777777777777777,
+            "object_ap": 0.9880952380952384,
+            "point_auroc": 0.8956880126656481,
+            "point_ap": 0.29689006753613134
+          },
+          "bucket1": {
+            "object_auroc": 0.9365079365079365,
+            "object_ap": 0.9643688345442734,
+            "point_auroc": 0.9787575019055026,
+            "point_ap": 0.8367129160933896
+          },
+          "cap0": {
+            "object_auroc": 0.874074074074074,
+            "object_ap": 0.9278595562205403,
+            "point_auroc": 0.9770271156956695,
+            "point_ap": 0.9251561726499926
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350876,
+            "object_ap": 0.9426626374548812,
+            "point_auroc": 0.9754614494718064,
+            "point_ap": 0.8416063045924274
+          },
+          "cap4": {
+            "object_auroc": 0.9052631578947368,
+            "object_ap": 0.9474648158858685,
+            "point_auroc": 0.9626374777936993,
+            "point_ap": 0.7271818250307278
+          },
+          "cap5": {
+            "object_auroc": 0.9824561403508771,
+            "object_ap": 0.986800334168755,
+            "point_auroc": 0.9963632323918302,
+            "point_ap": 0.7547789140002741
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9981020296374441,
+            "point_ap": 0.8808495594474826
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9870251998377879,
+            "point_ap": 0.8476155340813107
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9889720450762638,
+            "point_ap": 0.9182843889644425
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9759987784473283,
+            "point_ap": 0.3981790374781003
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9762835158382656,
+            "point_ap": 0.5124076784578955
+          },
+          "helmet0": {
+            "object_auroc": 0.8811594202898549,
+            "object_ap": 0.9433221477179548,
+            "point_auroc": 0.9539781724056251,
+            "point_ap": 0.7629879532956835
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9920697303318835,
+            "point_ap": 0.8580035611420588
+          },
+          "helmet2": {
+            "object_auroc": 0.8202898550724638,
+            "object_ap": 0.9158888410723169,
+            "point_auroc": 0.9454560510270478,
+            "point_ap": 0.7722022446076983
+          },
+          "helmet3": {
+            "object_auroc": 0.9939393939393939,
+            "object_ap": 0.9959575997125403,
+            "point_auroc": 0.9985721223429946,
+            "point_ap": 0.9343439188792728
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9314929090735733,
+            "point_ap": 0.27574399535757893
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9848137058041788,
+            "point_ap": 0.9001840474404823
+          },
+          "shelf0": {
+            "object_auroc": 0.8405797101449275,
+            "object_ap": 0.9120165779594759,
+            "point_auroc": 0.9075702181433803,
+            "point_ap": 0.7182350768965442
+          },
+          "tap0": {
+            "object_auroc": 0.9515151515151515,
+            "object_ap": 0.9716030441716939,
+            "point_auroc": 0.9874634965745513,
+            "point_ap": 0.8597924381179498
+          },
+          "tap1": {
+            "object_auroc": 0.962962962962963,
+            "object_ap": 0.9727937267410953,
+            "point_auroc": 0.9850755363187098,
+            "point_ap": 0.6731388084684125
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9912209984667211,
+            "point_ap": 0.8762811822210703
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8763651274641117,
+            "point_ap": 0.6656488232781682
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9800076434999931,
+            "point_ap": 0.32301179114058143
+          },
+          "vase3": {
+            "object_auroc": 0.8787878787878788,
+            "object_ap": 0.9368001713429,
+            "point_auroc": 0.9740415835328007,
+            "point_ap": 0.8576540202246353
+          },
+          "vase4": {
+            "object_auroc": 0.9666666666666666,
+            "object_ap": 0.9815184815184814,
+            "point_auroc": 0.9865131373381019,
+            "point_ap": 0.9209877181354478
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9927569425434742,
+            "point_ap": 0.9244206827269243
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9985127236164317,
+            "point_ap": 0.9225533551222336
+          },
+          "vase8": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.9328520670986742,
+            "point_auroc": 0.9754218684558649,
+            "point_ap": 0.8784763319971653
+          },
+          "vase9": {
+            "object_auroc": 0.9303030303030304,
+            "object_ap": 0.9574940907229306,
+            "point_auroc": 0.9599611873322895,
+            "point_ap": 0.8840083024374686
+          }
+        },
+        "20260916": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9800931518548728,
+            "point_ap": 0.7604592635755468
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9873127047177448,
+            "point_ap": 0.6994402203469501
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9794086910725371,
+            "point_ap": 0.9194262112894589
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9388177540443192,
+            "point_ap": 0.527162662014915
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9614328076236044,
+            "point_ap": 0.5658084117715758
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9937648334625531,
+            "point_ap": 0.9352582879208226
+          },
+          "bowl1": {
+            "object_auroc": 0.9851851851851853,
+            "object_ap": 0.9889770723104057,
+            "point_auroc": 0.9665072484164485,
+            "point_ap": 0.8478895739909699
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9852066802568572,
+            "point_ap": 0.8630897337239878
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9899310220955309,
+            "point_ap": 0.8671683042955115
+          },
+          "bowl4": {
+            "object_auroc": 0.9777777777777779,
+            "object_ap": 0.9837301587301588,
+            "point_auroc": 0.9883129074700351,
+            "point_ap": 0.8923078637110768
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.99683122160516,
+            "point_ap": 0.9274800934706462
+          },
+          "bucket0": {
+            "object_auroc": 0.9714285714285714,
+            "object_ap": 0.985714285714286,
+            "point_auroc": 0.8862516503629645,
+            "point_ap": 0.2627802404782931
+          },
+          "bucket1": {
+            "object_auroc": 0.9365079365079365,
+            "object_ap": 0.9624413582040034,
+            "point_auroc": 0.9752812299733202,
+            "point_ap": 0.8339260028855805
+          },
+          "cap0": {
+            "object_auroc": 0.8629629629629629,
+            "object_ap": 0.9213286302175192,
+            "point_auroc": 0.9778331517497525,
+            "point_ap": 0.9256081944711525
+          },
+          "cap3": {
+            "object_auroc": 0.9017543859649123,
+            "object_ap": 0.9452869790575509,
+            "point_auroc": 0.9766262710525461,
+            "point_ap": 0.8681347682219446
+          },
+          "cap4": {
+            "object_auroc": 0.9157894736842105,
+            "object_ap": 0.9505012531328318,
+            "point_auroc": 0.9653484394454406,
+            "point_ap": 0.7354007698531984
+          },
+          "cap5": {
+            "object_auroc": 0.9929824561403509,
+            "object_ap": 0.9949874686716791,
+            "point_auroc": 0.9984029169467862,
+            "point_ap": 0.760567756566435
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9979625420476257,
+            "point_ap": 0.8791680281750136
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9866199350589531,
+            "point_ap": 0.8468767369467021
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9794312795514677,
+            "point_ap": 0.9076367025815182
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9765651738287351,
+            "point_ap": 0.4021959743212754
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9735433566821161,
+            "point_ap": 0.5172430375726679
+          },
+          "helmet0": {
+            "object_auroc": 0.8608695652173913,
+            "object_ap": 0.9335152009132355,
+            "point_auroc": 0.9550106796906046,
+            "point_ap": 0.7646867419130894
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9915498187907243,
+            "point_ap": 0.8578269830299383
+          },
+          "helmet2": {
+            "object_auroc": 0.8376811594202898,
+            "object_ap": 0.9200902299367771,
+            "point_auroc": 0.9404709138701413,
+            "point_ap": 0.7654037464458755
+          },
+          "helmet3": {
+            "object_auroc": 0.9939393939393939,
+            "object_ap": 0.9959575997125403,
+            "point_auroc": 0.9983610328323946,
+            "point_ap": 0.9322159759905169
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9314236718927285,
+            "point_ap": 0.27724114263721694
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9800488780541053,
+            "point_ap": 0.901670778398634
+          },
+          "shelf0": {
+            "object_auroc": 0.808695652173913,
+            "object_ap": 0.9014138964591156,
+            "point_auroc": 0.8931609677752252,
+            "point_ap": 0.684474725823207
+          },
+          "tap0": {
+            "object_auroc": 0.9545454545454546,
+            "object_ap": 0.9719277194963691,
+            "point_auroc": 0.9855524944237065,
+            "point_ap": 0.8684823089184064
+          },
+          "tap1": {
+            "object_auroc": 0.9666666666666668,
+            "object_ap": 0.9749582289055974,
+            "point_auroc": 0.9845102253806514,
+            "point_ap": 0.6809170653537766
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9915662449133941,
+            "point_ap": 0.8790637530674086
+          },
+          "vase1": {
+            "object_auroc": 0.9952380952380953,
+            "object_ap": 0.995238095238095,
+            "point_auroc": 0.8769138937533327,
+            "point_ap": 0.6523122139167642
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9793251134366137,
+            "point_ap": 0.32435531545408114
+          },
+          "vase3": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.931865714930231,
+            "point_auroc": 0.9693680493748129,
+            "point_ap": 0.8504277244158889
+          },
+          "vase4": {
+            "object_auroc": 0.9393939393939394,
+            "object_ap": 0.9693526170798896,
+            "point_auroc": 0.9854763244075581,
+            "point_ap": 0.9164237530314971
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9938806411059191,
+            "point_ap": 0.9251302522641237
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986820961389584,
+            "point_ap": 0.9184200503069623
+          },
+          "vase8": {
+            "object_auroc": 0.8484848484848485,
+            "object_ap": 0.9249483850076354,
+            "point_auroc": 0.9605007502930436,
+            "point_ap": 0.8722341340823804
+          },
+          "vase9": {
+            "object_auroc": 0.9333333333333333,
+            "object_ap": 0.9580391530589156,
+            "point_auroc": 0.9584401034406692,
+            "point_ap": 0.8828398417873442
+          }
+        },
+        "20260917": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.980810790335527,
+            "point_ap": 0.7625810032604058
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9878993053980438,
+            "point_ap": 0.6902001107818324
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9815692966631173,
+            "point_ap": 0.925247685669757
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.939548288797855,
+            "point_ap": 0.5310227473446594
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9619300332789937,
+            "point_ap": 0.5627798443617338
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9941238468679481,
+            "point_ap": 0.9349696335130728
+          },
+          "bowl1": {
+            "object_auroc": 0.9851851851851853,
+            "object_ap": 0.9889770723104057,
+            "point_auroc": 0.9656604249451359,
+            "point_ap": 0.8469311653294391
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9808542156963782,
+            "point_ap": 0.8496218528699281
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9908973935191666,
+            "point_ap": 0.8650854131925615
+          },
+          "bowl4": {
+            "object_auroc": 0.9777777777777779,
+            "object_ap": 0.9837301587301588,
+            "point_auroc": 0.9877562483883539,
+            "point_ap": 0.8908865079649302
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9970599719612672,
+            "point_ap": 0.9263715722846603
+          },
+          "bucket0": {
+            "object_auroc": 0.9714285714285714,
+            "object_ap": 0.985714285714286,
+            "point_auroc": 0.8883096101750025,
+            "point_ap": 0.26360899454455605
+          },
+          "bucket1": {
+            "object_auroc": 0.946031746031746,
+            "object_ap": 0.9677835894083036,
+            "point_auroc": 0.9755095101773883,
+            "point_ap": 0.8328660896458124
+          },
+          "cap0": {
+            "object_auroc": 0.8629629629629629,
+            "object_ap": 0.9220958837017743,
+            "point_auroc": 0.9772922533881128,
+            "point_ap": 0.9260978119738221
+          },
+          "cap3": {
+            "object_auroc": 0.8947368421052632,
+            "object_ap": 0.9417713718577332,
+            "point_auroc": 0.9763501395457995,
+            "point_ap": 0.8702571760867376
+          },
+          "cap4": {
+            "object_auroc": 0.9157894736842105,
+            "object_ap": 0.9513863845133192,
+            "point_auroc": 0.9630413822457615,
+            "point_ap": 0.7311159155279244
+          },
+          "cap5": {
+            "object_auroc": 0.9789473684210526,
+            "object_ap": 0.9837043589365568,
+            "point_auroc": 0.9954571553357133,
+            "point_ap": 0.757531185344148
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9979938299917526,
+            "point_ap": 0.8803518094755661
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9867932746857442,
+            "point_ap": 0.8469801962832779
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9807733612051379,
+            "point_ap": 0.9101402137766477
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9767840126888643,
+            "point_ap": 0.4071366888222647
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9746773986268502,
+            "point_ap": 0.5142735959539304
+          },
+          "helmet0": {
+            "object_auroc": 0.8579710144927536,
+            "object_ap": 0.9306763514008478,
+            "point_auroc": 0.9544490433127975,
+            "point_ap": 0.7641062996334651
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9922271974147657,
+            "point_ap": 0.8596300248722372
+          },
+          "helmet2": {
+            "object_auroc": 0.8173913043478263,
+            "object_ap": 0.9148604851290272,
+            "point_auroc": 0.940100720281337,
+            "point_ap": 0.7645894665528452
+          },
+          "helmet3": {
+            "object_auroc": 0.9878787878787879,
+            "object_ap": 0.9915203702753108,
+            "point_auroc": 0.9983615397126777,
+            "point_ap": 0.9326692270534466
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9306310821185426,
+            "point_ap": 0.27502141449694506
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9813639386540198,
+            "point_ap": 0.9026884447424723
+          },
+          "shelf0": {
+            "object_auroc": 0.8405797101449275,
+            "object_ap": 0.9195022936710915,
+            "point_auroc": 0.8918419634263136,
+            "point_ap": 0.6901227357863908
+          },
+          "tap0": {
+            "object_auroc": 0.9515151515151515,
+            "object_ap": 0.9697746094485225,
+            "point_auroc": 0.9853368313495877,
+            "point_ap": 0.8672205411262944
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9656989696463381,
+            "point_auroc": 0.9805385400449751,
+            "point_ap": 0.6793049073141496
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.991013763027851,
+            "point_ap": 0.8778459728790252
+          },
+          "vase1": {
+            "object_auroc": 0.9952380952380953,
+            "object_ap": 0.995238095238095,
+            "point_auroc": 0.8734377378741774,
+            "point_ap": 0.6558439997001114
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9792048790193373,
+            "point_ap": 0.32209326237217734
+          },
+          "vase3": {
+            "object_auroc": 0.8454545454545455,
+            "object_ap": 0.9236426161898907,
+            "point_auroc": 0.969875889452071,
+            "point_ap": 0.8490726494664311
+          },
+          "vase4": {
+            "object_auroc": 0.9303030303030303,
+            "object_ap": 0.9652832674571803,
+            "point_auroc": 0.9845730309797432,
+            "point_ap": 0.9135070533501575
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9937622666984536,
+            "point_ap": 0.9244209992331849
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9984196879009372,
+            "point_ap": 0.9173038162331342
+          },
+          "vase8": {
+            "object_auroc": 0.8515151515151516,
+            "object_ap": 0.9277108364006759,
+            "point_auroc": 0.9692302962063053,
+            "point_ap": 0.8740983476257039
+          },
+          "vase9": {
+            "object_auroc": 0.9363636363636364,
+            "object_ap": 0.9613114854494162,
+            "point_auroc": 0.9583083281382876,
+            "point_ap": 0.8810991838834505
+          }
+        }
+      },
+      "64": {
+        "20260915": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798396170711836,
+            "point_ap": 0.7599128461332599
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9872160015381863,
+            "point_ap": 0.6634926805676257
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9915745125896083,
+            "point_ap": 0.9373216849098771
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9423066701578229,
+            "point_ap": 0.540577488479177
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9637552636415265,
+            "point_ap": 0.5657250274981482
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9948383449722363,
+            "point_ap": 0.9327039018299582
+          },
+          "bowl1": {
+            "object_auroc": 0.9888888888888889,
+            "object_ap": 0.991358024691358,
+            "point_auroc": 0.9663269758562348,
+            "point_ap": 0.8458547226107792
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.986146159526886,
+            "point_ap": 0.8730662091611465
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9921312080212746,
+            "point_ap": 0.8735728541688034
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.991051018953183,
+            "point_ap": 0.9053984151467183
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9965593630902176,
+            "point_ap": 0.9251977235492417
+          },
+          "bucket0": {
+            "object_auroc": 0.9809523809523809,
+            "object_ap": 0.9894179894179895,
+            "point_auroc": 0.9009061923533273,
+            "point_ap": 0.31440416073759453
+          },
+          "bucket1": {
+            "object_auroc": 0.9428571428571428,
+            "object_ap": 0.9654938612565065,
+            "point_auroc": 0.9772690427403883,
+            "point_ap": 0.8398672266264305
+          },
+          "cap0": {
+            "object_auroc": 0.8814814814814815,
+            "object_ap": 0.9338292426527721,
+            "point_auroc": 0.9769088051808147,
+            "point_ap": 0.9256186965004171
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350877,
+            "object_ap": 0.9437080316891298,
+            "point_auroc": 0.9755539474025516,
+            "point_ap": 0.8755109289467624
+          },
+          "cap4": {
+            "object_auroc": 0.8964912280701756,
+            "object_ap": 0.9447368421052629,
+            "point_auroc": 0.9629466645360187,
+            "point_ap": 0.7406782684571334
+          },
+          "cap5": {
+            "object_auroc": 0.968421052631579,
+            "object_ap": 0.9761716891910797,
+            "point_auroc": 0.9971263581465842,
+            "point_ap": 0.7570739739247045
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980924386625726,
+            "point_ap": 0.8840515351644632
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9867155808729237,
+            "point_ap": 0.8467311789425864
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9911895510298125,
+            "point_ap": 0.9198500303816732
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9778933373106072,
+            "point_ap": 0.4299914746285078
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9769526192051046,
+            "point_ap": 0.4900384077873845
+          },
+          "helmet0": {
+            "object_auroc": 0.8840579710144927,
+            "object_ap": 0.9409882282445998,
+            "point_auroc": 0.955402403383346,
+            "point_ap": 0.7667733263522093
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.992609576488998,
+            "point_ap": 0.8628205626282259
+          },
+          "helmet2": {
+            "object_auroc": 0.8115942028985508,
+            "object_ap": 0.9130899191320642,
+            "point_auroc": 0.9404717843805989,
+            "point_ap": 0.7665757047538336
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9985804830814538,
+            "point_ap": 0.9306525529582694
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9294751178218775,
+            "point_ap": 0.257653254777676
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9853188699543791,
+            "point_ap": 0.8980798637385174
+          },
+          "shelf0": {
+            "object_auroc": 0.8405797101449276,
+            "object_ap": 0.919904443382704,
+            "point_auroc": 0.9113374529644637,
+            "point_ap": 0.7199217957260293
+          },
+          "tap0": {
+            "object_auroc": 0.9424242424242424,
+            "object_ap": 0.9663183882503656,
+            "point_auroc": 0.9860532233305569,
+            "point_ap": 0.8641788427483181
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555556,
+            "object_ap": 0.9673452199338928,
+            "point_auroc": 0.9833284638638383,
+            "point_ap": 0.6812087338639565
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.991438904855559,
+            "point_ap": 0.879399776819726
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8840690221811078,
+            "point_ap": 0.6735000480419857
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9797841721592461,
+            "point_ap": 0.3069648093200228
+          },
+          "vase3": {
+            "object_auroc": 0.8484848484848485,
+            "object_ap": 0.9262028057066021,
+            "point_auroc": 0.9733799287701576,
+            "point_ap": 0.8590055123653867
+          },
+          "vase4": {
+            "object_auroc": 0.9393939393939393,
+            "object_ap": 0.9683354803536646,
+            "point_auroc": 0.9847922980708554,
+            "point_ap": 0.9163317843114648
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9940775876692656,
+            "point_ap": 0.9261971524969352
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9979326242203695,
+            "point_ap": 0.9236698289152652
+          },
+          "vase8": {
+            "object_auroc": 0.8606060606060606,
+            "object_ap": 0.9328513174575792,
+            "point_auroc": 0.9654590581435669,
+            "point_ap": 0.8756505736368683
+          },
+          "vase9": {
+            "object_auroc": 0.9393939393939394,
+            "object_ap": 0.9625430125430123,
+            "point_auroc": 0.9629948613565459,
+            "point_ap": 0.884529699885664
+          }
+        },
+        "20260916": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9791263503811182,
+            "point_ap": 0.7482913261441316
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9867282085216309,
+            "point_ap": 0.6528813022613702
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.992685434579167,
+            "point_ap": 0.9391088410024203
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.941103120203953,
+            "point_ap": 0.5388308267289249
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9640551260544932,
+            "point_ap": 0.5717848135689938
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.994566007466569,
+            "point_ap": 0.9300885812873222
+          },
+          "bowl1": {
+            "object_auroc": 0.9851851851851853,
+            "object_ap": 0.9889770723104057,
+            "point_auroc": 0.966236250262067,
+            "point_ap": 0.8496856012462471
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9846914505354323,
+            "point_ap": 0.865472252522969
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9947594149148304,
+            "point_ap": 0.8750634152489265
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.988075120004986,
+            "point_ap": 0.9061874231422732
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.996768588402495,
+            "point_ap": 0.9226140500913397
+          },
+          "bucket0": {
+            "object_auroc": 0.9746031746031746,
+            "object_ap": 0.9868637110016423,
+            "point_auroc": 0.9009839075120853,
+            "point_ap": 0.29718311262550073
+          },
+          "bucket1": {
+            "object_auroc": 0.9301587301587302,
+            "object_ap": 0.9594262264668998,
+            "point_auroc": 0.9778660352045071,
+            "point_ap": 0.8342610825162471
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851851,
+            "object_ap": 0.9341626794258373,
+            "point_auroc": 0.9773332689157073,
+            "point_ap": 0.9263937329430338
+          },
+          "cap3": {
+            "object_auroc": 0.9157894736842105,
+            "object_ap": 0.9513037575823615,
+            "point_auroc": 0.9743138533355873,
+            "point_ap": 0.8526135814875571
+          },
+          "cap4": {
+            "object_auroc": 0.9210526315789473,
+            "object_ap": 0.9505012531328321,
+            "point_auroc": 0.9630184605059523,
+            "point_ap": 0.7337383533099288
+          },
+          "cap5": {
+            "object_auroc": 0.9614035087719298,
+            "object_ap": 0.971939765508355,
+            "point_auroc": 0.9961985465663217,
+            "point_ap": 0.7420185127797151
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9981294220295526,
+            "point_ap": 0.8851627686876012
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9864794583092921,
+            "point_ap": 0.8445860016232505
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9912949596140075,
+            "point_ap": 0.9153037817846834
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9794528351011467,
+            "point_ap": 0.454644446353108
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.976740685617106,
+            "point_ap": 0.5078659812138341
+          },
+          "helmet0": {
+            "object_auroc": 0.863768115942029,
+            "object_ap": 0.9324973222764245,
+            "point_auroc": 0.9543404627329117,
+            "point_ap": 0.750461828539227
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9929328177873976,
+            "point_ap": 0.8663219867448767
+          },
+          "helmet2": {
+            "object_auroc": 0.8318840579710145,
+            "object_ap": 0.9210683721553286,
+            "point_auroc": 0.9388182032484473,
+            "point_ap": 0.7679787539141275
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9985908577779761,
+            "point_ap": 0.9319988118339628
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9314270419275004,
+            "point_ap": 0.25602403924189543
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9862061966714346,
+            "point_ap": 0.8926014725238746
+          },
+          "shelf0": {
+            "object_auroc": 0.8115942028985508,
+            "object_ap": 0.9075317140374684,
+            "point_auroc": 0.9164643423974304,
+            "point_ap": 0.7401370386910417
+          },
+          "tap0": {
+            "object_auroc": 0.9515151515151516,
+            "object_ap": 0.9730455822002002,
+            "point_auroc": 0.9853666481174648,
+            "point_ap": 0.8564047292377199
+          },
+          "tap1": {
+            "object_auroc": 0.962962962962963,
+            "object_ap": 0.9727937267410953,
+            "point_auroc": 0.9818355824415792,
+            "point_ap": 0.682923259125272
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9911798032983942,
+            "point_ap": 0.8660902722210759
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8855321068275914,
+            "point_ap": 0.6768941766865365
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.980192798201271,
+            "point_ap": 0.3123752609544015
+          },
+          "vase3": {
+            "object_auroc": 0.8575757575757577,
+            "object_ap": 0.9280362740707566,
+            "point_auroc": 0.977598397735117,
+            "point_ap": 0.8594455487851824
+          },
+          "vase4": {
+            "object_auroc": 0.9545454545454546,
+            "object_ap": 0.9758977581558226,
+            "point_auroc": 0.9861981970769039,
+            "point_ap": 0.919691440907872
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9939918553020101,
+            "point_ap": 0.9265917192484854
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9977758739367121,
+            "point_ap": 0.9234876134736203
+          },
+          "vase8": {
+            "object_auroc": 0.8484848484848484,
+            "object_ap": 0.9236704553690198,
+            "point_auroc": 0.9755652661812544,
+            "point_ap": 0.8772053645635557
+          },
+          "vase9": {
+            "object_auroc": 0.9242424242424242,
+            "object_ap": 0.958141858141858,
+            "point_auroc": 0.9608848227595808,
+            "point_ap": 0.8835779843732221
+          }
+        },
+        "20260917": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9788462631520343,
+            "point_ap": 0.745513921749
+          },
+          "bag0": {
+            "object_auroc": 0.9714285714285714,
+            "object_ap": 0.9713435374149659,
+            "point_auroc": 0.9859185273134897,
+            "point_ap": 0.630510911832277
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9906033893744975,
+            "point_ap": 0.937772438403477
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9403446074396014,
+            "point_ap": 0.5383917479327629
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9651822735929891,
+            "point_ap": 0.5807294340319186
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9948225266072029,
+            "point_ap": 0.9292766388166838
+          },
+          "bowl1": {
+            "object_auroc": 0.9888888888888889,
+            "object_ap": 0.991358024691358,
+            "point_auroc": 0.9682429836930959,
+            "point_ap": 0.8451671093355846
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9847933237129334,
+            "point_ap": 0.862392412616716
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9931272156488834,
+            "point_ap": 0.8821983076780867
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9920842109306984,
+            "point_ap": 0.9139430864804516
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9953768737259361,
+            "point_ap": 0.9245361469312199
+          },
+          "bucket0": {
+            "object_auroc": 0.9714285714285714,
+            "object_ap": 0.985714285714286,
+            "point_auroc": 0.9053617610525724,
+            "point_ap": 0.32835303284502343
+          },
+          "bucket1": {
+            "object_auroc": 0.9365079365079365,
+            "object_ap": 0.9608382845224952,
+            "point_auroc": 0.9763803974957523,
+            "point_ap": 0.841698490155989
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851851,
+            "object_ap": 0.9341626794258373,
+            "point_auroc": 0.977958985356326,
+            "point_ap": 0.9255024666482853
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350877,
+            "object_ap": 0.9442336679488381,
+            "point_auroc": 0.9719983587914014,
+            "point_ap": 0.8688902868717413
+          },
+          "cap4": {
+            "object_auroc": 0.8912280701754387,
+            "object_ap": 0.9404393336281878,
+            "point_auroc": 0.9682822652259263,
+            "point_ap": 0.7391049867811834
+          },
+          "cap5": {
+            "object_auroc": 0.9964912280701754,
+            "object_ap": 0.9973684210526312,
+            "point_auroc": 0.9983307099230229,
+            "point_ap": 0.7470967780517075
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.998134703924187,
+            "point_ap": 0.8837587413952874
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9850744883021775,
+            "point_ap": 0.8452433617177842
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.99083388197699,
+            "point_ap": 0.9163648551331901
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9764830013338266,
+            "point_ap": 0.42373175493161147
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9762852845552918,
+            "point_ap": 0.48915063896857985
+          },
+          "helmet0": {
+            "object_auroc": 0.8434782608695652,
+            "object_ap": 0.9240945353653703,
+            "point_auroc": 0.954903310412129,
+            "point_ap": 0.7648064648879737
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9921027707430758,
+            "point_ap": 0.8638603722746783
+          },
+          "helmet2": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.9340117734836924,
+            "point_auroc": 0.9339611598201328,
+            "point_ap": 0.7652714456457379
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.998604383312151,
+            "point_ap": 0.9346250085580796
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9295342553622216,
+            "point_ap": 0.26323610514418283
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9853966923254797,
+            "point_ap": 0.8920936945828866
+          },
+          "shelf0": {
+            "object_auroc": 0.8434782608695652,
+            "object_ap": 0.9205529095689277,
+            "point_auroc": 0.9156050254047458,
+            "point_ap": 0.7377401689724941
+          },
+          "tap0": {
+            "object_auroc": 0.9484848484848485,
+            "object_ap": 0.969190279417552,
+            "point_auroc": 0.9852782244334268,
+            "point_ap": 0.8561221114648084
+          },
+          "tap1": {
+            "object_auroc": 0.9592592592592593,
+            "object_ap": 0.9708174421561151,
+            "point_auroc": 0.9858257698935147,
+            "point_ap": 0.6851398925397412
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.990676776176709,
+            "point_ap": 0.8776134460440937
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8852940683657061,
+            "point_ap": 0.680720329025963
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798138548379873,
+            "point_ap": 0.3122359591247415
+          },
+          "vase3": {
+            "object_auroc": 0.8666666666666667,
+            "object_ap": 0.9321064510165731,
+            "point_auroc": 0.9741369626220358,
+            "point_ap": 0.8613790280164991
+          },
+          "vase4": {
+            "object_auroc": 0.9484848484848485,
+            "object_ap": 0.9734435261707988,
+            "point_auroc": 0.9862717082023118,
+            "point_ap": 0.920932492811759
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.99215098652149,
+            "point_ap": 0.9260225272816541
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986267115433995,
+            "point_ap": 0.9269667262491464
+          },
+          "vase8": {
+            "object_auroc": 0.8787878787878789,
+            "object_ap": 0.9374371779425605,
+            "point_auroc": 0.9584908751835874,
+            "point_ap": 0.8737769228965578
+          },
+          "vase9": {
+            "object_auroc": 0.9393939393939394,
+            "object_ap": 0.9615296685839643,
+            "point_auroc": 0.9598454390757496,
+            "point_ap": 0.8849567494944064
+          }
+        }
+      },
+      "96": {
+        "20260915": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.979471805195657,
+            "point_ap": 0.7480690922143345
+          },
+          "bag0": {
+            "object_auroc": 0.9761904761904763,
+            "object_ap": 0.9760531135531134,
+            "point_auroc": 0.9873457688110076,
+            "point_ap": 0.6659476759157767
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9894635445157337,
+            "point_ap": 0.9335553331400084
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.93738319116742,
+            "point_ap": 0.47876401062148727
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9564882619384385,
+            "point_ap": 0.4931101850054712
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945853772045509,
+            "point_ap": 0.9350704876582694
+          },
+          "bowl1": {
+            "object_auroc": 0.9851851851851853,
+            "object_ap": 0.9889770723104057,
+            "point_auroc": 0.968568342266511,
+            "point_ap": 0.8487991250482572
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9856192031867204,
+            "point_ap": 0.8702202462181365
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9928783542917377,
+            "point_ap": 0.8753401435317645
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9926054777070803,
+            "point_ap": 0.9122314549715184
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9962545631865363,
+            "point_ap": 0.9235541169957281
+          },
+          "bucket0": {
+            "object_auroc": 0.9682539682539683,
+            "object_ap": 0.9846390168970816,
+            "point_auroc": 0.8874599726795784,
+            "point_ap": 0.2057635375568756
+          },
+          "bucket1": {
+            "object_auroc": 0.9492063492063493,
+            "object_ap": 0.9678853395100537,
+            "point_auroc": 0.9806177235034685,
+            "point_ap": 0.8369990992898776
+          },
+          "cap0": {
+            "object_auroc": 0.8740740740740741,
+            "object_ap": 0.9300638465262648,
+            "point_auroc": 0.9769859813040634,
+            "point_ap": 0.9279023633179908
+          },
+          "cap3": {
+            "object_auroc": 0.9052631578947369,
+            "object_ap": 0.946703880914407,
+            "point_auroc": 0.9745500610995872,
+            "point_ap": 0.8678388197511527
+          },
+          "cap4": {
+            "object_auroc": 0.8947368421052632,
+            "object_ap": 0.9398176814585482,
+            "point_auroc": 0.9627196119597148,
+            "point_ap": 0.7368807287140242
+          },
+          "cap5": {
+            "object_auroc": 0.9859649122807017,
+            "object_ap": 0.9900528834046836,
+            "point_auroc": 0.9982546133242347,
+            "point_ap": 0.7436689700794795
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9979853132555789,
+            "point_ap": 0.8832634515599579
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9865630651513494,
+            "point_ap": 0.84612027997892
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9904425662316088,
+            "point_ap": 0.9202724141935145
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9790175944735946,
+            "point_ap": 0.4381541429200679
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9763381685488552,
+            "point_ap": 0.49736970870394714
+          },
+          "helmet0": {
+            "object_auroc": 0.8492753623188407,
+            "object_ap": 0.9263793995859211,
+            "point_auroc": 0.9548557056477568,
+            "point_ap": 0.7555184948503445
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9928890547204625,
+            "point_ap": 0.8670816887901196
+          },
+          "helmet2": {
+            "object_auroc": 0.8492753623188405,
+            "object_ap": 0.9233109925501228,
+            "point_auroc": 0.9343558473764538,
+            "point_ap": 0.7662864918536496
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986688812785276,
+            "point_ap": 0.9267542115083608
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9304171120135198,
+            "point_ap": 0.25698826601088104
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9855733657443136,
+            "point_ap": 0.8999678101108606
+          },
+          "shelf0": {
+            "object_auroc": 0.8289855072463768,
+            "object_ap": 0.9164368204607739,
+            "point_auroc": 0.9175309307294043,
+            "point_ap": 0.7129388938550886
+          },
+          "tap0": {
+            "object_auroc": 0.9606060606060607,
+            "object_ap": 0.9753067478753976,
+            "point_auroc": 0.9865924071209193,
+            "point_ap": 0.8635021658713575
+          },
+          "tap1": {
+            "object_auroc": 0.962962962962963,
+            "object_ap": 0.9734165324745037,
+            "point_auroc": 0.9836105001909773,
+            "point_ap": 0.6978208774234312
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9919497495109469,
+            "point_ap": 0.8661254342251596
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.881294881266302,
+            "point_ap": 0.6738238585172899
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9798702366673795,
+            "point_ap": 0.3110144446140715
+          },
+          "vase3": {
+            "object_auroc": 0.8606060606060605,
+            "object_ap": 0.9292403198653196,
+            "point_auroc": 0.9778130216710919,
+            "point_ap": 0.8606823986027281
+          },
+          "vase4": {
+            "object_auroc": 0.9242424242424243,
+            "object_ap": 0.9623271252074497,
+            "point_auroc": 0.9863746592919602,
+            "point_ap": 0.918059669339814
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9941696323392977,
+            "point_ap": 0.927380336407086
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9978449249863441,
+            "point_ap": 0.9246726645592671
+          },
+          "vase8": {
+            "object_auroc": 0.8151515151515152,
+            "object_ap": 0.9109306234306231,
+            "point_auroc": 0.9607141828209231,
+            "point_ap": 0.8755901742196386
+          },
+          "vase9": {
+            "object_auroc": 0.9272727272727272,
+            "object_ap": 0.9552346542529679,
+            "point_auroc": 0.9574820167387702,
+            "point_ap": 0.8826407479413367
+          }
+        },
+        "20260916": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9786589388274096,
+            "point_ap": 0.7453036560738198
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9858088906759547,
+            "point_ap": 0.6434160204108196
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9942983420198455,
+            "point_ap": 0.9412697726552892
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.944850008014775,
+            "point_ap": 0.5702131436880497
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9685117215731691,
+            "point_ap": 0.5971335097995524
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9945816356112261,
+            "point_ap": 0.9278586642386163
+          },
+          "bowl1": {
+            "object_auroc": 0.9888888888888889,
+            "object_ap": 0.991358024691358,
+            "point_auroc": 0.9665998844861103,
+            "point_ap": 0.8505588518189635
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9886445520638356,
+            "point_ap": 0.871349987580833
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9959784184376854,
+            "point_ap": 0.8798681380782636
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9916136118602863,
+            "point_ap": 0.9137064446788996
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9966297187591462,
+            "point_ap": 0.9221841153467267
+          },
+          "bucket0": {
+            "object_auroc": 0.9682539682539683,
+            "object_ap": 0.9846390168970816,
+            "point_auroc": 0.9107474924489661,
+            "point_ap": 0.35394121784187627
+          },
+          "bucket1": {
+            "object_auroc": 0.9238095238095237,
+            "object_ap": 0.9566043569783638,
+            "point_auroc": 0.9780971701166005,
+            "point_ap": 0.8328561482775496
+          },
+          "cap0": {
+            "object_auroc": 0.8851851851851852,
+            "object_ap": 0.9364945753834643,
+            "point_auroc": 0.9770783269525147,
+            "point_ap": 0.9249368367863982
+          },
+          "cap3": {
+            "object_auroc": 0.9087719298245613,
+            "object_ap": 0.9505012531328321,
+            "point_auroc": 0.971378647712341,
+            "point_ap": 0.8004968220801133
+          },
+          "cap4": {
+            "object_auroc": 0.9052631578947368,
+            "object_ap": 0.9468431637162287,
+            "point_auroc": 0.9623702852848152,
+            "point_ap": 0.7279110413253508
+          },
+          "cap5": {
+            "object_auroc": 0.9649122807017544,
+            "object_ap": 0.9741954046060992,
+            "point_auroc": 0.9969364310846318,
+            "point_ap": 0.7366229767473289
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9981440934398318,
+            "point_ap": 0.8854649215300892
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9870975990759596,
+            "point_ap": 0.8447687936803674
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9929560272194443,
+            "point_ap": 0.9111248386085808
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9789984015464798,
+            "point_ap": 0.45426709624923645
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9772484857897844,
+            "point_ap": 0.48930877835489894
+          },
+          "helmet0": {
+            "object_auroc": 0.8753623188405797,
+            "object_ap": 0.9386259110793018,
+            "point_auroc": 0.9500819115715781,
+            "point_ap": 0.7467139028369358
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9930064716647982,
+            "point_ap": 0.8653315495644346
+          },
+          "helmet2": {
+            "object_auroc": 0.8724637681159421,
+            "object_ap": 0.9342977939135007,
+            "point_auroc": 0.9371339831400451,
+            "point_ap": 0.7678561074570613
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9987411609769913,
+            "point_ap": 0.9322099838628897
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9309153097121994,
+            "point_ap": 0.24547084510045783
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9863171154242565,
+            "point_ap": 0.8853694626609272
+          },
+          "shelf0": {
+            "object_auroc": 0.8289855072463768,
+            "object_ap": 0.9154405745889178,
+            "point_auroc": 0.9164759311803594,
+            "point_ap": 0.7529554218753697
+          },
+          "tap0": {
+            "object_auroc": 0.9636363636363636,
+            "object_ap": 0.9782460700613465,
+            "point_auroc": 0.9870096613925676,
+            "point_ap": 0.846770186233073
+          },
+          "tap1": {
+            "object_auroc": 0.962962962962963,
+            "object_ap": 0.9727937267410953,
+            "point_auroc": 0.9834063069058905,
+            "point_ap": 0.680744124162844
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9914619762206435,
+            "point_ap": 0.8627185402804529
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8854195807076874,
+            "point_ap": 0.6843513679570843
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9801002275983471,
+            "point_ap": 0.302983323711757
+          },
+          "vase3": {
+            "object_auroc": 0.8727272727272727,
+            "object_ap": 0.9351415567993107,
+            "point_auroc": 0.9801280965815192,
+            "point_ap": 0.8641741012541749
+          },
+          "vase4": {
+            "object_auroc": 0.9363636363636363,
+            "object_ap": 0.968177068490548,
+            "point_auroc": 0.9867072105346154,
+            "point_ap": 0.9145974957026881
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9942103272826371,
+            "point_ap": 0.9271981581167561
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9981453940150848,
+            "point_ap": 0.9262916994475142
+          },
+          "vase8": {
+            "object_auroc": 0.8151515151515152,
+            "object_ap": 0.9146537561493571,
+            "point_auroc": 0.969490178146006,
+            "point_ap": 0.8769418947484559
+          },
+          "vase9": {
+            "object_auroc": 0.9151515151515152,
+            "object_ap": 0.9526176721828894,
+            "point_auroc": 0.9592002466659217,
+            "point_ap": 0.8819828267056681
+          }
+        },
+        "20260917": {
+          "ashtray0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9790888761660421,
+            "point_ap": 0.7550187250356313
+          },
+          "bag0": {
+            "object_auroc": 0.980952380952381,
+            "object_ap": 0.9804748822605964,
+            "point_auroc": 0.9888063613769043,
+            "point_ap": 0.7198472752154764
+          },
+          "bottle0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9841455222448733,
+            "point_ap": 0.9297139222495627
+          },
+          "bottle1": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9350290692493828,
+            "point_ap": 0.4692733873570706
+          },
+          "bottle3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0000000000000002,
+            "point_auroc": 0.9576201112291189,
+            "point_ap": 0.4987304229232783
+          },
+          "bowl0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.994546489507803,
+            "point_ap": 0.9404140544128208
+          },
+          "bowl1": {
+            "object_auroc": 0.9888888888888889,
+            "object_ap": 0.991358024691358,
+            "point_auroc": 0.9703821444596457,
+            "point_ap": 0.845434380932523
+          },
+          "bowl2": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.986984964319925,
+            "point_ap": 0.8790947937599127
+          },
+          "bowl3": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9899834908020224,
+            "point_ap": 0.870637007272844
+          },
+          "bowl4": {
+            "object_auroc": 0.9925925925925926,
+            "object_ap": 0.9939896036387265,
+            "point_auroc": 0.9902198699918733,
+            "point_ap": 0.903690654080651
+          },
+          "bowl5": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9960620145452616,
+            "point_ap": 0.9240211671321166
+          },
+          "bucket0": {
+            "object_auroc": 0.9873015873015873,
+            "object_ap": 0.9923809523809526,
+            "point_auroc": 0.8836278812231617,
+            "point_ap": 0.19243640850061364
+          },
+          "bucket1": {
+            "object_auroc": 0.9238095238095239,
+            "object_ap": 0.956419862631043,
+            "point_auroc": 0.9788824722608953,
+            "point_ap": 0.8442979919165148
+          },
+          "cap0": {
+            "object_auroc": 0.8666666666666666,
+            "object_ap": 0.9258590534979425,
+            "point_auroc": 0.9783502530593875,
+            "point_ap": 0.9308179340047176
+          },
+          "cap3": {
+            "object_auroc": 0.8982456140350877,
+            "object_ap": 0.9442336679488381,
+            "point_auroc": 0.9741903967546023,
+            "point_ap": 0.8756034537579697
+          },
+          "cap4": {
+            "object_auroc": 0.8982456140350878,
+            "object_ap": 0.940439333628188,
+            "point_auroc": 0.962827293229035,
+            "point_ap": 0.7408457842033275
+          },
+          "cap5": {
+            "object_auroc": 0.9894736842105263,
+            "object_ap": 0.992217385569186,
+            "point_auroc": 0.9983814450520654,
+            "point_ap": 0.7577378883664491
+          },
+          "cup0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9980373821925901,
+            "point_ap": 0.8815384534579671
+          },
+          "cup1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9857549383253001,
+            "point_ap": 0.8476331933158625
+          },
+          "eraser0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9881835427839982,
+            "point_ap": 0.9211655334659665
+          },
+          "headset0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9782690833065762,
+            "point_ap": 0.4482384481195112
+          },
+          "headset1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9775171403501897,
+            "point_ap": 0.5490077642410358
+          },
+          "helmet0": {
+            "object_auroc": 0.889855072463768,
+            "object_ap": 0.9449022616928794,
+            "point_auroc": 0.9538140847053944,
+            "point_ap": 0.7679782374407672
+          },
+          "helmet1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9922745613922288,
+            "point_ap": 0.8651687495211831
+          },
+          "helmet2": {
+            "object_auroc": 0.8434782608695652,
+            "object_ap": 0.9221074187455914,
+            "point_auroc": 0.9409072408433645,
+            "point_ap": 0.7646416159900525
+          },
+          "helmet3": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9987893093468816,
+            "point_ap": 0.9258954836398535
+          },
+          "jar0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9321683816483036,
+            "point_ap": 0.2663422212097194
+          },
+          "microphone0": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.985369711249859,
+            "point_ap": 0.9106015626039795
+          },
+          "shelf0": {
+            "object_auroc": 0.826086956521739,
+            "object_ap": 0.9155392433653302,
+            "point_auroc": 0.9063446777590363,
+            "point_ap": 0.7035957325238777
+          },
+          "tap0": {
+            "object_auroc": 0.9545454545454546,
+            "object_ap": 0.9742921269449281,
+            "point_auroc": 0.9853650227318795,
+            "point_ap": 0.8734370472314761
+          },
+          "tap1": {
+            "object_auroc": 0.9555555555555555,
+            "object_ap": 0.9690058479532164,
+            "point_auroc": 0.9851025090647076,
+            "point_ap": 0.6934843212618067
+          },
+          "vase0": {
+            "object_auroc": 1.0,
+            "object_ap": 1.0,
+            "point_auroc": 0.9919643266666802,
+            "point_ap": 0.8785906113330554
+          },
+          "vase1": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.8847324015494186,
+            "point_ap": 0.6655517879153328
+          },
+          "vase2": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9804337603975928,
+            "point_ap": 0.3227569808048485
+          },
+          "vase3": {
+            "object_auroc": 0.8454545454545455,
+            "object_ap": 0.9243868710463536,
+            "point_auroc": 0.9745063766273592,
+            "point_ap": 0.8577755581341995
+          },
+          "vase4": {
+            "object_auroc": 0.9393939393939394,
+            "object_ap": 0.9672332087104814,
+            "point_auroc": 0.9866458849029041,
+            "point_ap": 0.921685445336805
+          },
+          "vase5": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9926896841837612,
+            "point_ap": 0.9262212798471492
+          },
+          "vase7": {
+            "object_auroc": 1.0,
+            "object_ap": 0.9999999999999998,
+            "point_auroc": 0.9986583385732046,
+            "point_ap": 0.9212078967639181
+          },
+          "vase8": {
+            "object_auroc": 0.8,
+            "object_ap": 0.9106467495504929,
+            "point_auroc": 0.96716051153691,
+            "point_ap": 0.8725402273876266
+          },
+          "vase9": {
+            "object_auroc": 0.9212121212121211,
+            "object_ap": 0.9521681116607337,
+            "point_auroc": 0.9596154747406647,
+            "point_ap": 0.8852884874667803
+          }
+        }
+      }
+    }
+  }
+}

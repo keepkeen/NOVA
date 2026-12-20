@@ -1,0 +1,70 @@
+# Reproducibility status and remaining assets
+
+This source snapshot is organized for inspection and component testing. It is
+not a claim that every historical artifact can already be regenerated from the
+official raw downloads using a single command.
+
+| Item | Status |
+|---|---|
+| Core source and statically resolved project imports | included |
+| Public score-map and object-max implementation | included; parity tests |
+| Evidence losses and normal covariance implementation | included |
+| Category lists and seed/count contracts | included |
+| Real3D-AD category metric records | included |
+| Anomaly-ShapeNet original40 training/evaluation results | included as saved per-category records |
+| Official datasets | obtain separately under original terms |
+| Aligned coordinates, frozen FPS sidecars, reference banks | required, not bundled |
+| Application of saved pose/normalization | included; three real-file probes match exactly |
+| Full transform/FPS/checksum replay manifests | not yet bundled or full-dataset verified |
+| ASN registration estimator | archived source recovered and included; guarded40-class entry |
+| Historical registration environment / full pose equality | not yet independently verified |
+| Normal and head checkpoints | not bundled |
+| Context-aware bank and compatible chart trainer | recovered; bank→chart→synthesis CPU smoke passes |
+| Residual chart / boundary pretrained assets | not bundled |
+| Fresh normal-model initialization | architecture JSON included, no old learned weights required |
+| Current prepared-query evaluator | included; shared point map/object maximum |
+| Historical Real3D scan-generation ancestry | incompletely recovered |
+| ASN alignment invocation | portable equivalent included; original server paths removed |
+| Fresh full-dataset GPU replay of this package | not performed |
+| Complete external-detector reproductions | outside this snapshot |
+
+### Why the source names remain recognizable
+
+The dependency-closed source was taken from the archived implementation associated
+with the seed/count study. Most files are unchanged. Relocation edits are recorded
+in `SOURCE_MANIFEST.json`; mathematical kernels are not rewritten to make the
+repository look cleaner. Public aliases provide navigation without silently
+changing checkpoint formats or scientific defaults.
+
+### Prepared-data contracts
+
+- A normal pool contains a collection manifest, ordered category names, reference
+  coordinates and neighbor indices, and normal scan variants. Exclude a clean
+  query's own reference in training/calibration as required by the source.
+- The synthesis panel retains exact point-index correspondence between clean and
+  deformed inputs. Do not resample one independently of the other.
+- Evidence memmaps carry explicit class/carrier/sample indices, feature sums and
+  squares, pointwise displacement weights and a completed manifest. Feature
+  normalization uses clean/scan roles, not official test points.
+- Test evaluation requires aligned data plus the authoritative frozen FPS mapping
+  to official point labels. A freshly sampled or reordered point set is not an
+  interchangeable input to an old checkpoint's recorded metrics.
+
+Do not fill absent artifacts with dummy checkpoints or random model weights and
+claim the resulting run reproduces the manuscript. Publish assets only after
+checking their licenses, metadata, checksums and public download access.
+See [PREPROCESSING.md](PREPROCESSING.md) for exact saved-transform replay instead
+of replacing missing registration with a new algorithm.
+For fresh ASN registration see [ASN_ALIGNMENT.md](ASN_ALIGNMENT.md). Original
+saved transform/FPS assets remain required for strict archived-coordinate replay.
+Real3D training clipping is intentionally not added to the replay path; affected
+historical objects cannot be claimed as exact matches (hash checks stay enabled).
+
+### Reporting limits
+
+The included results reproduce category aggregation from saved metrics, not a
+fresh replay of raw per-point AP. The default Anomaly-ShapeNet protocol uses the
+same original40 categories throughout training and evaluation. Included results
+are reaggregated saved evaluations, not a fresh run of the release. Evidence seeds do not estimate normal-training or
+synthesis-pool uncertainty. Full-framework comparisons are not isolated tests of
+one loss, freezing, synthesis quality, or feature access.

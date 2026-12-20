@@ -1,0 +1,3698 @@
+{
+  "classes": [
+    "ashtray0",
+    "bag0",
+    "bottle0",
+    "bottle1",
+    "bottle3",
+    "bowl0",
+    "bowl1",
+    "bowl2",
+    "bowl3",
+    "bowl4",
+    "bowl5",
+    "bucket0",
+    "bucket1",
+    "cap0",
+    "cap3",
+    "cap4",
+    "cap5",
+    "cup0",
+    "cup1",
+    "eraser0",
+    "headset0",
+    "headset1",
+    "helmet0",
+    "helmet1",
+    "helmet2",
+    "helmet3",
+    "jar0",
+    "microphone0",
+    "shelf0",
+    "tap0",
+    "tap1",
+    "vase0",
+    "vase1",
+    "vase2",
+    "vase3",
+    "vase4",
+    "vase5",
+    "vase7",
+    "vase8",
+    "vase9"
+  ],
+  "training_classes": [
+    "ashtray0",
+    "bag0",
+    "bottle0",
+    "bottle1",
+    "bottle3",
+    "bowl0",
+    "bowl1",
+    "bowl2",
+    "bowl3",
+    "bowl4",
+    "bowl5",
+    "bucket0",
+    "bucket1",
+    "cap0",
+    "cap3",
+    "cap4",
+    "cap5",
+    "cup0",
+    "cup1",
+    "eraser0",
+    "headset0",
+    "headset1",
+    "helmet0",
+    "helmet1",
+    "helmet2",
+    "helmet3",
+    "jar0",
+    "microphone0",
+    "shelf0",
+    "tap0",
+    "tap1",
+    "vase0",
+    "vase1",
+    "vase2",
+    "vase3",
+    "vase4",
+    "vase5",
+    "vase7",
+    "vase8",
+    "vase9"
+  ],
+  "training_categories": 40,
+  "pairs_per_category": 32,
+  "head_seeds": [
+    20260915,
+    20260916,
+    20260917
+  ],
+  "source_kind": "saved strict40 per-category metrics; no new inference",
+  "normal_model_and_synthesis_fixed": true,
+  "source_sha256": "f12f69f3d049dd54fccced18fa7bd827d6fa256371f286d12e06372e94e08d31",
+  "per_class": {
+    "ashtray0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9777150665872141,
+            "ap": 0.752573323094916
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.979763306862377,
+            "ap": 0.757753881650115
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9796995280659085,
+            "ap": 0.7578326620085445
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9800931518548728,
+            "ap": 0.7604592635755468
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9800399611126972,
+            "ap": 0.7602381657198055
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.980810790335527,
+            "ap": 0.7625810032604058
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9804453226845182,
+            "ap": 0.7620228749741811
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "bag0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9834702380176322,
+            "ap": 0.6709163927138155
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.987534643292793,
+            "ap": 0.6811767834359741
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9890680276668893,
+            "ap": 0.6813745162892999
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9873127047177448,
+            "ap": 0.6994402203469501
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9898619629122232,
+            "ap": 0.6995039058282949
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9878993053980438,
+            "ap": 0.6902001107818324
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9897762247594265,
+            "ap": 0.6904038774951596
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.980952380952381,
+            "ap": 0.9804748822605964
+          }
+        }
+      }
+    },
+    "bottle0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9945647098580579,
+            "ap": 0.9090667600451877
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9870062849801629,
+            "ap": 0.9346235425425297
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9959438001761435,
+            "ap": 0.9383302320453211
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9794086910725371,
+            "ap": 0.9194262112894589
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9949474358306892,
+            "ap": 0.9270336507159631
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9815692966631173,
+            "ap": 0.925247685669757
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9952317247572259,
+            "ap": 0.9317047615211841
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "bottle1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9324742844759584,
+            "ap": 0.5247928698453135
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9431692739133313,
+            "ap": 0.5502366864708849
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9439842194903872,
+            "ap": 0.5499833848375226
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9388177540443192,
+            "ap": 0.527162662014915
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9406701549224118,
+            "ap": 0.5279069473141906
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.939548288797855,
+            "ap": 0.5310227473446594
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9414538623978312,
+            "ap": 0.5317232513832995
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "bottle3": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9603680324225129,
+            "ap": 0.5662311415154403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9649230742699662,
+            "ap": 0.5891583438809881
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9651296576986049,
+            "ap": 0.5887220744185188
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9614328076236044,
+            "ap": 0.5658084117715758
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.96169552071525,
+            "ap": 0.5657733671076035
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9619300332789937,
+            "ap": 0.5627798443617338
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9621970540912071,
+            "ap": 0.5630325187323619
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0000000000000002
+          }
+        }
+      }
+    },
+    "bowl0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.991575279374382,
+            "ap": 0.9143331430467011
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9945620538012278,
+            "ap": 0.9324502916302131
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9945269758452915,
+            "ap": 0.9324054434333576
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9937648334625531,
+            "ap": 0.9352582879208226
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9942674082897918,
+            "ap": 0.9353075170425733
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9941238468679481,
+            "ap": 0.9349696335130728
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9943419388999573,
+            "ap": 0.9350852046555427
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "bowl1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.96624374500088,
+            "ap": 0.7598994192894613
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9675435826568937,
+            "ap": 0.8479239906802174
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9732607981379549,
+            "ap": 0.8458022358121056
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9665072484164485,
+            "ap": 0.8478895739909699
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.973198803423131,
+            "ap": 0.8467325675240448
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9656604249451359,
+            "ap": 0.8469311653294391
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9728988197475273,
+            "ap": 0.8458525136612088
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9370370370370371,
+            "ap": 0.961860231271996
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9851851851851853,
+            "ap": 0.9889770723104057
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9703703703703703,
+            "ap": 0.9813580246913581
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9851851851851853,
+            "ap": 0.9889770723104057
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777779,
+            "ap": 0.9848362855609234
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9851851851851853,
+            "ap": 0.9889770723104057
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777779,
+            "ap": 0.9848362855609234
+          }
+        }
+      }
+    },
+    "bowl2": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9656969395925845,
+            "ap": 0.7782616886561248
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9846489349594006,
+            "ap": 0.8660393583637094
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.982507610608924,
+            "ap": 0.864219734229329
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9852066802568572,
+            "ap": 0.8630897337239878
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9820612364018054,
+            "ap": 0.8634797149078619
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9808542156963782,
+            "ap": 0.8496218528699281
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9817211550164319,
+            "ap": 0.8553639471263704
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "bowl3": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9911056609263547,
+            "ap": 0.8738311746222827
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9909582975300568,
+            "ap": 0.8730371165100207
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.994451625359984,
+            "ap": 0.8752007215008513
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9899310220955309,
+            "ap": 0.8671683042955115
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9937080540392408,
+            "ap": 0.8698122978543716
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9908973935191666,
+            "ap": 0.8650854131925615
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9933379339390319,
+            "ap": 0.867281171780671
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "bowl4": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9889703487562954,
+            "ap": 0.8796067770156881
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9877231545995075,
+            "ap": 0.8971136045018541
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9929794975583215,
+            "ap": 0.9006245772319261
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9883129074700351,
+            "ap": 0.8923078637110768
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9927552127499745,
+            "ap": 0.8961575239830121
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9877562483883539,
+            "ap": 0.8908865079649302
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9925075194156194,
+            "ap": 0.8950873295192885
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9925925925925926,
+            "ap": 0.9939896036387265
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9925925925925926,
+            "ap": 0.9939896036387265
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9925925925925926,
+            "ap": 0.9939896036387265
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777779,
+            "ap": 0.9837301587301588
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9851851851851853,
+            "ap": 0.9889770723104057
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777779,
+            "ap": 0.9837301587301588
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9814814814814815,
+            "ap": 0.9862155388471179
+          }
+        }
+      }
+    },
+    "bowl5": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.989805946018056,
+            "ap": 0.8864274751452487
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9963222183127576,
+            "ap": 0.9281597735401337
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9959026375493367,
+            "ap": 0.9273110621742546
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.99683122160516,
+            "ap": 0.9274800934706462
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9961008417230196,
+            "ap": 0.9267249980501514
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9970599719612672,
+            "ap": 0.9263715722846603
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9962923602123451,
+            "ap": 0.9259204969019776
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "bucket0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.8801798425014461,
+            "ap": 0.2861192388569757
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.8956880126656481,
+            "ap": 0.29689006753613134
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.8926406265077897,
+            "ap": 0.29839574739552793
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.8862516503629645,
+            "ap": 0.2627802404782931
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.8869460810306435,
+            "ap": 0.273102016844159
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.8883096101750025,
+            "ap": 0.26360899454455605
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.8893784783317166,
+            "ap": 0.27169106898401874
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9746031746031746,
+            "ap": 0.9868637110016423
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777777,
+            "ap": 0.9880952380952384
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777777,
+            "ap": 0.9880952380952384
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9714285714285714,
+            "ap": 0.985714285714286
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9777777777777777,
+            "ap": 0.9880952380952384
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9714285714285714,
+            "ap": 0.985714285714286
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9746031746031746,
+            "ap": 0.9868637110016423
+          }
+        }
+      }
+    },
+    "bucket1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9708333810405733,
+            "ap": 0.7822637239738914
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9787575019055026,
+            "ap": 0.8367129160933896
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9796610477794478,
+            "ap": 0.8333833628890378
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9752812299733202,
+            "ap": 0.8339260028855805
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9791152531708561,
+            "ap": 0.8327090646136703
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9755095101773883,
+            "ap": 0.8328660896458124
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9792318098841614,
+            "ap": 0.8319405141895906
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9079365079365079,
+            "ap": 0.9509398496240604
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9365079365079365,
+            "ap": 0.9643688345442734
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9365079365079365,
+            "ap": 0.9619737861117172
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9365079365079365,
+            "ap": 0.9624413582040034
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9428571428571428,
+            "ap": 0.9656946266746631
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.946031746031746,
+            "ap": 0.9677835894083036
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.946031746031746,
+            "ap": 0.968139363902009
+          }
+        }
+      }
+    },
+    "cap0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9774786220399837,
+            "ap": 0.917059295957666
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9770271156956695,
+            "ap": 0.9251561726499926
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.978820341733336,
+            "ap": 0.926090664387587
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9778331517497525,
+            "ap": 0.9256081944711525
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9788366744859491,
+            "ap": 0.9264716847008823
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9772922533881128,
+            "ap": 0.9260978119738221
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9787593728111343,
+            "ap": 0.9270704817499655
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8592592592592593,
+            "ap": 0.9218136843349067
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.874074074074074,
+            "ap": 0.9278595562205403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.874074074074074,
+            "ap": 0.9278595562205403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8629629629629629,
+            "ap": 0.9213286302175192
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8629629629629629,
+            "ap": 0.9213286302175192
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8629629629629629,
+            "ap": 0.9220958837017743
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8666666666666667,
+            "ap": 0.9238525811106457
+          }
+        }
+      }
+    },
+    "cap3": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9708978318418185,
+            "ap": 0.784289124887601
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9754614494718064,
+            "ap": 0.8416063045924274
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9781954321904067,
+            "ap": 0.8425232410938613
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9766262710525461,
+            "ap": 0.8681347682219446
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9793797578233963,
+            "ap": 0.8682030588808304
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9763501395457995,
+            "ap": 0.8702571760867376
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9792334741255577,
+            "ap": 0.8701705505028428
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9052631578947368,
+            "ap": 0.9470615933773827
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8982456140350876,
+            "ap": 0.9426626374548812
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8982456140350877,
+            "ap": 0.9437080316891298
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9017543859649123,
+            "ap": 0.9452869790575509
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9052631578947369,
+            "ap": 0.9461782446546989
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8947368421052632,
+            "ap": 0.9417713718577332
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8982456140350877,
+            "ap": 0.9437080316891298
+          }
+        }
+      }
+    },
+    "cap4": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9819286755056391,
+            "ap": 0.6227848553898189
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9626374777936993,
+            "ap": 0.7271818250307278
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9852542173778516,
+            "ap": 0.7174097403632493
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9653484394454406,
+            "ap": 0.7354007698531984
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9853683197567954,
+            "ap": 0.7261063879847798
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9630413822457615,
+            "ap": 0.7311159155279244
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9852687862148347,
+            "ap": 0.7223702558535328
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9228070175438596,
+            "ap": 0.9527970644314134
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9052631578947368,
+            "ap": 0.9474648158858685
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9263157894736842,
+            "ap": 0.956139068899871
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9157894736842105,
+            "ap": 0.9505012531328318
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9228070175438596,
+            "ap": 0.954422821760283
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9157894736842105,
+            "ap": 0.9513863845133192
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9228070175438596,
+            "ap": 0.954422821760283
+          }
+        }
+      }
+    },
+    "cap5": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9954071964594642,
+            "ap": 0.6960912053151482
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9963632323918302,
+            "ap": 0.7547789140002741
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9975333852737875,
+            "ap": 0.749332955365345
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9984029169467862,
+            "ap": 0.760567756566435
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9976062405600546,
+            "ap": 0.7543424293315685
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9954571553357133,
+            "ap": 0.757531185344148
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.997350037799217,
+            "ap": 0.7528402960500674
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9894736842105263,
+            "ap": 0.9916743613419514
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9824561403508771,
+            "ap": 0.986800334168755
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9894736842105263,
+            "ap": 0.9916743613419514
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9929824561403509,
+            "ap": 0.9949874686716791
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9894736842105263,
+            "ap": 0.9916743613419514
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9789473684210526,
+            "ap": 0.9837043589365568
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9824561403508772,
+            "ap": 0.9861974337288009
+          }
+        }
+      }
+    },
+    "cup0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9966408867895749,
+            "ap": 0.867035914354828
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9981020296374441,
+            "ap": 0.8808495594474826
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9981395644595862,
+            "ap": 0.8806663259424425
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9979625420476257,
+            "ap": 0.8791680281750136
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9980474526277906,
+            "ap": 0.8791238209472223
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9979938299917526,
+            "ap": 0.8803518094755661
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9980941487293251,
+            "ap": 0.8803132195569751
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "cup1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.98144908097636,
+            "ap": 0.8274463539028811
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9870251998377879,
+            "ap": 0.8476155340813107
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9854133166327914,
+            "ap": 0.8410765128584266
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9866199350589531,
+            "ap": 0.8468767369467021
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9855769704319579,
+            "ap": 0.8417154511300511
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9867932746857442,
+            "ap": 0.8469801962832779
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9859156423717568,
+            "ap": 0.8425611593215463
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "eraser0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9852750027164849,
+            "ap": 0.8755374469477311
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9889720450762638,
+            "ap": 0.9182843889644425
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9910213899935804,
+            "ap": 0.9187453490440476
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9794312795514677,
+            "ap": 0.9076367025815182
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9868409810757338,
+            "ap": 0.9103238899492245
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9807733612051379,
+            "ap": 0.9101402137766477
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9874793491619906,
+            "ap": 0.9125657279817654
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "headset0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9692833607671741,
+            "ap": 0.37051616736281034
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9759987784473283,
+            "ap": 0.3981790374781003
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9757713813054862,
+            "ap": 0.3953511279982178
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9765651738287351,
+            "ap": 0.4021959743212754
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9763741116712243,
+            "ap": 0.4000008143565957
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9767840126888643,
+            "ap": 0.4071366888222647
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9766423108940654,
+            "ap": 0.4038838156581852
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "headset1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9698201910800914,
+            "ap": 0.5038471655730272
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9762835158382656,
+            "ap": 0.5124076784578955
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9768855707029204,
+            "ap": 0.5127104167594848
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9735433566821161,
+            "ap": 0.5172430375726679
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9750438892581065,
+            "ap": 0.5172231126435091
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9746773986268502,
+            "ap": 0.5142735959539304
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9754585317455713,
+            "ap": 0.5144105053958489
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "helmet0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9448505994875822,
+            "ap": 0.7183066618900653
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9539781724056251,
+            "ap": 0.7629879532956835
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9530727481435263,
+            "ap": 0.761049653459568
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9550106796906046,
+            "ap": 0.7646867419130894
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9533931170238841,
+            "ap": 0.7626973739912553
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9544490433127975,
+            "ap": 0.7641062996334651
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9535554544328718,
+            "ap": 0.7630452061715448
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8695652173913043,
+            "ap": 0.9294182228907628
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8811594202898549,
+            "ap": 0.9433221477179548
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8811594202898549,
+            "ap": 0.9423370411928763
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8608695652173913,
+            "ap": 0.9335152009132355
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8579710144927536,
+            "ap": 0.9322234549923336
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8579710144927536,
+            "ap": 0.9306763514008478
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8579710144927535,
+            "ap": 0.9310662547075589
+          }
+        }
+      }
+    },
+    "helmet1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9885557831986139,
+            "ap": 0.8464002483575912
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9920697303318835,
+            "ap": 0.8580035611420588
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9910574907276295,
+            "ap": 0.8577280074782829
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9915498187907243,
+            "ap": 0.8578269830299383
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9911665574102455,
+            "ap": 0.8581187119115744
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9922271974147657,
+            "ap": 0.8596300248722372
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9914243796895444,
+            "ap": 0.8595403559732991
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "helmet2": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9537500689277066,
+            "ap": 0.7318419751885545
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9454560510270478,
+            "ap": 0.7722022446076983
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9595553558321498,
+            "ap": 0.7661127803435928
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9404709138701413,
+            "ap": 0.7654037464458755
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9576591928622444,
+            "ap": 0.7645698150364157
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.940100720281337,
+            "ap": 0.7645894665528452
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9575303337483978,
+            "ap": 0.7639084198948923
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8898550724637682,
+            "ap": 0.9465865160572153
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8202898550724638,
+            "ap": 0.9158888410723169
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8347826086956522,
+            "ap": 0.92310265239327
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8376811594202898,
+            "ap": 0.9200902299367771
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8231884057971015,
+            "ap": 0.9189774628386822
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8173913043478263,
+            "ap": 0.9148604851290272
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.808695652173913,
+            "ap": 0.9122453988182887
+          }
+        }
+      }
+    },
+    "helmet3": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9975190283504886,
+            "ap": 0.9241566625082039
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9985721223429946,
+            "ap": 0.9343439188792728
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.998730282133828,
+            "ap": 0.9344528612632157
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9983610328323946,
+            "ap": 0.9322159759905169
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9986673242592139,
+            "ap": 0.9329170529484865
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9983615397126777,
+            "ap": 0.9326692270534466
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9986722473379062,
+            "ap": 0.9332702768007773
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9878787878787879,
+            "ap": 0.9922595520421607
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9939393939393939,
+            "ap": 0.9959575997125403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9939393939393939,
+            "ap": 0.9959575997125403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9939393939393939,
+            "ap": 0.9959575997125403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9939393939393939,
+            "ap": 0.9959575997125403
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9878787878787879,
+            "ap": 0.9915203702753108
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9878787878787879,
+            "ap": 0.9915203702753108
+          }
+        }
+      }
+    },
+    "jar0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9317217911450403,
+            "ap": 0.28279891181635924
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9314929090735733,
+            "ap": 0.27574399535757893
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9322294460745583,
+            "ap": 0.276628891980522
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9314236718927285,
+            "ap": 0.27724114263721694
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.932492693889494,
+            "ap": 0.2780946879144631
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9306310821185426,
+            "ap": 0.27502141449694506
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9318679763095922,
+            "ap": 0.27599461202890213
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "microphone0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9757754364945659,
+            "ap": 0.8456257520589043
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9848137058041788,
+            "ap": 0.9001840474404823
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.985397261227057,
+            "ap": 0.900300028256695
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9800488780541053,
+            "ap": 0.901670778398634
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9836000802319764,
+            "ap": 0.9032213720767894
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9813639386540198,
+            "ap": 0.9026884447424723
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9838645219988442,
+            "ap": 0.9037331569261349
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "shelf0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9128994230447429,
+            "ap": 0.6695311860498872
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9075702181433803,
+            "ap": 0.7182350768965442
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9250399192658691,
+            "ap": 0.7201071363521775
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.8931609677752252,
+            "ap": 0.684474725823207
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9211539153200657,
+            "ap": 0.6972289954099115
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.8918419634263136,
+            "ap": 0.6901227357863908
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9222749511031925,
+            "ap": 0.7020822356659413
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8521739130434782,
+            "ap": 0.9277562111801241
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8405797101449275,
+            "ap": 0.9120165779594759
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8521739130434782,
+            "ap": 0.9223760207551901
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.808695652173913,
+            "ap": 0.9014138964591156
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.808695652173913,
+            "ap": 0.9019206868724234
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8405797101449275,
+            "ap": 0.9195022936710915
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8492753623188407,
+            "ap": 0.9225654158064306
+          }
+        }
+      }
+    },
+    "tap0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9868042727332705,
+            "ap": 0.8328925654468593
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9874634965745513,
+            "ap": 0.8597924381179498
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9907752267448361,
+            "ap": 0.8596706515533511
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9855524944237065,
+            "ap": 0.8684823089184064
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9908446601558484,
+            "ap": 0.86881950100377
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9853368313495877,
+            "ap": 0.8672205411262944
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9908172708559033,
+            "ap": 0.8676995097923194
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9515151515151515,
+            "ap": 0.9716030441716939
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9696969696969697,
+            "ap": 0.9800663331883426
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9545454545454546,
+            "ap": 0.9719277194963691
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9575757575757575,
+            "ap": 0.9737243418463513
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9515151515151515,
+            "ap": 0.9697746094485225
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9575757575757576,
+            "ap": 0.9742220637646128
+          }
+        }
+      }
+    },
+    "tap1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9911920115202322,
+            "ap": 0.6923797408695254
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9850755363187098,
+            "ap": 0.6731388084684125
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9911168909027976,
+            "ap": 0.6759629331214041
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9845102253806514,
+            "ap": 0.6809170653537766
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.991330845414661,
+            "ap": 0.6831070572059371
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9805385400449751,
+            "ap": 0.6793049073141496
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9913594953877471,
+            "ap": 0.6828968750770379
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9851851851851852,
+            "ap": 0.9880900508351489
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.962962962962963,
+            "ap": 0.9727937267410953
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.962962962962963,
+            "ap": 0.9727937267410953
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9666666666666668,
+            "ap": 0.9749582289055974
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9666666666666668,
+            "ap": 0.9749582289055974
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9555555555555556,
+            "ap": 0.9656989696463381
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9555555555555556,
+            "ap": 0.9656989696463381
+          }
+        }
+      }
+    },
+    "vase0": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9896026467898532,
+            "ap": 0.8513798440975553
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9912209984667211,
+            "ap": 0.8762811822210703
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9929673094355601,
+            "ap": 0.8749584585628392
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9915662449133941,
+            "ap": 0.8790637530674086
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9931024601670447,
+            "ap": 0.8778432113890229
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.991013763027851,
+            "ap": 0.8778459728790252
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9929909965590206,
+            "ap": 0.8768225494339312
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 1.0
+          }
+        }
+      }
+    },
+    "vase1": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.85591765266733,
+            "ap": 0.6409154805466032
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.8763651274641117,
+            "ap": 0.6656488232781682
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.8611306164859895,
+            "ap": 0.6666589241146063
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.8769138937533327,
+            "ap": 0.6523122139167642
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.859661476058677,
+            "ap": 0.6542035943504129
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.8734377378741774,
+            "ap": 0.6558439997001114
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.859536631852137,
+            "ap": 0.6577862123133489
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.9952380952380953,
+            "ap": 0.995238095238095
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9952380952380953,
+            "ap": 0.995238095238095
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9952380952380953,
+            "ap": 0.995238095238095
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9952380952380953,
+            "ap": 0.995238095238095
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9952380952380953,
+            "ap": 0.995238095238095
+          }
+        }
+      }
+    },
+    "vase2": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9730628008682795,
+            "ap": 0.3298159117566277
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9800076434999931,
+            "ap": 0.32301179114058143
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9797063541372892,
+            "ap": 0.32402570033928524
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9793251134366137,
+            "ap": 0.32435531545408114
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9792259313707359,
+            "ap": 0.3252240123327148
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9792048790193373,
+            "ap": 0.32209326237217734
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9791050665611727,
+            "ap": 0.32315730207765725
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "vase3": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9723164610075005,
+            "ap": 0.8195423624986778
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9740415835328007,
+            "ap": 0.8576540202246353
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9785897445302393,
+            "ap": 0.8561684473315183
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9693680493748129,
+            "ap": 0.8504277244158889
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9771667797891405,
+            "ap": 0.8527881269159336
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.969875889452071,
+            "ap": 0.8490726494664311
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.977269163836324,
+            "ap": 0.8516441528704191
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8606060606060606,
+            "ap": 0.9291428758023583
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8787878787878788,
+            "ap": 0.9368001713429
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8727272727272727,
+            "ap": 0.9354523258179384
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8666666666666667,
+            "ap": 0.931865714930231
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8515151515151514,
+            "ap": 0.9279012355930514
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8454545454545455,
+            "ap": 0.9236426161898907
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8363636363636364,
+            "ap": 0.9202954395682834
+          }
+        }
+      }
+    },
+    "vase4": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9839173241052633,
+            "ap": 0.8496916622095132
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9865131373381019,
+            "ap": 0.9209877181354478
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.992484971359171,
+            "ap": 0.9205140024446912
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9854763244075581,
+            "ap": 0.9164237530314971
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9914177237413921,
+            "ap": 0.9165858466535489
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9845730309797432,
+            "ap": 0.9135070533501575
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9910897583635616,
+            "ap": 0.9137208022188343
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8909090909090909,
+            "ap": 0.9506427915518822
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9666666666666666,
+            "ap": 0.9815184815184814
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9727272727272727,
+            "ap": 0.9845779220779218
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9393939393939394,
+            "ap": 0.9693526170798896
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9545454545454546,
+            "ap": 0.9747949716601751
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9303030303030303,
+            "ap": 0.9652832674571803
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9424242424242424,
+            "ap": 0.9701783723522852
+          }
+        }
+      }
+    },
+    "vase5": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9772529242897745,
+            "ap": 0.8669926225354719
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9927569425434742,
+            "ap": 0.9244206827269243
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.989233242622678,
+            "ap": 0.914485224274854
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9938806411059191,
+            "ap": 0.9251302522641237
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9900693170053799,
+            "ap": 0.9169734896352977
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9937622666984536,
+            "ap": 0.9244209992331849
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9900288998874108,
+            "ap": 0.9166362431912675
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "vase7": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9960660847184827,
+            "ap": 0.9046375702398987
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9985127236164317,
+            "ap": 0.9225533551222336
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9986285153565156,
+            "ap": 0.922587183550484
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9986820961389584,
+            "ap": 0.9184200503069623
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9985759583799538,
+            "ap": 0.9187036727126127
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9984196879009372,
+            "ap": 0.9173038162331342
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.998340405100832,
+            "ap": 0.9178570908248488
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 1.0,
+            "ap": 0.9999999999999998
+          }
+        }
+      }
+    },
+    "vase8": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9667908703680886,
+            "ap": 0.8376936185823325
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9754218684558649,
+            "ap": 0.8784763319971653
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9726076304435671,
+            "ap": 0.87454008530763
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9605007502930436,
+            "ap": 0.8722341340823804
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.9707192107486102,
+            "ap": 0.8723379262605109
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9692302962063053,
+            "ap": 0.8740983476257039
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9712288104600753,
+            "ap": 0.8732448634786434
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.790909090909091,
+            "ap": 0.8997366048985345
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8666666666666667,
+            "ap": 0.9328520670986742
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8242424242424242,
+            "ap": 0.9116510066551555
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8484848484848485,
+            "ap": 0.9249483850076354
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8393939393939394,
+            "ap": 0.9193082005829041
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.8515151515151516,
+            "ap": 0.9277108364006759
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.8303030303030303,
+            "ap": 0.9164448346174328
+          }
+        }
+      }
+    },
+    "vase9": {
+      "arms": {
+        "normal": {
+          "point": {
+            "auroc": 0.9560787357647277,
+            "ap": 0.7979632109567113
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point": {
+            "auroc": 0.9599611873322895,
+            "ap": 0.8840083024374686
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point": {
+            "auroc": 0.9645535552486391,
+            "ap": 0.8707099101641109
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point": {
+            "auroc": 0.9584401034406692,
+            "ap": 0.8828398417873442
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point": {
+            "auroc": 0.96461218558999,
+            "ap": 0.8716163974187585
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point": {
+            "auroc": 0.9583083281382876,
+            "ap": 0.8810991838834505
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point": {
+            "auroc": 0.9641548682377086,
+            "ap": 0.8693487654933663
+          }
+        }
+      },
+      "object_pooling_arms": {
+        "normal": {
+          "point_k16_max": {
+            "auroc": 0.8545454545454545,
+            "ap": 0.9332743744508449
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9303030303030304,
+            "ap": 0.9574940907229306
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260915__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9121212121212122,
+            "ap": 0.947498719776547
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9333333333333333,
+            "ap": 0.9580391530589156
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260916__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9363636363636365,
+            "ap": 0.9602896298548471
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__evidence_only": {
+          "point_k16_max": {
+            "auroc": 0.9363636363636364,
+            "ap": 0.9613114854494162
+          }
+        },
+        "soft_broad__rich__count32__scan__seed20260917__fusion": {
+          "point_k16_max": {
+            "auroc": 0.9121212121212121,
+            "ap": 0.9493481347028256
+          }
+        }
+      }
+    }
+  }
+}

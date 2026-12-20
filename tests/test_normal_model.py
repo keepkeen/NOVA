@@ -1,9 +1,10 @@
 import torch
+
+from core.detection.anomaly_evidence_branch import AnomalyEvidenceConfig, FrozenFeatureEvidenceHead
 from core.detection.leave_center_out_covariance import (
     LeaveCenterOutCovarianceConfig,
     LeaveCenterOutEquivariantCovarianceField,
 )
-from core.detection.anomaly_evidence_branch import FrozenFeatureEvidenceHead, AnomalyEvidenceConfig
 
 
 def test_small_normal_model_spd_and_gradient():

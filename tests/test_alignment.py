@@ -2,8 +2,9 @@ import ast
 import hashlib
 import sys
 from pathlib import Path
-from types import SimpleNamespace
+
 import pytest
+
 from nova import alignment
 from nova.protocol import classes_for, prepare_stage
 

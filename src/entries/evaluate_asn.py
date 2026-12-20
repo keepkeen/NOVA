@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -13,11 +12,7 @@ import numpy as np
 import torch
 from scipy.spatial import cKDTree
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.detection.anomaly_evidence_branch import (  # noqa: E402
+from core.detection.anomaly_evidence_branch import (
     AnomalyEvidenceConfig,
     FrozenFeatureEvidenceHead,
     normal_tail_exceedance,
@@ -26,26 +21,25 @@ from core.detection.anomaly_evidence_branch import (  # noqa: E402
     rich_all_reference_feature,
     rich_leave_one_reference_out_feature,
 )
-from core.detection.tail_calibration import (  # noqa: E402
+from core.detection.frozen_fps_contract import (
+    load_frozen_fps_indices,
+    mulsen_allnormal_test_sidecar,
+)
+from core.detection.io import load_point_cloud
+from core.detection.metrics import safe_ap, safe_auc
+from core.detection.object_pooling_ablation import (
+    POOLING_NAMES,
+    object_pooling_panel,
+)
+from core.detection.spatial_scoring import (
+    spatial_point_map,
+)
+from core.detection.tail_calibration import (
     LCOConditionalTailCalibration,
     best_reference_tail_energy,
     calibrated_tail_z,
 )
-from core.detection.spatial_scoring import (  # noqa: E402
-    spatial_object_score,
-    spatial_point_map,
-)
-from core.detection.frozen_fps_contract import (  # noqa: E402
-    load_frozen_fps_indices,
-    mulsen_allnormal_test_sidecar,
-)
-from core.detection.io import load_point_cloud  # noqa: E402
-from core.detection.metrics import safe_ap, safe_auc  # noqa: E402
-from core.detection.object_pooling_ablation import (  # noqa: E402
-    POOLING_NAMES,
-    object_pooling_panel,
-)
-from entries.run_repair_detector import _load_base  # noqa: E402
+from core.training.normal_checkpoint import _load_base
 
 POINT_CANDIDATE = "k16_twohop_mean_z"
 OBJECT_CANDIDATE = "k8_q0p75_z"

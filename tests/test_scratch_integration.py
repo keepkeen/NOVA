@@ -1,23 +1,25 @@
 """Small CPU integration, not a benchmark result or a full-budget reproduction."""
 
 import json
-from pathlib import Path
+
 import numpy as np
 import torch
 from scipy.spatial import cKDTree
-from nova.preprocess import run as preprocess, xyz_digest, index_digest
-from nova import evaluation
+
+from core.detection.anomaly_evidence_branch import (
+    AnomalyEvidenceConfig,
+    FrozenFeatureEvidenceHead,
+    paired_anomaly_evidence_loss,
+    rich_all_reference_feature,
+)
 from core.detection.leave_center_out_covariance import (
     LeaveCenterOutCovarianceConfig,
     LeaveCenterOutEquivariantCovarianceField,
 )
 from core.detection.tail_calibration import best_reference_tail_energy
-from core.detection.anomaly_evidence_branch import (
-    FrozenFeatureEvidenceHead,
-    AnomalyEvidenceConfig,
-    rich_all_reference_feature,
-    paired_anomaly_evidence_loss,
-)
+from nova import evaluation
+from nova.preprocess import index_digest, xyz_digest
+from nova.preprocess import run as preprocess
 
 
 def test_raw_replay_scratch_training_calibration_and_evaluation(tmp_path, monkeypatch):

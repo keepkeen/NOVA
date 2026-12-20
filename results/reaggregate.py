@@ -4,10 +4,10 @@ import csv
 import importlib.util
 import json
 import math
-from pathlib import Path
 import re
 import statistics
 from collections import defaultdict
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 METRICS = ("object_auroc", "object_ap", "point_auroc", "point_ap")

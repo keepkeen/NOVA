@@ -1,13 +1,15 @@
 import math
+
 import pytest
 import torch
-from nova.scoring import score_responses, arm_name
-from core.detection.spatial_scoring import spatial_point_map
-from core.detection.object_pooling_ablation import object_pooling_panel
+
 from core.detection.anomaly_evidence_branch import (
-    paired_anomaly_evidence_loss,
     normal_tail_exceedance,
+    paired_anomaly_evidence_loss,
 )
+from core.detection.object_pooling_ablation import object_pooling_panel
+from core.detection.spatial_scoring import spatial_point_map
+from nova.scoring import arm_name, score_responses
 
 
 def inputs():

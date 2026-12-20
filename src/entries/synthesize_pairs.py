@@ -5,38 +5,33 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from entries.build_residual_bank import _load_carriers  # noqa: E402
-from entries.synthesize_consensus import (  # noqa: E402
+from core.synthesis.carriers import _load_carriers
+from core.synthesis.chart_loading import (
+    _load_residual_chart,
+)
+from core.synthesis.consensus import (
     _class_profiles,
     _context_rows,
     _soft_consensus,
 )
-from entries.synthesize_without_flow import (  # noqa: E402
+from core.synthesis.displacement import (
     _append_displacement,
     _manual_profile,
     _normalized_numpy_profile,
     _write_json,
 )
-from entries.synthesize_shape_tail import (  # noqa: E402
-    _broad_severity,
-    _style_bank,
-)
-from entries.synthesize_residual_tail import (  # noqa: E402
+from core.synthesis.profiles import (
     _normal_geometry,
     _profile_from_code,
 )
-from entries.synthesize_tail_contrast import (  # noqa: E402
-    _load_residual_chart,
+from core.synthesis.severity import (
+    _broad_severity,
+    _style_bank,
 )
 
 SAMPLES = 64

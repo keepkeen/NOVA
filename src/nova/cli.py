@@ -26,7 +26,7 @@ STAGES = {
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     subs = parser.add_subparsers(dest="command", required=True)
-    subs.add_parser("stages", help="list archived workflow entry points")
+    subs.add_parser("stages", help="list pipeline stages and their Python modules")
     prep = subs.add_parser(
         "preprocess",
         help="replay saved pose/normalization and frozen FPS without estimating a new registration",
@@ -110,6 +110,7 @@ def main():
     if args.command == "score":
         import numpy as np
         import torch
+
         from .scoring import score_responses
 
         with np.load(args.input, allow_pickle=False) as item:

@@ -1,576 +1,262 @@
 {
-  "scope": "archived project source closure; new public wrapper files are separately versioned",
+  "scope": "NOVA implementation and CLI stages",
+  "overview_sha256": "02234212e403be7ccb94f84ae751b8c173edf241a03986d7a6ccdbf4346cd432",
   "files": [
     {
-      "file": "src/core/geometry/__init__.py",
-      "original_sha256": "2a7fd76697b4f13b400fbfe08c18d269485814341f507168b5c12893255401ff",
-      "release_sha256": "5559cd8ec00d01bb311ea7d513ba8444f457078feb926dafcdd7faaba825885a",
-      "change": "Updated module references and formatting"
-    },
-    {
-      "file": "src/core/geometry/normal_residual_chart.py",
-      "original_sha256": "a273d0d4875cad238dd7e842a1bc9d2fd719e930abdcb3f45d7e6aa53612e04f",
-      "release_sha256": "a273d0d4875cad238dd7e842a1bc9d2fd719e930abdcb3f45d7e6aa53612e04f",
-      "change": "none"
-    },
-    {
-      "file": "src/core/geometry/masked_residual_chart.py",
-      "original_sha256": "c716f086047dca17c3d3c11f226c19b791ada11835affce23979cf17ef06d279",
-      "release_sha256": "61ec0893ce20ded65a2f72a65593225bef019c95c11cede888a791434654a28e",
-      "change": "Updated module references and formatting",
-      "review_sha256": "c716f086047dca17c3d3c11f226c19b791ada11835affce23979cf17ef06d279"
-    },
-    {
-      "file": "src/core/geometry/support_residual_chart.py",
-      "original_sha256": "437896a17aea73ca53df90b9cbd0ef75494cb02204a15cc8b958b01a2867e14f",
-      "release_sha256": "87793a03f3bc04af38acb88809b596a0735c406ce197e77115b9de1e2cd0cc0b",
-      "change": "Updated module references and formatting",
-      "review_sha256": "437896a17aea73ca53df90b9cbd0ef75494cb02204a15cc8b958b01a2867e14f"
-    },
-    {
-      "file": "src/core/flow/__init__.py",
-      "original_sha256": "8ddb4826f345ce14c2179330e60e4b216f19d76cb60c5c55f9a64d5112bf0a38",
-      "release_sha256": "1669f504cc0b54411586a5beab8650e6f075af19713f2cae54655cf8a6e707b5",
-      "change": "Updated module references and formatting"
-    },
-    {
-      "file": "src/core/flow/conditional_style_flow.py",
-      "original_sha256": "3f1280b4e5f6fc8ae9ea80141b9ac61fe51c1f3639c07822bda52e68a0841790",
-      "release_sha256": "3f1280b4e5f6fc8ae9ea80141b9ac61fe51c1f3639c07822bda52e68a0841790",
-      "change": "none"
-    },
-    {
       "file": "src/core/detection/__init__.py",
-      "original_sha256": "bd4f88adfd35fb80e7c91ec027aa47444b11972f71b5c940981cfb22ef3d3a64",
-      "release_sha256": "c25c445081f9805b8f16cee0d0bb1577e510eb504e910a40c05400bd7f7a2f55",
-      "change": "Updated module references and formatting"
+      "release_sha256": "3f820523d44efbcc0cab0bb62f703e3dad80ba0d0e172366ee8e60de0c0f6311"
     },
     {
       "file": "src/core/detection/anomaly_evidence_branch.py",
-      "original_sha256": "f3e30fb1ae68aa0e15a3ae73153e93434411bc99a0cde9cd4f9ec256a4e36b6d",
-      "release_sha256": "9558e57cd60a1f181be027dae115183c80423c071776cdb029e1e870d3f2cdf7",
-      "change": "Updated module references and formatting",
-      "review_sha256": "f3e30fb1ae68aa0e15a3ae73153e93434411bc99a0cde9cd4f9ec256a4e36b6d"
+      "release_sha256": "9558e57cd60a1f181be027dae115183c80423c071776cdb029e1e870d3f2cdf7"
     },
     {
       "file": "src/core/detection/dataset.py",
-      "original_sha256": "6f1ed1e737249af59453722bad5c9d0bbec46add4029399e4b09c657824c469a",
-      "release_sha256": "a42e237ec98e300e489f35a03fdb175bb3b850b2d9beb65ed93220848c4aaf02",
-      "change": "Updated module references and formatting",
-      "review_sha256": "6c3fd7376bf5cf98168fef105e2d0441253907ef64dc218dad44db6acebbd98b"
-    },
-    {
-      "file": "src/core/detection/tail_calibration.py",
-      "original_sha256": "026db047dff8a63be20d512a70c79fa09f8e427b2e38bb1ba8761e5249c1f807",
-      "release_sha256": "026db047dff8a63be20d512a70c79fa09f8e427b2e38bb1ba8761e5249c1f807",
-      "change": "none"
-    },
-    {
-      "file": "src/core/detection/reference_covariance.py",
-      "original_sha256": "95a185c78f1ebd81f21a99d7fb0f8dbeeccb184b6daff61fb06b6f3b49fd8da6",
-      "release_sha256": "d65b8e1d0af3b86a18750fc5f281f40ad087b9ac30ea4f94749341ce87d2edc2",
-      "change": "Updated module references and formatting",
-      "review_sha256": "95a185c78f1ebd81f21a99d7fb0f8dbeeccb184b6daff61fb06b6f3b49fd8da6"
-    },
-    {
-      "file": "src/core/detection/spatial_scoring.py",
-      "original_sha256": "da3fab02d7a3479b5a844c85c01be50515ff458102c7b1838fd8ef41c9692b94",
-      "release_sha256": "9ce4ffeed055822da262f700d864c4608a86f62dd0a24f49ed41d060dbfd7ecb",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "da3fab02d7a3479b5a844c85c01be50515ff458102c7b1838fd8ef41c9692b94"
-    },
-    {
-      "file": "src/core/detection/leave_center_out_covariance.py",
-      "original_sha256": "6d15cbefdc4cfcb41e2007f1ad87f5a07832d87d648b3e7ed9a9579f9004435c",
-      "release_sha256": "39e3d3da3ad0f819b7058d7a39f87a525acebacb649daad6f36fe034e2cafdf4",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "6d15cbefdc4cfcb41e2007f1ad87f5a07832d87d648b3e7ed9a9579f9004435c"
-    },
-    {
-      "file": "src/core/detection/reference_mixture.py",
-      "original_sha256": "4a2182d640496ffa574518b7d95a6fa43419d265e3e1bcefca1cc3dd67022279",
-      "release_sha256": "86b9a9622e172d61043a4fa76f875b726fc95d544bb58122a02805f32eb9beee",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "4a2182d640496ffa574518b7d95a6fa43419d265e3e1bcefca1cc3dd67022279"
-    },
-    {
-      "file": "src/core/detection/sampling_quota.py",
-      "original_sha256": "af0d52334e459171c90dd1096636413c718e9c8775aaff0a65b948af38b1e76a",
-      "release_sha256": "21091b6abf66749c6dad478aa5224b8ce9304191dc21a06d75d7a8cb7b45c634",
-      "change": "Updated module references and formatting",
-      "review_sha256": "af0d52334e459171c90dd1096636413c718e9c8775aaff0a65b948af38b1e76a"
-    },
-    {
-      "file": "src/core/detection/task_utility.py",
-      "original_sha256": "08b6a069b1ed9be5ad49f3ee9dcfcc5736efc32ce9f10542eef12d267c08a075",
-      "release_sha256": "676aecdef46ed597a77374dfca49a1744eafe6d65237f071449d44dd89d9cfa1",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "08b6a069b1ed9be5ad49f3ee9dcfcc5736efc32ce9f10542eef12d267c08a075"
+      "release_sha256": "be747fdf23fde9e388807a4a370432dbb4a75c6dbd05a3e065b57f9f4b18fc3e"
     },
     {
       "file": "src/core/detection/flow_canonical_offset_repair.py",
-      "original_sha256": "6674be7b5e93e7229254d5320593abb3dac3aef57c796267890a6483a30a9db2",
-      "release_sha256": "6ef317c075aa22159d832c4b82af79faf408d796be3b72463f3b81263240f0a0",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "6674be7b5e93e7229254d5320593abb3dac3aef57c796267890a6483a30a9db2"
+      "release_sha256": "6ef317c075aa22159d832c4b82af79faf408d796be3b72463f3b81263240f0a0"
     },
     {
       "file": "src/core/detection/frozen_fps_contract.py",
-      "original_sha256": "07bc1782a8bc7072faf4576a2739ba97fa1143fb86da44680cbfac430bdc0950",
-      "release_sha256": "28e2da72071e0e8aace2c20d174b530632c65cd21fedb591409bbd374b248742",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "07bc1782a8bc7072faf4576a2739ba97fa1143fb86da44680cbfac430bdc0950"
+      "release_sha256": "28e2da72071e0e8aace2c20d174b530632c65cd21fedb591409bbd374b248742"
     },
     {
       "file": "src/core/detection/io.py",
-      "original_sha256": "7e73061a321fb23c7e974c3c3c4a1e26754aaaff82f40835abaabcd9e5042e84",
-      "release_sha256": "92cc6d23b0878265dbdb0946929c1fd48e3129c8e784be3ff1d78d267be2c33d",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "3230bc7832a23d1209745c2452da1968fcd6a400c21bd989511827f90e3d7755"
+      "release_sha256": "92cc6d23b0878265dbdb0946929c1fd48e3129c8e784be3ff1d78d267be2c33d"
+    },
+    {
+      "file": "src/core/detection/leave_center_out_covariance.py",
+      "release_sha256": "39e3d3da3ad0f819b7058d7a39f87a525acebacb649daad6f36fe034e2cafdf4"
     },
     {
       "file": "src/core/detection/metrics.py",
-      "original_sha256": "2ce60d1ae77f04a316b73cef14bc2ebb830c24e32f4fcde671a8ecda7140cce1",
-      "release_sha256": "cfdba93bd64f57b11e5fbbaf1deddd056818d7102bf1c931e2c137ba24c21700",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "2ce60d1ae77f04a316b73cef14bc2ebb830c24e32f4fcde671a8ecda7140cce1"
+      "release_sha256": "cfdba93bd64f57b11e5fbbaf1deddd056818d7102bf1c931e2c137ba24c21700"
     },
     {
       "file": "src/core/detection/object_pooling_ablation.py",
-      "original_sha256": "81d65fb613884af8585e6941277e11f9aea35426a84dccab5ba7e88e8692a40a",
-      "release_sha256": "f9443746efa44d0382a75f7f557f1a6220ada7ae7ae64e81d68f5b5d70e8fc90",
-      "change": "Updated module references and formatting",
-      "review_sha256": "81d65fb613884af8585e6941277e11f9aea35426a84dccab5ba7e88e8692a40a"
+      "release_sha256": "f8278288c87817f288a75e8845a2f234a828769aed726d6092accce4c9faf892"
     },
     {
-      "file": "src/core/detection/paired_counterfactual_data_description.py",
-      "original_sha256": "cada92f2b550a52a210bf7a359edb74d8ed945bbf7ff564b05afa0f978c63fcb",
-      "release_sha256": "f615bd1752460d08eda5a9b4a0afb126dbcd9eb043abf0c578d453057500382a",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "cada92f2b550a52a210bf7a359edb74d8ed945bbf7ff564b05afa0f978c63fcb"
+      "file": "src/core/detection/reference_mixture.py",
+      "release_sha256": "86b9a9622e172d61043a4fa76f875b726fc95d544bb58122a02805f32eb9beee"
     },
     {
-      "file": "src/core/detection/physical_patch_repair.py",
-      "original_sha256": "ca7a447e0181cd46be9115769b60bb2ceeee01b7e67f6c045269751949c01ee7",
-      "release_sha256": "75df09081b76df3f7dc69937a297423bace05c7e8854f743c174f9b63503cd33",
-      "change": "Updated module references and formatting",
-      "review_sha256": "ca7a447e0181cd46be9115769b60bb2ceeee01b7e67f6c045269751949c01ee7"
+      "file": "src/core/detection/spatial_scoring.py",
+      "release_sha256": "9ce4ffeed055822da262f700d864c4608a86f62dd0a24f49ed41d060dbfd7ecb"
     },
     {
-      "file": "src/core/detection/po3ad_synthesis.py",
-      "original_sha256": "b12a057558741a11a0c44e675a84c74e82ab979b7fa576cfa8f4231e64029dd7",
-      "release_sha256": "cd32414dfe85f97ae9133f60883960c5457e153e30cf382ed1cade37520aaf5c",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "b12a057558741a11a0c44e675a84c74e82ab979b7fa576cfa8f4231e64029dd7"
+      "file": "src/core/detection/tail_calibration.py",
+      "release_sha256": "026db047dff8a63be20d512a70c79fa09f8e427b2e38bb1ba8761e5249c1f807"
     },
     {
-      "file": "src/core/detection/protected_repair_head.py",
-      "original_sha256": "2f5b66fbb7c30dcdcb1f28903104d1c4a3d68ae4b67226f1f1de168fd1a05234",
-      "release_sha256": "2f5b66fbb7c30dcdcb1f28903104d1c4a3d68ae4b67226f1f1de168fd1a05234",
-      "change": "none"
+      "file": "src/core/geometry/__init__.py",
+      "release_sha256": "32e14166b2e350254a8cf813988f36507832ed48735d67ecf101fd1c01976aa7"
     },
     {
-      "file": "src/core/detection/experiment_archive.py",
-      "original_sha256": "e23e4d8736cea7ee0526b674111d81052e738b7dbf240a384084300aa0aa1a2e",
-      "release_sha256": "1c35708260b323d4e425d29a00aaed5261d5405ce5bf2d8214fd6731898cb794",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "e23e4d8736cea7ee0526b674111d81052e738b7dbf240a384084300aa0aa1a2e"
+      "file": "src/core/geometry/graph_config.py",
+      "release_sha256": "69cc99d971c295aa936f1c16ec0b04dd93f0d9a93dea7051886cc1af6bc6eee4"
     },
     {
-      "file": "src/core/detection/small_archive_pairs.py",
-      "original_sha256": "b80bcb3373c883062b45a2f63d2f4117df710ea5160d8128b2993f1f3239c40d",
-      "release_sha256": "94686669945b3c379bf01820e2c133d18b20c8e7e2a1b69ace4562f4e76ed1d9",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "b80bcb3373c883062b45a2f63d2f4117df710ea5160d8128b2993f1f3239c40d"
+      "file": "src/core/geometry/masked_residual_chart.py",
+      "release_sha256": "61ec0893ce20ded65a2f72a65593225bef019c95c11cede888a791434654a28e"
     },
     {
-      "file": "src/core/detection/topology_generator.py",
-      "original_sha256": "20da9958ba99d24c368b8f4869b1db93ff67afca6eba98d474a4ac2646ef0add",
-      "release_sha256": "72b74ac9fd3971cd20e6c76f66653896fabe6e9c59b04e3694e0c38e52c9d042",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "20da9958ba99d24c368b8f4869b1db93ff67afca6eba98d474a4ac2646ef0add"
+      "file": "src/core/geometry/neighbors.py",
+      "release_sha256": "b8c9476db7b2ccd4a470926bc1d632359711194315783beb88b649a0935c49b7"
+    },
+    {
+      "file": "src/core/geometry/normal_residual_chart.py",
+      "release_sha256": "a273d0d4875cad238dd7e842a1bc9d2fd719e930abdcb3f45d7e6aa53612e04f"
+    },
+    {
+      "file": "src/core/geometry/reference_graph.py",
+      "release_sha256": "01374e9e2390ab0f259d7426bb7f139b2d74cc6d8a2d52764cbda8a9bcca5e9f"
+    },
+    {
+      "file": "src/core/geometry/support_residual_chart.py",
+      "release_sha256": "87793a03f3bc04af38acb88809b596a0735c406ce197e77115b9de1e2cd0cc0b"
+    },
+    {
+      "file": "src/core/real3d/__init__.py",
+      "release_sha256": "4d977831113f313d294c2bc9845292fa63c2e35f6492a3921e68456c38a77927"
+    },
+    {
+      "file": "src/core/real3d/coordinates.py",
+      "release_sha256": "b4c9e267fdfd58507e51163c36b884553f0b0f2a30cc9c216f5442df920ea04f"
+    },
+    {
+      "file": "src/core/real3d/load_selection.py",
+      "release_sha256": "1d947cccf119af03f80f0ab6ab4d42d6a3e90dcaf45ed1d3b8c719ad85eeb023"
+    },
+    {
+      "file": "src/core/real3d/metrics.py",
+      "release_sha256": "e4635bf25efdd6d8de3635fdd8c85ca1c5525c299cd9e8a525ed3ff6c7f58ea7"
+    },
+    {
+      "file": "src/core/real3d/official_samples.py",
+      "release_sha256": "4581cd8cd707aa1ca69b101df2842212eeae6170c3383c4f06c654a7a2378222"
+    },
+    {
+      "file": "src/core/real3d/reference_features.py",
+      "release_sha256": "21f76e736211002bafc43702476ff5037d1dec896f330e017bff8b83b0591617"
+    },
+    {
+      "file": "src/core/real3d/reference_frame.py",
+      "release_sha256": "e795464b80d91132a60524592556af99102e20dc88978e718717fc16d9133876"
+    },
+    {
+      "file": "src/core/real3d/references.py",
+      "release_sha256": "511174b20a8ac621f1f15394b82418b3ebc86310578c7d08f0c02e6048872900"
+    },
+    {
+      "file": "src/core/real3d/sample_records.py",
+      "release_sha256": "71fb716dc365add03e6d2ebc69e1a26c7e809bf10ec92db4a7347ec4f544894f"
+    },
+    {
+      "file": "src/core/real3d/selection_schema.py",
+      "release_sha256": "dab1b0da26c343947d135b3b592697a8802263da786f66d22fa1b220ecaec544"
+    },
+    {
+      "file": "src/core/real3d/upstream_data.py",
+      "release_sha256": "042cd435898887209d53bb09acaa1a78471139084412a74d9b186e4d96984044"
+    },
+    {
+      "file": "src/core/synthesis/__init__.py",
+      "release_sha256": "154049daa6f0aa909b7526b3901427eef83ab80d6b86d3f60ce86f72dfcf7de4"
+    },
+    {
+      "file": "src/core/synthesis/carriers.py",
+      "release_sha256": "4abad05ee20d19740b6ac34d5eafe583eda25ea5a176fb3499ad7f0487e24e87"
+    },
+    {
+      "file": "src/core/synthesis/chart_loading.py",
+      "release_sha256": "d5a8b6ea45bbc24d1d7a78f84fed7966c6602b1fe24b7310f3b24bf8708fda56"
+    },
+    {
+      "file": "src/core/synthesis/consensus.py",
+      "release_sha256": "93ee9dc298b1e9d65ff74f637f09b2719509535824fb5fb9188bbb81a4c8f85f"
+    },
+    {
+      "file": "src/core/synthesis/displacement.py",
+      "release_sha256": "575ffadf935b942cc702cb52b3f2a2bbaaee58c241e4f2f40d9ca8121e7dc99d"
+    },
+    {
+      "file": "src/core/synthesis/profiles.py",
+      "release_sha256": "85d7fd6b88be5d89234f075c14be73834e6d9c8a5c0ff1b8bc263f84f76e945b"
+    },
+    {
+      "file": "src/core/synthesis/ranking.py",
+      "release_sha256": "a4c00cb160a6f2790f50b9d0bc2f6c053294e188c18c6decc858f7e47800b4a6"
+    },
+    {
+      "file": "src/core/synthesis/scan_negatives.py",
+      "release_sha256": "32ffbb380b42095a389c357823da39d0cf5c614f970292b7bcd24de97a2e9532"
+    },
+    {
+      "file": "src/core/synthesis/severity.py",
+      "release_sha256": "dccc1d0fcb7fea3f71c4d0732cbb84844d30db7188fc7fdab13949499fa4f9fd"
+    },
+    {
+      "file": "src/core/training/__init__.py",
+      "release_sha256": "a5b07d50d2735fecf95c770bcad6652c5ccc8bd9153111dfbcfb2cddfda88f8b"
+    },
+    {
+      "file": "src/core/training/digests.py",
+      "release_sha256": "84bd2a2e9c5418574344491024970293d24653c6a49145fa433d08419529a157"
+    },
+    {
+      "file": "src/core/training/features.py",
+      "release_sha256": "90be297a6a3c2b7b3aec54576e594c09fef749fd355abf1c59b1389f9b53f2d4"
+    },
+    {
+      "file": "src/core/training/gradients.py",
+      "release_sha256": "6b951233dd4106efce0b24915ef1204be4c9b541797289aa390df6f04995fb1a"
+    },
+    {
+      "file": "src/core/training/memmap.py",
+      "release_sha256": "e332a925800a10f722a1cb68253ab993e8fdf6ee1969a33d16d0663133090b4a"
+    },
+    {
+      "file": "src/core/training/normal_checkpoint.py",
+      "release_sha256": "e4cf521eceae39cc15455f6c5d7bc39f832f1573e42718843f8d9f4b3559dba6"
+    },
+    {
+      "file": "src/core/training/optimizer.py",
+      "release_sha256": "7faba48bc55b42368a0e88afacc9b92be9ab1fc50a0ef555eb0fb070d123693a"
+    },
+    {
+      "file": "src/core/training/pool_schema.py",
+      "release_sha256": "8e256e9e2b733b2959cd1fa688b90a3978193f74a441eddd401e2569844b180d"
+    },
+    {
+      "file": "src/core/training/recipes.py",
+      "release_sha256": "81aade9273e1519b2f5931535b3f1850c4f64a7663b16de099f5a19458891233"
+    },
+    {
+      "file": "src/core/training/refinement.py",
+      "release_sha256": "cc438686492a4c7a87c2ee308ded45c687470b30aaa1e5437becc92b2f98d73e"
+    },
+    {
+      "file": "src/core/training/training_units.py",
+      "release_sha256": "d9975c6c7c6a503f31cc7f0c324b751e04231b0f87374112f8a69743cd277e6a"
     },
     {
       "file": "src/entries/__init__.py",
-      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "change": "none"
-    },
-    {
-      "file": "src/entries/analyze_residual_support.py",
-      "original_sha256": "e8976cb347a9ecf69f33e0aa69b0f4f16b2387517eaf7b81a6cca5722e848940",
-      "release_sha256": "8b8c30be0abc0d4c458bc2a235129682696c46d757bd009c018398b6a322d9fe",
-      "change": "Updated module references and formatting",
-      "review_sha256": "e8976cb347a9ecf69f33e0aa69b0f4f16b2387517eaf7b81a6cca5722e848940"
-    },
-    {
-      "file": "src/entries/analyze_response_coverage.py",
-      "original_sha256": "36fadd333662f4345060c752ce33d8fb0b096a4c21ffbeb76f77722492ff72cd",
-      "release_sha256": "7ed88435e767b4e03b8bfa39531368244fa83b384ad9a2aad89db9cdeab7d398",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "36fadd333662f4345060c752ce33d8fb0b096a4c21ffbeb76f77722492ff72cd"
-    },
-    {
-      "file": "src/entries/verify_counterfactual_patches.py",
-      "original_sha256": "9208de1ff4291d8eccd9b4dee770bb47e95fe3cbaef84148284418b2f2571665",
-      "release_sha256": "787aab1aeafa5c8e6763313c9aeda186219870808a42135269038aa7f10438c8",
-      "change": "Updated module references and formatting",
-      "review_sha256": "9208de1ff4291d8eccd9b4dee770bb47e95fe3cbaef84148284418b2f2571665"
-    },
-    {
-      "file": "src/entries/analyze_sample_scaling.py",
-      "original_sha256": "86566e7e0b6d257b1d7486151713297055032449fa5cdb0d5a42c76c6c986e8f",
-      "release_sha256": "41c0039854d89dd15c69417f727ab680867dddf1293fb70ab253e1cb5b8c8681",
-      "change": "Updated module references and formatting",
-      "review_sha256": "86566e7e0b6d257b1d7486151713297055032449fa5cdb0d5a42c76c6c986e8f"
-    },
-    {
-      "file": "src/entries/prepare_residual_pool.py",
-      "original_sha256": "2f98b5983ea560af6a9558ec8e08f8529c423ad2b2103e1a6a326b55a02c6c9f",
-      "release_sha256": "a647a5c1b85365aeed46d4c20843d01821ad976cfaaccd1e74bfd14356089530",
-      "change": "Updated module references and formatting",
-      "review_sha256": "268cda1aaddcdc8a1f51ada124f7bb31e5ad97b5ff106abda143481489c77ebd"
-    },
-    {
-      "file": "src/entries/build_reference_cache.py",
-      "original_sha256": "78ff24985b6b44c097935359193d8bfcacd16879836fc7bf2efd42463d92e77b",
-      "release_sha256": "081aaded934644df8f381b49979c2f49342629cc227565bbd991c27b94ea4363",
-      "change": "Updated module references and formatting",
-      "review_sha256": "78ff24985b6b44c097935359193d8bfcacd16879836fc7bf2efd42463d92e77b"
-    },
-    {
-      "file": "src/entries/build_flow_pool.py",
-      "original_sha256": "a12881377ed20a9ade642990233df77cc7ce9885c1334b58e53b0a15d20e6d71",
-      "release_sha256": "67f7cdaa172cfc35acd38a4d8769d87f0c79147e37bda0bb62a4876130e991e5",
-      "change": "Updated module references and formatting",
-      "review_sha256": "a12881377ed20a9ade642990233df77cc7ce9885c1334b58e53b0a15d20e6d71"
-    },
-    {
-      "file": "src/entries/build_flow_cache.py",
-      "original_sha256": "fcd20b4dcac1dd10ee3db49ea367dcd93425c283ec460e8ebac00750114256a3",
-      "release_sha256": "ba155e4c3fa08ce823ff2c4b670588b6b7e0b7ef250efd9b15d73b35013e8ade",
-      "change": "Updated module references and formatting",
-      "review_sha256": "fcd20b4dcac1dd10ee3db49ea367dcd93425c283ec460e8ebac00750114256a3"
-    },
-    {
-      "file": "src/entries/build_residual_bank.py",
-      "original_sha256": "2c23160c74136fc6419b3a7d88ec22994c1d6d8979dcb2270e927c81d8b51ea0",
-      "release_sha256": "32a17a8a55fff4326e8970b90b2e822af533cb81953f1e51b84964a8a676fa05",
-      "change": "Updated module references and formatting"
-    },
-    {
-      "file": "src/entries/build_leave_center_out_pool.py",
-      "original_sha256": "e8c03bc792c9d10fbbdfb626fba7eff7a753bbf113e69ca65178589c313a0282",
-      "release_sha256": "b71c360e70bcfbe1d02905c704d0929f700fe466c38acd4435fd197eef9b88d8",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "e8c03bc792c9d10fbbdfb626fba7eff7a753bbf113e69ca65178589c313a0282"
-    },
-    {
-      "file": "src/entries/build_context_bank.py",
-      "original_sha256": "a3e26b59cc60eaaafcd85560adff50489a48e78c5351a2e01b6ffbe84997769c",
-      "release_sha256": "06f26314f598bcf6170169b34ede8027fd8da4547a6d2228ec675171d24361f9",
-      "change": "Updated module references and formatting",
-      "review_sha256": "a3e26b59cc60eaaafcd85560adff50489a48e78c5351a2e01b6ffbe84997769c"
-    },
-    {
-      "file": "src/entries/cache_evidence_features.py",
-      "original_sha256": "9308f527a602dbad09878cef435942ac254213034f5d0227724f4982eeb73a5a",
-      "release_sha256": "2337004534e248a6efad78b908769472c01d48c62775c1458a34ea724398c577",
-      "change": "Updated module references and formatting",
-      "review_sha256": "9308f527a602dbad09878cef435942ac254213034f5d0227724f4982eeb73a5a"
-    },
-    {
-      "file": "src/entries/cache_asn_features.py",
-      "original_sha256": "6217361a4341db0ccbfae2133770645a3eb6ff6a6ea4cd6821d242c55ce91a7f",
-      "release_sha256": "87fabb41f0934fb946307b695d145ddb9a371a09ceeae4aabb82a4e5b5cc8d70",
-      "change": "Updated module references and formatting",
-      "review_sha256": "6217361a4341db0ccbfae2133770645a3eb6ff6a6ea4cd6821d242c55ce91a7f"
-    },
-    {
-      "file": "src/entries/cache_real3d_features.py",
-      "original_sha256": "7f56866b27a98dc4ef4313661bad153c11d05137100c43048673cb07ad8a88f4",
-      "release_sha256": "b81fe28db5ad3d30a93a995d3c2a4dd9104c01a75f4058eb1be6e342285bfbdf",
-      "change": "Updated module references and formatting",
-      "review_sha256": "7f56866b27a98dc4ef4313661bad153c11d05137100c43048673cb07ad8a88f4"
-    },
-    {
-      "file": "src/entries/cache_patch_comparison.py",
-      "original_sha256": "93d7a2ba727d04d4e27dbaeb580dd896b637299fc335bdc2ea7b85263015eeae",
-      "release_sha256": "4d64465a8c06c89f0f4d2158164f0bebe234f3cadfcf456fe7a9a2a706dd7339",
-      "change": "Updated module references and formatting",
-      "review_sha256": "93d7a2ba727d04d4e27dbaeb580dd896b637299fc335bdc2ea7b85263015eeae"
-    },
-    {
-      "file": "src/entries/cache_offset_repair.py",
-      "original_sha256": "a614e9c27c3c40bffe104a265fabc4f6c3b9de6fe6ff9b17ecc14669dba2ec09",
-      "release_sha256": "279ae0acc48e593ceb43648315a5ec678a9545dbb82d503c8475b516ddd8860d",
-      "change": "Updated module references and formatting",
-      "review_sha256": "a614e9c27c3c40bffe104a265fabc4f6c3b9de6fe6ff9b17ecc14669dba2ec09"
-    },
-    {
-      "file": "src/entries/cache_counterfactual_features.py",
-      "original_sha256": "972522f59ec95b0cba5de41d49978d22c9ed13cfe0bf58d35ad72924f0c5db90",
-      "release_sha256": "39742786b7f3a4302d0e494c4aa8afba99ed291b5dd174ae4135d06a3e395d5c",
-      "change": "Updated module references and formatting",
-      "review_sha256": "332cf95922578a690425ba488513105b9fa850d47c3eb60d18b52180af2bb172"
-    },
-    {
-      "file": "src/entries/cache_physical_patches.py",
-      "original_sha256": "dc25e723da5083cf30d826e173e43a2952bda99599d63746bb4f2dc9da528fc0",
-      "release_sha256": "76ec1aa021120d2955f973ff842ad739adc9e9c68dec04b0c17cacca63d81df3",
-      "change": "Updated module references and formatting",
-      "review_sha256": "dc25e723da5083cf30d826e173e43a2952bda99599d63746bb4f2dc9da528fc0"
-    },
-    {
-      "file": "src/entries/cache_po3ad_patches.py",
-      "original_sha256": "41ce025849811c689af4faa206ab5c87ea110cc6961f1f38de136a02396fb7de",
-      "release_sha256": "9f0eb72413351ce320ebff5333a4007cfd12bbc77ea5128872ae39cdbc671a71",
-      "change": "Updated module references and formatting",
-      "review_sha256": "41ce025849811c689af4faa206ab5c87ea110cc6961f1f38de136a02396fb7de"
-    },
-    {
-      "file": "src/entries/cache_synthetic_features.py",
-      "original_sha256": "66a7695a2985a238b6cba541fcb291d123592bdfba9c399e30c9cb90697a5aad",
-      "release_sha256": "e0b85847bb753766ca7f3e1c3236fcbfa3792a64e74c5ae1a938624c6709be27",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "66a7695a2985a238b6cba541fcb291d123592bdfba9c399e30c9cb90697a5aad"
-    },
-    {
-      "file": "src/entries/cache_support_frequency.py",
-      "original_sha256": "c4da6829074b7381500fb0c46967c6190778606c1df602047875a137aff5f11c",
-      "release_sha256": "d51d8e2fbf3c759f882ab5b6a696351cc4235ed538ef8e137b96d0bc9b33fd33",
-      "change": "Updated module references and formatting",
-      "review_sha256": "c4da6829074b7381500fb0c46967c6190778606c1df602047875a137aff5f11c"
-    },
-    {
-      "file": "src/entries/cache_patch_triplets.py",
-      "original_sha256": "4d0eec2ea172c0488eeb5df555f9f421f6d1e75e880d6b523d5f42530a31e079",
-      "release_sha256": "beaf9a53d6468f15f895f0ca959b0901fa6979310e00bfdbd7397660c33d5f2a",
-      "change": "Updated module references and formatting",
-      "review_sha256": "4d0eec2ea172c0488eeb5df555f9f421f6d1e75e880d6b523d5f42530a31e079"
-    },
-    {
-      "file": "src/entries/cache_hard_negatives.py",
-      "original_sha256": "bb747c417ea69effc32dea0c480e8a6befadcb42dff6e3a782633c9e37278ac3",
-      "release_sha256": "226393e18850dc76ff520fc4bada8362497eafb037b8e5e0735ffa3c90344884",
-      "change": "Updated module references and formatting",
-      "review_sha256": "bb747c417ea69effc32dea0c480e8a6befadcb42dff6e3a782633c9e37278ac3"
-    },
-    {
-      "file": "src/entries/evaluate_asn.py",
-      "original_sha256": "114b6814751c14f0a3e92b6ff0c02653741cf8870422f9292729ff7711531e0e",
-      "release_sha256": "07b2a4ab0fd39391edb8cd2fb3669113c7f44401df6a572b876055bdcccaa077",
-      "change": "Updated module references and formatting",
-      "review_sha256": "6e4bb4cb8badbfca74410f99e228fcddb3b9cfc00e8bef7a06e1e49c2e774175"
-    },
-    {
-      "file": "src/entries/evaluate_real3d.py",
-      "original_sha256": "884fd00df0b121fff6a0d3f5bf23d12763c3b43af899bcbb6310d87a745741b4",
-      "release_sha256": "2dc2278b12d7f3cd6a7a12822095261d336acd404b7e61a5948c846ef77cbf84",
-      "change": "Updated module references and formatting",
-      "review_sha256": "884fd00df0b121fff6a0d3f5bf23d12763c3b43af899bcbb6310d87a745741b4"
-    },
-    {
-      "file": "src/entries/evaluate_offset_repair.py",
-      "original_sha256": "0b3d7ef15be4f0d41bce1934259639331a0dbc2cfd288ff97fa86bd5cdc18e8f",
-      "release_sha256": "58b8ef60d90b09125430812b873fb4078eb859a3ec19a39fb9d14e59d8de6b12",
-      "change": "Updated module references and formatting",
-      "review_sha256": "0b3d7ef15be4f0d41bce1934259639331a0dbc2cfd288ff97fa86bd5cdc18e8f"
-    },
-    {
-      "file": "src/entries/evaluate_covariance.py",
-      "original_sha256": "12888625fb4ab52951b00c2b5f6a05ca20fdb898c72a54acc141e53f1cc573b7",
-      "release_sha256": "c5936ddab152922dd941ef2d1c2fe6260be55888aafa4de349b323f75ee4eb83",
-      "change": "Updated module references and formatting",
-      "review_sha256": "12888625fb4ab52951b00c2b5f6a05ca20fdb898c72a54acc141e53f1cc573b7"
-    },
-    {
-      "file": "src/entries/evaluate_spatial_tail.py",
-      "original_sha256": "e91d10e92a0993fa8b31ada8c65bb47c99227c5caf8fb2f29b049af90ef3e516",
-      "release_sha256": "6049537380b0b49f93ddfec38db0310c543b54a3a957c5e20a859b83874cd45b",
-      "change": "Updated module references and formatting",
-      "review_sha256": "e91d10e92a0993fa8b31ada8c65bb47c99227c5caf8fb2f29b049af90ef3e516"
-    },
-    {
-      "file": "src/entries/evaluate_flow_archive.py",
-      "original_sha256": "43bd65227bd8e0a76551d13cf8d64f9c3d38a724e507a70795c6bef4cd412aeb",
-      "release_sha256": "c049b01d3f6655c8a74fbe2cf5a81cc8fc0fe77b32be666b6a2f923f4fe32fa3",
-      "change": "Updated module references and formatting",
-      "review_sha256": "43bd65227bd8e0a76551d13cf8d64f9c3d38a724e507a70795c6bef4cd412aeb"
-    },
-    {
-      "file": "src/entries/generate_scan_negatives.py",
-      "original_sha256": "33e1ef028a2b623350ccf55c49acdf0aa2f44422dfa2b1807fa517565c288a68",
-      "release_sha256": "e956f90b7401dac0fe0bf68d5a74d84f6d351b4aea1f42c6b6da4ec51c763ac4",
-      "change": "Updated module references and formatting",
-      "review_sha256": "33e1ef028a2b623350ccf55c49acdf0aa2f44422dfa2b1807fa517565c288a68"
-    },
-    {
-      "file": "src/entries/synthesize_pairs.py",
-      "original_sha256": "2699e03edf8cb733086bdd251da131227abf6c83cb28df556bd610c5515fa2a6",
-      "release_sha256": "bc33f675d1478f744fd46a0970ddde8756f29a1ebb9ad81828ea7ee0c4332b20",
-      "change": "Updated module references and formatting",
-      "review_sha256": "2699e03edf8cb733086bdd251da131227abf6c83cb28df556bd610c5515fa2a6"
-    },
-    {
-      "file": "src/entries/synthesize_consensus.py",
-      "original_sha256": "42c2e25721b6b57b82138cb027258f38e579115001eeaf7ce0155a30f24a2907",
-      "release_sha256": "6aeca8eab6358b5dbe667c942f8e5ba4ee74efd2183cdf738219cf69d4005621",
-      "change": "Updated module references and formatting",
-      "review_sha256": "42c2e25721b6b57b82138cb027258f38e579115001eeaf7ce0155a30f24a2907"
-    },
-    {
-      "file": "src/entries/synthesize_without_flow.py",
-      "original_sha256": "21a4b3f4b6632da48fe32695c3437ad7f1bb6b55ae5a87b11c0571382f9fffee",
-      "release_sha256": "76a378ea859684859af5193b53b2ab6ccddd7e207f65b414d78e9508f16930c5",
-      "change": "Updated module references and formatting",
-      "review_sha256": "621f8d98cab9fcb1a694ccadaa47b048bb81fffb74e33cad48a387e6aeb14f58"
-    },
-    {
-      "file": "src/entries/synthesize_flow.py",
-      "original_sha256": "d4bdab073bc14ac2409980e399dd2b756698b3184fbcc7cdf83976805ac91c32",
-      "release_sha256": "f2f2fe472cdc156cde6484a28e22abfea570031c859e5009129dac8d30c46da1",
-      "change": "Updated module references and formatting"
-    },
-    {
-      "file": "src/entries/synthesize_shape_tail.py",
-      "original_sha256": "d6bb53905d84aa0849da121b9dd63fb5d170f95b1461ba1c87dae58120172463",
-      "release_sha256": "27c858703ada8fc21bfbc62bd517bd1ae05309d47833a01e41626e7921044eaa",
-      "change": "Updated module references and formatting",
-      "review_sha256": "d6bb53905d84aa0849da121b9dd63fb5d170f95b1461ba1c87dae58120172463"
-    },
-    {
-      "file": "src/entries/synthesize_residual_tail.py",
-      "original_sha256": "943f5717c3c2ea13b226759be9484a60943c13590b688ebb28fbe6d7e3b3f002",
-      "release_sha256": "03ebf92880469e303aa5cbda3b6d0b34496d2add505fb3460988f7432d4ba5ac",
-      "change": "Updated module references and formatting",
-      "review_sha256": "943f5717c3c2ea13b226759be9484a60943c13590b688ebb28fbe6d7e3b3f002"
-    },
-    {
-      "file": "src/entries/synthesize_tail_contrast.py",
-      "original_sha256": "4d59af452853a2e0ea33a4281b0e6be22b00f93f30aa48fca42dd1c82b03fac0",
-      "release_sha256": "39b8386f68ab8ff72b01d6810d978f03d8ed25ea4d6074423ff1dd84153b24c5",
-      "change": "Updated module references and formatting",
-      "review_sha256": "4d59af452853a2e0ea33a4281b0e6be22b00f93f30aa48fca42dd1c82b03fac0"
-    },
-    {
-      "file": "src/entries/prepare_flow_archive.py",
-      "original_sha256": "155e8d6aba1b4e8dab766ba7d968459937c7fa99bec7a777620b831b411c285e",
-      "release_sha256": "e99d0ac5628ebb16f87d3136b502582633909b2bb69a00eb93de097e55597df3",
-      "change": "Updated module references and formatting",
-      "review_sha256": "155e8d6aba1b4e8dab766ba7d968459937c7fa99bec7a777620b831b411c285e"
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "file": "src/entries/align_asn.py",
-      "original_sha256": "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf",
-      "release_sha256": "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf",
-      "change": "none; recovered ASN alignment source from retained preprocessing bundle, independently of the detector snapshot"
+      "release_sha256": "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf"
     },
     {
-      "file": "src/entries/run_offset_repair.py",
-      "original_sha256": "4d50b0d6cacbeda4f76249832108bfc25efef99b50fb57d6ab8626d6d3e77d63",
-      "release_sha256": "ec25813312ebacd1ba75c077465509baa194ed3bc93076e17565c1aa1e4077c2",
-      "change": "Updated module references and formatting",
-      "review_sha256": "4d50b0d6cacbeda4f76249832108bfc25efef99b50fb57d6ab8626d6d3e77d63"
+      "file": "src/entries/build_context_bank.py",
+      "release_sha256": "2e50c99742a4e8cd85203ed5879cd4fd89c901c22cffbb5fdca591476b5e49ba"
     },
     {
-      "file": "src/entries/run_tail_repair.py",
-      "original_sha256": "48856314633cba4ddaadb8555c6a8aa7309621d2fcfea5075b95695308efd8de",
-      "release_sha256": "a113be6c1ed65a49e85438f11c91e821948b4e9d75482421928f77103181fa23",
-      "change": "Updated module references and formatting",
-      "review_sha256": "48856314633cba4ddaadb8555c6a8aa7309621d2fcfea5075b95695308efd8de"
+      "file": "src/entries/cache_asn_features.py",
+      "release_sha256": "500d71577b959f46c753dd125652ab712f5d8c1284630d6a033039bbd4e2a97a"
     },
     {
-      "file": "src/entries/compare_covariance_sources.py",
-      "original_sha256": "6fe850bd156898b777a82245223b21e1730662ad976317e0656a3bb6d0bf414d",
-      "release_sha256": "cac30c75a02551fa3db6f4555952e302993900b290ef5bc093552ad085221f14",
-      "change": "Updated module references and formatting",
-      "review_sha256": "6fe850bd156898b777a82245223b21e1730662ad976317e0656a3bb6d0bf414d"
+      "file": "src/entries/cache_real3d_features.py",
+      "release_sha256": "29f93f7bb90017218995de241f4688c5e4086fc99092b1f4efb3aaa2a6ff3503"
     },
     {
-      "file": "src/entries/run_spatial_tail.py",
-      "original_sha256": "8f882d9c07cccf3bf56d4f066394d44391ea4a9dd9e6044cf86ca25c99024c8a",
-      "release_sha256": "5e613d174619c4c6772ebe7be8ea0dafc43a3da3ffa1b1f8a8eb2efc41f189cf",
-      "change": "Updated module references and formatting",
-      "review_sha256": "8f882d9c07cccf3bf56d4f066394d44391ea4a9dd9e6044cf86ca25c99024c8a"
+      "file": "src/entries/evaluate_asn.py",
+      "release_sha256": "84dbca7f3be91b6549933d3958519fb65bf1b69038955aafa4f3efc34fbbe262"
     },
     {
-      "file": "src/entries/run_covariance_check.py",
-      "original_sha256": "007cc73061df6419a685fa3b8888c602facd3de84eb05bb857171dc7b2ac3d29",
-      "release_sha256": "f2d96f9460c95fffedc3e065c47a59c95cf6be84673730684571c51ef1597fdd",
-      "change": "Updated module references and formatting",
-      "review_sha256": "007cc73061df6419a685fa3b8888c602facd3de84eb05bb857171dc7b2ac3d29"
+      "file": "src/entries/evaluate_real3d.py",
+      "release_sha256": "d150c8682f8bec0dae4010af15e7c110b3740611fcfb988b6811db224e777a9b"
     },
     {
-      "file": "src/entries/compare_synthesis_sources.py",
-      "original_sha256": "3fa0f05f4ed2e7a9babcd6f95dee353709e76a11df6dba59f2c60246b0b26494",
-      "release_sha256": "0d94a014438263789a27e8067c30146de00aafd11ad7d1ff59ae0193ee097d82",
-      "change": "Updated module references and formatting",
-      "review_sha256": "3fa0f05f4ed2e7a9babcd6f95dee353709e76a11df6dba59f2c60246b0b26494"
-    },
-    {
-      "file": "src/entries/run_flow_archive.py",
-      "original_sha256": "8a9919ede2f7f7aaa85b1f13666b5594411b0bbe48738c6783726114a2f2503c",
-      "release_sha256": "000ca50794fbead22cd8d143d9ae2e4cfe07f41f1f2e7f49967d7f53455f6a2d",
-      "change": "Updated module references and formatting",
-      "review_sha256": "8a9919ede2f7f7aaa85b1f13666b5594411b0bbe48738c6783726114a2f2503c"
+      "file": "src/entries/prepare_residual_pool.py",
+      "release_sha256": "f198da083b5f6620c97feebead88e73b0461521a4e645c7a2009320013e09aaa"
     },
     {
       "file": "src/entries/refine_real3d_geometry.py",
-      "original_sha256": "35602e601c700d703d130e3e95dcf836259f7fef381634f638abeaadfd4ee4a4",
-      "release_sha256": "b6e87c8d723d868c320089ca5a4515bf913a4b3155dc79a522174ad3c2691bb9",
-      "change": "Updated module references and formatting",
-      "review_sha256": "35602e601c700d703d130e3e95dcf836259f7fef381634f638abeaadfd4ee4a4"
+      "release_sha256": "bdd1dc1d26b7dc0dc8e90926618b94f2e344e5caa5e6f6fa7251e227df7b80da"
     },
     {
-      "file": "src/entries/run_repair_detector.py",
-      "original_sha256": "4a9568de51adf6ac2c0fc8f8c3b6ab0af4c64dcebaff6781c02fdfd811a4b9e1",
-      "release_sha256": "db0c15df9bfc0e5e0a02d2c634f1fc1ddfce9f271929eaef5227cf344df66bd7",
-      "change": "Updated module references and formatting",
-      "review_sha256": "4a9568de51adf6ac2c0fc8f8c3b6ab0af4c64dcebaff6781c02fdfd811a4b9e1"
-    },
-    {
-      "file": "src/entries/select_spatial_score.py",
-      "original_sha256": "684950afe8dfff33ff8325dd8c613aca77daa1e6505beec6b303223b06024279",
-      "release_sha256": "b11a9eceb9a00582da056b363d7eab811f908bd19cbec281c5da7db4b52c6841",
-      "change": "Formatting only relative to review snapshot (AST verified)",
-      "review_sha256": "684950afe8dfff33ff8325dd8c613aca77daa1e6505beec6b303223b06024279"
-    },
-    {
-      "file": "src/entries/train_evidence_head.py",
-      "original_sha256": "b23b6081338c7faeed5d70e51c880b60170e26826f34aaba7eced877aa0ee6a4",
-      "release_sha256": "2e4c24e6ea8b1dfda931156aaa1d320f3db6ed096b6fb45ee0ff9868d8960bb8",
-      "change": "Updated module references and formatting",
-      "review_sha256": "b23b6081338c7faeed5d70e51c880b60170e26826f34aaba7eced877aa0ee6a4"
+      "file": "src/entries/synthesize_pairs.py",
+      "release_sha256": "591db39448246fb338bfc00385d508f1d384aaa3d78f371d564c095fb5f5ee33"
     },
     {
       "file": "src/entries/train_asn_head.py",
-      "original_sha256": "80d3aa8b0a3c0ccb209cac450c59aa0f3269d7ccdc561f136046be679ce37a4c",
-      "release_sha256": "ea1105de5022946d7d21212f7f245b5becdf94f346fcb074eb915ce8d02aefce",
-      "change": "Updated module references and formatting",
-      "review_sha256": "80d3aa8b0a3c0ccb209cac450c59aa0f3269d7ccdc561f136046be679ce37a4c"
+      "release_sha256": "7022898389adffce4655412d415cc926a86a59823fd6c3fe533d72776fde136d"
     },
     {
       "file": "src/entries/train_normal_model.py",
-      "original_sha256": "3a2844ebc1a532f670bf79052e8cef627dc0224f15c5810d5632e33f36cc987b",
-      "release_sha256": "2f9c19aaa2ce2304304871f146b36798263666104429fbcac44d943a7fff5343",
-      "change": "Updated module references and formatting",
-      "review_sha256": "fca100fbd954c08736bdba95b598b329251b3649d8eeced5fb50a556bfd753f4"
+      "release_sha256": "502de8a813c80394a2fd0f4c54a048eadbaedc971a68f7830769af8add2f4a01"
     },
     {
       "file": "src/entries/train_real3d_head.py",
-      "original_sha256": "87d03d2ab7c4d8b2fd23394c65468465ae334a21d2a5012dbc3782d6cff23d7d",
-      "release_sha256": "c958eb3616ffe08da5682e19845927726d445a512daa635468682a76f0620d1c",
-      "change": "Updated module references and formatting",
-      "review_sha256": "87d03d2ab7c4d8b2fd23394c65468465ae334a21d2a5012dbc3782d6cff23d7d"
+      "release_sha256": "7ad1519dff28d3f635220c850cf698f8e3d03b1fd66aae67cce0d0a80a761681"
     },
     {
       "file": "src/entries/train_residual_chart.py",
-      "original_sha256": "3307d3b1149bca4360e7e4c98e58d36302226224dc5aceff162752a3dc60999c",
-      "release_sha256": "6780aee9a90baef5e038e7f5acc40dce0f2e60b3a983ae5abbbf7ecd2c4d9acf",
-      "change": "Updated module references and formatting",
-      "review_sha256": "3307d3b1149bca4360e7e4c98e58d36302226224dc5aceff162752a3dc60999c"
+      "release_sha256": "d1c0332ef7c1515d0fcf9e43b9ba4f8b155452318dc45bcf2ac0ef919678e4dd"
     }
-  ],
-  "overview_sha256": "02234212e403be7ccb94f84ae751b8c173edf241a03986d7a6ccdbf4346cd432"
+  ]
 }

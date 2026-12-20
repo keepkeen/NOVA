@@ -7,7 +7,6 @@ import argparse
 import json
 import math
 import random
-import sys
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -15,17 +14,13 @@ from pathlib import Path
 import numpy as np
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.detection.tail_calibration import (  # noqa: E402
-    LCOConditionalTailCalibration,
-    best_reference_tail_energy,
-)
-from core.detection.leave_center_out_covariance import (  # noqa: E402
+from core.detection.leave_center_out_covariance import (
     LeaveCenterOutCovarianceConfig,
     LeaveCenterOutEquivariantCovarianceField,
+)
+from core.detection.tail_calibration import (
+    LCOConditionalTailCalibration,
+    best_reference_tail_energy,
 )
 
 

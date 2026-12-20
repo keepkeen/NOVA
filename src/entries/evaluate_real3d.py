@@ -6,18 +6,13 @@ from __future__ import annotations
 import argparse
 import json
 import math
-import sys
 from collections.abc import Mapping
 from pathlib import Path
 
 import numpy as np
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.detection.anomaly_evidence_branch import (  # noqa: E402
+from core.detection.anomaly_evidence_branch import (
     AnomalyEvidenceConfig,
     FrozenFeatureEvidenceHead,
     normal_tail_exceedance,
@@ -27,24 +22,24 @@ from core.detection.anomaly_evidence_branch import (  # noqa: E402
     rich_frozen_feature,
     rich_leave_one_reference_out_feature,
 )
-from core.detection.tail_calibration import (  # noqa: E402
+from core.detection.object_pooling_ablation import (
+    POOLING_NAMES,
+    object_pooling_panel,
+)
+from core.detection.spatial_scoring import (
+    spatial_point_map,
+)
+from core.detection.tail_calibration import (
     LCOConditionalTailCalibration,
     best_reference_tail_energy,
     calibrated_tail_z,
 )
-from core.detection.spatial_scoring import (  # noqa: E402
-    spatial_point_map,
-)
-from core.detection.object_pooling_ablation import (  # noqa: E402
-    POOLING_NAMES,
-    object_pooling_panel,
-)
-from entries import evaluate_covariance as old_lco  # noqa: E402
-from entries import (  # noqa: E402
-    evaluate_spatial_tail as base_eval,
-)
-from entries.build_residual_bank import CLASSES  # noqa: E402
-from entries.run_repair_detector import _load_base  # noqa: E402
+from core.geometry import neighbors, reference_graph
+from core.real3d import load_selection
+from core.real3d import metrics as real_metrics
+from core.real3d import references as real_references
+from core.synthesis.carriers import CLASSES
+from core.training.normal_checkpoint import _load_base
 
 
 def _write_json(path: Path, payload: Mapping[str, object]) -> None:
@@ -82,10 +77,10 @@ def _load_heads(
 def _query_batch(
     query: np.ndarray, references: np.ndarray, device: torch.device
 ) -> dict[str, torch.Tensor]:
-    local = old_lco.cache._tree_index(query, query, old_lco.cache.FULL_NEIGHBOURS).astype(np.int64)
+    local = neighbors._tree_index(query, query, neighbors.FULL_NEIGHBOURS).astype(np.int64)
     cross = np.stack(
         [
-            old_lco.cache._tree_index(query, reference, old_lco.cache.REFERENCE_NEIGHBOURS)
+            neighbors._tree_index(query, reference, neighbors.REFERENCE_NEIGHBOURS)
             for reference in references
         ]
     ).astype(np.int64)
@@ -234,7 +229,7 @@ def _evaluate_class(
     selection: dict[str, object],
     device: torch.device,
 ) -> dict[str, object]:
-    reference_ids, references, frame = old_lco.old_evaluator._reference_for_class(args, class_name)
+    reference_ids, references, frame = real_references._reference_for_class(args, class_name)
     pool_root = args.pool_root / class_name / "references"
     pool_manifest = json.loads((pool_root / "manifest.json").read_text(encoding="utf-8"))
     pool_references = np.load(pool_root / "xyz.npy", allow_pickle=False)
@@ -242,8 +237,8 @@ def _evaluate_class(
         raise RuntimeError(f"{class_name}: all-normal reference identity drift")
     if not np.array_equal(pool_references, references):
         raise RuntimeError(f"{class_name}: all-normal reference XYZ drift")
-    item = old_lco.old_evaluator.base._official_item(args, class_name)
-    reference_batch = old_lco._prepare_references(references, device)
+    item = real_metrics._official_item(args, class_name)
+    reference_batch = reference_graph._prepare_references(references, device)
     arm_names = ("normal",) + tuple(
         suffix for name in heads for suffix in (f"{name}__evidence_only", f"{name}__fusion")
     )
@@ -294,17 +289,15 @@ def _evaluate_class(
     arms = {}
     for name in arm_names:
         arms[name] = {
-            "point": old_lco.old_evaluator.base._metric(
-                labels_point, np.concatenate(point_scores[name])
-            ),
-            "object": old_lco.old_evaluator.base._metric(
+            "point": real_metrics._metric(labels_point, np.concatenate(point_scores[name])),
+            "object": real_metrics._metric(
                 labels_object,
                 np.asarray(object_scores[name]["spatial_v2"], dtype=np.float64),
             ),
         }
     object_pooling_arms = {
         name: {
-            pooling: old_lco.old_evaluator.base._metric(
+            pooling: real_metrics._metric(
                 labels_object,
                 np.asarray(object_scores[name][pooling], dtype=np.float64),
             )
@@ -401,7 +394,7 @@ def main() -> None:
         if not heads:
             raise RuntimeError("no requested evidence recipe found")
         calibration = LCOConditionalTailCalibration.from_mapping(base_payload["calibration"])
-        selection = base_eval._load_selection(args.score_selection)
+        selection = load_selection._load_selection(args.score_selection)
         for class_name in args.classes:
             path = class_root / f"{class_name}.json"
             if path.exists():

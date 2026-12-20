@@ -2,8 +2,10 @@ import argparse
 import json
 import sys
 from unittest.mock import patch
+
 import numpy as np
-from nova.protocol import prepare_stage, classes_for
+
+from nova.protocol import classes_for, prepare_stage
 
 
 def test_real_cache_schema_is_accepted(tmp_path):
@@ -42,9 +44,9 @@ def test_fps_cpu_prefix_matches_original_full_sequence():
 
 
 def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
+    from core.synthesis.consensus import _context_rows
     from entries.build_context_bank import _class_bank
     from entries.synthesize_pairs import _selected_contexts
-    from entries.synthesize_consensus import _context_rows
 
     rng = np.random.default_rng(23)
     xyz = rng.normal(size=(16384, 3)).astype(np.float32)
@@ -80,9 +82,10 @@ def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
         assert np.all(events["support_indices"][ids] == events["support_indices"][ids[0]])
     # Fit a one-epoch diagnostic chart using real serialized bank schemas.
     import torch
-    from entries import train_residual_chart as trainer
+
+    from core.synthesis.chart_loading import _load_residual_chart
     from entries import synthesize_pairs as synth
-    from entries.synthesize_tail_contrast import _load_residual_chart
+    from entries import train_residual_chart as trainer
 
     bank = tmp_path / "bank"
     (bank / "manifest.json").write_text(json.dumps({"classes": ["ashtray0"]}))

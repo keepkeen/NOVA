@@ -10,7 +10,6 @@ from .spatial_scoring import (
     zero_anchored_spatial_point_map,
 )
 
-
 RAW_CANDIDATE = "independent"
 POINT_CANDIDATE = "k16_twohop_mean_z"
 OBJECT_CANDIDATE = "k8_q0p75_z"

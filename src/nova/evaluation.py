@@ -3,12 +3,14 @@
 import hashlib
 import json
 from pathlib import Path
+
 import numpy as np
 import torch
 from scipy.spatial import cKDTree
-from sklearn.metrics import roc_auc_score, average_precision_score
-from .protocol import classes_for, require_classes, check_checkpoint, require_manifest
-from .preprocess import xyz_digest, mask_digest
+from sklearn.metrics import average_precision_score, roc_auc_score
+
+from .preprocess import mask_digest, xyz_digest
+from .protocol import check_checkpoint, classes_for, require_manifest
 from .scoring import arm_name
 
 
@@ -33,10 +35,11 @@ def run(
     num_points=16384,
     score_output="scoring",
 ):
+    from core.detection.frozen_fps_contract import load_frozen_fps_indices
     from core.detection.io import load_point_cloud
     from core.detection.tail_calibration import LCOConditionalTailCalibration
-    from core.detection.frozen_fps_contract import load_frozen_fps_indices
-    from entries.run_repair_detector import _load_base
+    from core.geometry import reference_graph
+    from core.training.normal_checkpoint import _load_base
     from entries import evaluate_asn as asn
     from entries import evaluate_real3d as real
 
@@ -72,7 +75,7 @@ def run(
             refs = np.load(pool / cls / "references/xyz.npy", allow_pickle=False)
             local = np.stack([cKDTree(p).query(p, k=16, workers=1)[1] for p in refs])
             reference_batch = (
-                real.old_lco._prepare_references(refs, dev) if dataset == "real3d" else None
+                reference_graph._prepare_references(refs, dev) if dataset == "real3d" else None
             )
             rows = asn._asn_records(
                 processed / "aligned", processed / "metadata", processed / "fps", cls, num_points

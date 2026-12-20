@@ -6,30 +6,25 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import sys
 from pathlib import Path
 
 import numpy as np
 from scipy.spatial import cKDTree
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.detection.dataset import deterministic_fps_indices  # noqa: E402
-from core.detection.frozen_fps_contract import (  # noqa: E402
+from core.detection.dataset import deterministic_fps_indices
+from core.detection.frozen_fps_contract import (
     asn_aligned_v2_train_sidecar,
     load_frozen_fps_indices,
     mulsen_allnormal_train_sidecar,
 )
-from core.detection.io import load_point_cloud  # noqa: E402
-from entries.build_leave_center_out_pool import (  # noqa: E402
-    _open,
-)
-from entries.generate_scan_negatives import (  # noqa: E402
+from core.detection.io import load_point_cloud
+from core.synthesis.scan_negatives import (
     _jitter_points,
     _local_metric_bank,
     _make_sidecar_indices,
+)
+from core.training.memmap import (
+    _open,
 )
 
 POINTS = 16384

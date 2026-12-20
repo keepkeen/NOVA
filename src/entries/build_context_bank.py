@@ -5,27 +5,22 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 from scipy.sparse.csgraph import dijkstra
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.geometry.normal_residual_chart import (  # noqa: E402
-    build_surface_graph,
-    estimate_oriented_normals,
-    graph_event_support_from_distance,
-)
-from core.geometry.masked_residual_chart import (  # noqa: E402
+from core.geometry.masked_residual_chart import (
     align_normals_to_reference,
     build_point_to_plane_event_from_support,
     signed_mutual_nearest_correspondence,
 )
-from entries.build_residual_bank import CLASSES, _load_carriers  # noqa: E402
+from core.geometry.normal_residual_chart import (
+    build_surface_graph,
+    estimate_oriented_normals,
+    graph_event_support_from_distance,
+)
+from core.synthesis.carriers import CLASSES, _load_carriers
 
 
 def _write_json(path: Path, payload: dict[str, object]) -> None:

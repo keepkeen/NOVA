@@ -7,6 +7,7 @@ belongs to the supplied transforms; unknown historical estimators are not guesse
 import hashlib
 import json
 from pathlib import Path
+
 import numpy as np
 from scipy.spatial import cKDTree
 
@@ -226,8 +227,9 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
             raise ValueError("anomalous test sample requires point GT")
         if bool(np.any(mask)) != bool(label):
             raise ValueError("object/point label inconsistency")
-        from core.detection.io import load_point_cloud  # ensure optional point I/O dependency loads
         from plyfile import PlyData, PlyElement
+
+        from core.detection.io import load_point_cloud  # ensure optional point I/O dependency loads
 
         folder = output / "aligned" / cls / split
         folder.mkdir(parents=True, exist_ok=True)

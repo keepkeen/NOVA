@@ -7,24 +7,18 @@ import argparse
 import gc
 import json
 import random
-import sys
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.detection.anomaly_evidence_branch import (  # noqa: E402
+from core.detection.anomaly_evidence_branch import (
     AnomalyEvidenceConfig,
     FrozenFeatureEvidenceHead,
     paired_anomaly_evidence_loss,
     remove_fixed_displacement_statistics,
 )
-
 
 ARMS = ("single_broad", "soft_broad")
 

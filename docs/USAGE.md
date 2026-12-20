@@ -80,18 +80,16 @@ for the zero-tail floor and degenerate-quantile checks.
 ```text
 configs/                 explicit protocols and category lists
 src/nova/                public CLI, current scoring and aggregation
-src/core/geometry/          geometry / normal-surface residual implementation
-src/core/detection/       normal model, paired head, calibration, scoring
-src/entries/             preserved experiment entry points and dependencies
+src/core/geometry/       geometry / normal-surface residual implementation
+src/core/detection/      normal model, paired head, calibration, scoring
+src/entries/             one entry point per CLI stage
 tests/                   small deterministic correctness tests
 results/                 sanitized category metrics, no raw samples
 docs/                    workflow, data contracts and known limitations
 scripts/                 release integrity checks
 ```
 
-Internal historical names are retained for import and checkpoint compatibility;
-they do not define new method variants. The `joint` name in a cached-head trainer
-does **not** mean that the normal model is jointly updated.
+The [module migration guide](MIGRATION.md) maps earlier imports to the current packages.
 
 ## Workflow navigation
 

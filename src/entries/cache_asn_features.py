@@ -6,23 +6,18 @@ from __future__ import annotations
 import argparse
 import gc
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 import torch
 from numpy.lib.format import open_memmap
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from entries.cache_evidence_features import (  # noqa: E402
+from core.training.features import (
     _features,
     _reference_cross,
     _single_query_batch,
 )
-from entries.run_repair_detector import (  # noqa: E402
+from core.training.normal_checkpoint import (
     ClassData,
     _load_base,
 )

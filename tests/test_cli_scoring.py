@@ -1,6 +1,8 @@
 import sys
+
 import numpy as np
 import pytest
+
 from nova.cli import main
 
 

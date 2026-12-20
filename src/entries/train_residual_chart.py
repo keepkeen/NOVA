@@ -7,18 +7,13 @@ import argparse
 import copy
 import json
 import random
-import sys
 from pathlib import Path
 
 import numpy as np
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from core.geometry.normal_residual_chart import weighted_quantile  # noqa: E402
-from core.geometry.support_residual_chart import (  # noqa: E402
+from core.geometry.normal_residual_chart import weighted_quantile
+from core.geometry.support_residual_chart import (
     AffineOneModeNormalResidualChart,
     SupportSeparatedChartConfig,
     SupportSeparatedNormalResidualChart,

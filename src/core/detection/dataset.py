@@ -7,7 +7,7 @@ import os
 import random
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
+from typing import Dict, List, Mapping, Optional, Sequence, Tuple
 
 import numpy as np
 import torch
@@ -23,8 +23,8 @@ from core.detection.io import (
     load_phase1_clean,
     load_phase4_anomaly,
     load_point_cloud,
-    load_real3dad_gt_txt,
     load_real3dad_gt_npz,
+    load_real3dad_gt_txt,
 )
 
 

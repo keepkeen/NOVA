@@ -6,17 +6,17 @@ official raw downloads using a single command.
 
 | Item | Status |
 |---|---|
-| Core source and statically resolved project imports | included |
+| NOVA implementation and CLI stages | included |
 | Public score-map and object-max implementation | included; parity tests |
 | Evidence losses and normal covariance implementation | included |
 | Category lists and seed/count contracts | included |
 | Real3D-AD category metric records | included |
-| Anomaly-ShapeNet original40 training/evaluation results | included as saved per-category records |
+| Anomaly-ShapeNet original 40 training/evaluation results | included as saved per-category records |
 | Official datasets | obtain separately under original terms |
 | Aligned coordinates, frozen FPS sidecars, reference banks | required, not bundled |
 | Application of saved pose/normalization | included; three real-file probes match exactly |
 | Full transform/FPS/checksum replay manifests | not yet bundled or full-dataset verified |
-| ASN registration estimator | archived source recovered and included; guarded40-class entry |
+| ASN registration estimator | archived source recovered and included; guarded 40-class entry |
 | Historical registration environment / full pose equality | not yet independently verified |
 | Normal and head checkpoints | not bundled |
 | Context-aware bank and compatible chart trainer | recovered; bank→chart→synthesis CPU smoke passes |
@@ -64,7 +64,7 @@ historical objects cannot be claimed as exact matches (hash checks stay enabled)
 
 The included results reproduce category aggregation from saved metrics, not a
 fresh replay of raw per-point AP. The default Anomaly-ShapeNet protocol uses the
-same original40 categories throughout training and evaluation. Included results
+same original 40 categories throughout training and evaluation. Included results
 are reaggregated saved evaluations, not a fresh run of the release. Evidence seeds do not estimate normal-training or
 synthesis-pool uncertainty. Full-framework comparisons are not isolated tests of
 one loss, freezing, synthesis quality, or feature access.

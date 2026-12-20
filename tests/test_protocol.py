@@ -1,7 +1,9 @@
 import json
+
 import pytest
 import torch
-from nova.protocol import classes_for, require_classes, prepare_stage, check_checkpoint
+
+from nova.protocol import check_checkpoint, classes_for, prepare_stage, require_classes
 
 
 def test_default_classes_inserted_before_training():

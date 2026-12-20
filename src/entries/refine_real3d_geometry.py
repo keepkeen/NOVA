@@ -17,14 +17,14 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 
-from core.detection.tail_calibration import LCOConditionalTailCalibration
 from core.detection.leave_center_out_covariance import (
     LeaveCenterOutEquivariantCovarianceField,
 )
-from entries import build_flow_pool as count_pool
-from entries import run_tail_repair as tail
-from entries import run_covariance_check as normal
-from entries import run_flow_archive as parent
+from core.detection.tail_calibration import LCOConditionalTailCalibration
+from core.training import gradients as normal
+from core.training import pool_schema as count_pool
+from core.training import refinement as tail
+from core.training import training_units as parent
 
 FORMAT = "real3d12_flow_synthesis_matched_update_normal_control_training_v1"
 PREFLIGHT_FORMAT = "real3d12_flow_synthesis_matched_update_normal_control_preflight_v1"

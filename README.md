@@ -45,6 +45,18 @@ python -m pytest -q
 
 For a small CPU example of paired training, calibration and evaluation, run `python -m pytest -q tests/test_scratch_integration.py`. The test uses a diagnostic fixture. For PCD input, install `python -m pip install -e '.[data]'`. On macOS, run Open3D preprocessing separately from PyTorch. Raw Anomaly-ShapeNet registration also requires [TEASER++](docs/ASN_ALIGNMENT.md).
 
+## Code map
+
+Start with [the 13 CLI stages](src/nova/cli.py). Each stage has one [entry point](src/entries/). The implementation is grouped by task:
+
+| Package | Responsibility |
+|:--|:--|
+| [geometry](src/core/geometry/) | Surface charts, reference graphs and nearest neighbors |
+| [synthesis](src/core/synthesis/) | Consensus profiles, severity, displacements and scan perturbations |
+| [detection](src/core/detection/) | Covariance prediction, anomaly scoring, calibration and pooling |
+| [training](src/core/training/) | Feature caches, training recipes, refinement and checkpoints |
+| [real3d](src/core/real3d/) | Reference frames, dataset adapters and evaluation for Real3D-AD |
+
 ## Reproducing the experiments
 
 | Step | Guide | Implementation |

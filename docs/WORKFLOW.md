@@ -1,14 +1,14 @@
 # Execution map
 
 Use `python -m nova run STAGE -- --help` for exact flags. The default dataset is
-Anomaly-ShapeNet original40 for both training and evaluation. For Real3D-AD use
+Anomaly-ShapeNet original 40 for both training and evaluation. For Real3D-AD use
 `python -m nova run --dataset real3d STAGE -- --help`. The aliases below
 check input category scope before executing the preserved mathematical code.
 They are not a promise that missing prepared assets are automatically supplied.
 
 | Stage | Alias | Required input / output |
 |---|---|---|
-| ASN raw pose and normalization | align-asn | raw original40 training/test point clouds → aligned NPZ/PLY and normal-only class metadata |
+| ASN raw pose and normalization | align-asn | raw original 40 training/test point clouds → aligned NPZ/PLY and normal-only class metadata |
 | Original preprocessing replay | preprocess (top-level command) | raw XYZ, recorded transform, original FPS, GT and hashes → row-audited processed data |
 | Prepared normal pool | prepare | aligned training objects and frozen FPS → references/scans |
 | Normal residual bank | residual-bank | normal pool → local residual events |
@@ -43,8 +43,8 @@ is the main configuration for every dataset.
 
 Current `score`, `evaluate`, and `summarize` commands default to the scoring-head
 output alone. `normal` and `fusion` are opt-in ablations. The Real3D `fit-head-real`
-wrapper now supplies count32, soft_broad and the three main seeds unless explicitly
-overridden; the ASN wrapper selects its count32 recipe and first seed20260915.
+wrapper now supplies count 32, soft_broad and the three main seeds unless explicitly
+overridden; the ASN wrapper selects its count 32 recipe and first seed 20260915.
 Run the ASN head stage separately with `--seed 20260915`, `20260916`, and `20260917`
 and distinct output paths to obtain the three-seed comparison. The archived evaluation
 aliases export multiple arms: summarize their saved results rather than using
@@ -62,8 +62,8 @@ ASN uses the rich feature contract (236 features). Do not swap those contracts.
 
 Suggested inspection order:
 
-1. `src/core/geometry/normal_residual_chart*.py` and
-   `src/entries/synthesize_consensus.py`:
+1. `src/core/geometry/normal_residual_chart.py` and
+   `src/core/synthesis/consensus.py`:
    signed residuals, detrending, ranks, consensus and severity.
 2. `src/core/detection/leave_center_out_covariance.py`:
    normal geometry and conditional covariance.
@@ -72,7 +72,11 @@ Suggested inspection order:
 4. `src/core/detection/tail_calibration.py` and `src/nova/scoring.py`:
    normal calibration and the current shared point/object scoring rule.
 
-Historical upstream namespace arguments refer to prepared experiment code/assets;
-do not silently download unrelated repositories to satisfy them. The package
-contains its statically imported project dependencies, but dynamic historical
-asset access must be verified separately.
+### Real3D-AD evaluation paths
+
+For prepared point clouds use the top-level `nova evaluate` command described in
+[preprocessing](PREPROCESSING.md). The historical `evaluate-real` stage additionally
+loads the original scorer and data adapters from `--upstream-code-root`.
+Those external modules include `core.generative.point_scorer`,
+`core.minimal.observables` and `entries.train_eval_real3d_synthesis_quality`.
+They are not included in this repository. The CLI help check does not load these assets.

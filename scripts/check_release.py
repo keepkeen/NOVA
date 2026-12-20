@@ -76,7 +76,7 @@ def check():
         for p in (ROOT / folder).rglob("*.py")
     }
     if recorded != actual:
-        errors.append("archived source manifest coverage")
+        errors.append("implementation manifest coverage")
     splits = {p.stem: json.loads(p.read_text()) for p in (ROOT / "configs/splits").glob("*.json")}
     if len(splits["real3d"]) != 12 or len(splits["asn_original40"]) != 40:
         errors.append("category count")

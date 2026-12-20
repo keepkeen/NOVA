@@ -149,7 +149,7 @@ def resolve(root, value):
 def load_xyz(path):
     if path.suffix == ".npy":
         return validate_xyz(np.load(path, allow_pickle=False))
-    from core.phase5_ad.io import load_point_cloud
+    from core.detection.io import load_point_cloud
 
     return validate_xyz(load_point_cloud(path))
 
@@ -226,7 +226,7 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
             raise ValueError("anomalous test sample requires point GT")
         if bool(np.any(mask)) != bool(label):
             raise ValueError("object/point label inconsistency")
-        from core.phase5_ad.io import load_point_cloud  # ensure optional point I/O dependency loads
+        from core.detection.io import load_point_cloud  # ensure optional point I/O dependency loads
         from plyfile import PlyData, PlyElement
 
         folder = output / "aligned" / cls / split

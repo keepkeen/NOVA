@@ -19,7 +19,7 @@ def raw_root(tmp_path, classes):
 
 
 def test_archived_alignment_is_byte_preserved():
-    path = Path(__file__).parents[1] / "src/entries/run_align_norm_only_train_test_v2_20260707.py"
+    path = Path(__file__).parents[1] / "src/entries/align_asn.py"
     assert (
         hashlib.sha256(path.read_bytes()).hexdigest()
         == "20759292f229bbb3998938f1f725c3d3d5f213148479a4139d688e51e3081dbf"

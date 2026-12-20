@@ -33,12 +33,12 @@ def run(
     num_points=16384,
     score_output="scoring",
 ):
-    from core.phase5_ad.io import load_point_cloud
-    from core.phase5_ad.e3_lco_conditional_tail import LCOConditionalTailCalibration
-    from core.phase5_ad.frozen_fps_contract import load_frozen_fps_indices
-    from entries.run_real3d12_protected_repair_detector import _load_base
-    from entries import evaluate_core_all_normal_cross_dataset as asn
-    from entries import evaluate_core_all_normal_real3d12 as real
+    from core.detection.io import load_point_cloud
+    from core.detection.tail_calibration import LCOConditionalTailCalibration
+    from core.detection.frozen_fps_contract import load_frozen_fps_indices
+    from entries.run_repair_detector import _load_base
+    from entries import evaluate_asn as asn
+    from entries import evaluate_real3d as real
 
     selected_arm = arm_name(recipe, score_output)
     classes = classes_for(dataset)

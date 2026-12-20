@@ -50,11 +50,13 @@ For a small CPU example of paired training, calibration and evaluation, run `pyt
 | Step | Guide | Implementation |
 |:--|:--|:--|
 | Prepare point clouds and preserve label correspondence | [Preprocessing](docs/PREPROCESSING.md) | [Data interface](src/nova/preprocess.py) |
-| Fit normal geometry and synthesize deformations | [Workflow](docs/WORKFLOW.md) | [Surface residuals](src/core/phase1/) |
-| Train the paired scoring head and evaluate | [Commands](docs/USAGE.md) | [Detector](src/core/phase5_ad/) · [Scoring](src/nova/scoring.py) |
+| Fit normal geometry and synthesize deformations | [Workflow](docs/WORKFLOW.md) | [Surface residuals](src/core/geometry/) |
+| Train the paired scoring head and evaluate | [Commands](docs/USAGE.md) | [Detector](src/core/detection/) · [Scoring](src/nova/scoring.py) |
 | Compare runs across datasets and seeds | [Protocol](docs/PROTOCOL.md) | [Configurations](configs/) · [Saved metrics](results/) |
 
 The release includes the NOVA implementation, experiment entry points, CPU tests and saved metrics. Full benchmark runs require the official datasets, aligned inputs, reference banks and frozen sampling indices. Pretrained weights and complete per-object preprocessing records are not distributed here. See [available assets](docs/REPRODUCIBILITY.md) and [validation scope](docs/VALIDATION.md) before reproducing a run.
+
+See the [module migration guide](docs/MIGRATION.md) for the mapping from earlier filenames.
 
 ## Citation
 

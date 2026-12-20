@@ -62,14 +62,14 @@ ASN uses the rich feature contract (236 features). Do not swap those contracts.
 
 Suggested inspection order:
 
-1. `src/core/phase1/normal_residual_chart*.py` and
-   `src/entries/materialize_real3d12_consensus_upper_bound_panel.py`:
+1. `src/core/geometry/normal_residual_chart*.py` and
+   `src/entries/synthesize_consensus.py`:
    signed residuals, detrending, ranks, consensus and severity.
-2. `src/core/phase5_ad/e3_leave_center_out_covariance_field.py`:
+2. `src/core/detection/leave_center_out_covariance.py`:
    normal geometry and conditional covariance.
-3. `src/core/phase5_ad/anomaly_evidence_branch.py`:
+3. `src/core/detection/anomaly_evidence_branch.py`:
    frozen features, small MLP and paired loss.
-4. `src/core/phase5_ad/e3_lco_conditional_tail.py` and `src/nova/scoring.py`:
+4. `src/core/detection/tail_calibration.py` and `src/nova/scoring.py`:
    normal calibration and the current shared point/object scoring rule.
 
 Historical upstream namespace arguments refer to prepared experiment code/assets;

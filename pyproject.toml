@@ -38,4 +38,4 @@ Paper = "https://openreview.net/forum?id=z4bzVxEI0L"
 [tool.ruff]
 line-length = 100
 target-version = "py310"
-extend-exclude = ["src/entries/run_align_norm_only_train_test_v2_20260707.py"]
+extend-exclude = ["src/entries/align_asn.py"]

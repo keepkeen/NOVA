@@ -1,4 +1,4 @@
-"""Review-facing commands; research entry points retain their original math."""
+"""NOVA commands for synthesis, training and evaluation."""
 
 import argparse
 import json
@@ -7,19 +7,19 @@ import sys
 from pathlib import Path
 
 STAGES = {
-    "align-asn": "run_align_norm_only_train_test_v2_20260707",
-    "prepare": "build_current_normal_residual_pool",
-    "residual-bank": "build_real3d12_rank_honest_normal_residual_bank",
-    "fit-chart": "train_phase1_support_separated_normal_residual_chart",
-    "synthesize": "materialize_core_normal_residual_ablation_panel",
-    "fit-normal": "train_core_all_normal_lco_base",
-    "refine-normal-real": "run_real3d12_flow_synthesis_matched_update_normal_control",
-    "cache-asn": "cache_core_all_normal_evidence_features_memmap",
-    "cache-real": "cache_core_joint_residual_loo_features_memmap",
-    "fit-head-asn": "train_core_all_normal_evidence_ablation_memmap",
-    "fit-head-real": "train_core_joint_residual_count_ablation",
-    "evaluate-asn": "evaluate_core_all_normal_cross_dataset",
-    "evaluate-real": "evaluate_core_all_normal_real3d12",
+    "align-asn": "align_asn",
+    "prepare": "prepare_residual_pool",
+    "residual-bank": "build_context_bank",
+    "fit-chart": "train_residual_chart",
+    "synthesize": "synthesize_pairs",
+    "fit-normal": "train_normal_model",
+    "refine-normal-real": "refine_real3d_geometry",
+    "cache-asn": "cache_asn_features",
+    "cache-real": "cache_real3d_features",
+    "fit-head-asn": "train_asn_head",
+    "fit-head-real": "train_real3d_head",
+    "evaluate-asn": "evaluate_asn",
+    "evaluate-real": "evaluate_real3d",
 }
 
 

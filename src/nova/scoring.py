@@ -1,7 +1,7 @@
 """Current manuscript scoring; no independent object-response map."""
 
 import torch
-from core.phase5_ad.e3_lco_spatial_conditional_tail import spatial_point_map
+from core.detection.spatial_scoring import spatial_point_map
 
 
 OUTPUTS = ("scoring", "normal", "fusion")

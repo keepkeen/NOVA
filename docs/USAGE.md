@@ -80,8 +80,8 @@ for the zero-tail floor and degenerate-quantile checks.
 ```text
 configs/                 explicit protocols and category lists
 src/nova/                public CLI, current scoring and aggregation
-src/core/phase1/          geometry / normal-surface residual implementation
-src/core/phase5_ad/       normal model, paired head, calibration, scoring
+src/core/geometry/          geometry / normal-surface residual implementation
+src/core/detection/       normal model, paired head, calibration, scoring
 src/entries/             preserved experiment entry points and dependencies
 tests/                   small deterministic correctness tests
 results/                 sanitized category metrics, no raw samples

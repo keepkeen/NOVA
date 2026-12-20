@@ -31,7 +31,7 @@ def test_chart_stage_selects_compatible_contract():
 
 
 def test_fps_cpu_prefix_matches_original_full_sequence():
-    from core.phase5_ad.dataset import deterministic_fps_indices
+    from core.detection.dataset import deterministic_fps_indices
 
     points = np.random.default_rng(9).normal(size=(40, 3)).astype(np.float32)
     # Force the documented NumPy fallback, independent of optional backends.
@@ -42,9 +42,9 @@ def test_fps_cpu_prefix_matches_original_full_sequence():
 
 
 def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
-    from entries.build_real3d12_rank_honest_normal_residual_bank import _class_bank
-    from entries.materialize_core_normal_residual_ablation_panel import _selected_contexts
-    from entries.materialize_real3d12_consensus_upper_bound_panel import _context_rows
+    from entries.build_context_bank import _class_bank
+    from entries.synthesize_pairs import _selected_contexts
+    from entries.synthesize_consensus import _context_rows
 
     rng = np.random.default_rng(23)
     xyz = rng.normal(size=(16384, 3)).astype(np.float32)
@@ -80,9 +80,9 @@ def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
         assert np.all(events["support_indices"][ids] == events["support_indices"][ids[0]])
     # Fit a one-epoch diagnostic chart using real serialized bank schemas.
     import torch
-    from entries import train_phase1_support_separated_normal_residual_chart as trainer
-    from entries import materialize_core_normal_residual_ablation_panel as synth
-    from entries.materialize_real3d12_tail_contrast_panel import _load_residual_chart
+    from entries import train_residual_chart as trainer
+    from entries import synthesize_pairs as synth
+    from entries.synthesize_tail_contrast import _load_residual_chart
 
     bank = tmp_path / "bank"
     (bank / "manifest.json").write_text(json.dumps({"classes": ["ashtray0"]}))

@@ -2,9 +2,9 @@ import math
 import pytest
 import torch
 from nova.scoring import score_responses, arm_name
-from core.phase5_ad.e3_lco_spatial_conditional_tail import spatial_point_map
-from core.phase5_ad.object_pooling_ablation import object_pooling_panel
-from core.phase5_ad.anomaly_evidence_branch import (
+from core.detection.spatial_scoring import spatial_point_map
+from core.detection.object_pooling_ablation import object_pooling_panel
+from core.detection.anomaly_evidence_branch import (
     paired_anomaly_evidence_loss,
     normal_tail_exceedance,
 )

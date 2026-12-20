@@ -3,7 +3,7 @@
 ## Recovered source, not a substitute algorithm
 
 The nonempty archived ASN runner is now included at
-`src/entries/run_align_norm_only_train_test_v2_20260707.py`. Its bytes are unchanged
+`src/entries/align_asn.py`. Its bytes are unchanged
 from the retained source bundle:
 
 ```text

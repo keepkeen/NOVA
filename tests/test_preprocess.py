@@ -107,7 +107,7 @@ def test_replay_export_and_evaluator_consume_same_rows(tmp_path):
     manifest.write_text(json.dumps({"samples": rows}))
     output = tmp_path / "processed"
     run(manifest, tmp_path, output, ["ashtray0"], num_points=32)
-    from entries.evaluate_core_all_normal_cross_dataset import _asn_records
+    from entries.evaluate_asn import _asn_records
 
     records = _asn_records(output / "aligned", output / "metadata", output / "fps", "ashtray0", 32)
     assert len(records) == 1 and records[0].object_label == 1
@@ -117,7 +117,7 @@ def test_replay_export_and_evaluator_consume_same_rows(tmp_path):
 
 
 def test_mixed_normal_paths_are_deduplicated(tmp_path):
-    from entries.build_current_normal_residual_pool import _normal_paths
+    from entries.prepare_residual_pool import _normal_paths
 
     train = tmp_path / "ashtray0" / "train"
     train.mkdir(parents=True)

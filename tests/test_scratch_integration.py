@@ -7,12 +7,12 @@ import torch
 from scipy.spatial import cKDTree
 from nova.preprocess import run as preprocess, xyz_digest, index_digest
 from nova import evaluation
-from core.phase5_ad.e3_leave_center_out_covariance_field import (
+from core.detection.leave_center_out_covariance import (
     LeaveCenterOutCovarianceConfig,
     LeaveCenterOutEquivariantCovarianceField,
 )
-from core.phase5_ad.e3_lco_conditional_tail import best_reference_tail_energy
-from core.phase5_ad.anomaly_evidence_branch import (
+from core.detection.tail_calibration import best_reference_tail_energy
+from core.detection.anomaly_evidence_branch import (
     FrozenFeatureEvidenceHead,
     AnomalyEvidenceConfig,
     rich_all_reference_feature,

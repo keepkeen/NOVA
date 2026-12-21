@@ -11,6 +11,8 @@ EXCLUDED = {
     ".git",
     ".ruff_cache",
     ".venv",
+    ".venv-gpu",
+    ".venv-refine",
     "__pycache__",
     ".pytest_cache",
     "outputs",

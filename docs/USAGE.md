@@ -1,5 +1,7 @@
 # Running NOVA
 
+For the main experiments, use [the reproduction guide](REPLAY.md). The individual commands below are for inspecting or changing a single stage.
+
 ## Default benchmark protocol
 
 Anomaly-ShapeNet uses the original **40 categories for both training and

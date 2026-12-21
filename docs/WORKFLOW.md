@@ -1,5 +1,7 @@
 # Execution map
 
+Start with [the 32-pair replay](REPLAY.md) for the main results. The table below also lists optional and historical stages.
+
 Use `python -m nova run STAGE -- --help` for exact flags. The default dataset is
 Anomaly-ShapeNet original 40 for both training and evaluation. For Real3D-AD use
 `python -m nova run --dataset real3d STAGE -- --help`. The aliases below

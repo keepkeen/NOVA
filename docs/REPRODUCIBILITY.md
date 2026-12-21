@@ -2,25 +2,49 @@
 
 ## Benchmark checks
 
-We trained the normal model and scoring heads from scratch on an A100 using
-recorded transforms and point indices. Each row averages the same 32-pair setting
-over three head seeds. We first average over categories within each seed.
+We used recorded transforms and point indices. Each row uses 32 synthetic
+pairs per category. We average over categories within each head seed, then
+over the three seeds. The first replay for each dataset trains both the normal
+model and scoring heads from scratch on an A100.
 
 | Dataset | Run | Object AUROC | Object AP | Point AUROC | Point AP |
 |---|---|---:|---:|---:|---:|
 | Anomaly-ShapeNet (40) | Paper | 0.9637 | 0.9800 | 0.9716 | 0.7682 |
 | Anomaly-ShapeNet (40) | Replay | 0.9637 | 0.9800 | 0.9716 | 0.7682 |
 | Real3D-AD (12) | Paper | 0.9128 | 0.8959 | 0.9599 | 0.5218 |
-| Real3D-AD (12) | Replay | 0.9081 | 0.8941 | 0.9587 | 0.5076 |
+| Real3D-AD (12) | Regenerated calibration | 0.9081 | 0.8941 | 0.9587 | 0.5076 |
+| Real3D-AD (12) | Regenerated calibration, archived synthetic pairs | 0.9081 | 0.8941 | 0.9587 | 0.5076 |
+| Real3D-AD (12) | Recorded calibration, A100 refinement | 0.9136 | 0.8974 | 0.9584 | 0.5203 |
+| Real3D-AD (12) | Original normal weights, retrained heads | 0.9127 | 0.8959 | 0.9599 | 0.5218 |
 
 On Anomaly-ShapeNet all 480 category, seed and metric comparisons agreed within
-floating-point precision. Real3D-AD used regenerated calibration variants because
-the original calibration inputs were incomplete. Its synthetic displacements
-also showed small numerical differences. The contribution of each change to the
-1.42 percentage point gap in point AP remains under investigation.
+floating-point precision.
 
-These checks used the original training software environment. We separately
-verified coordinate and label replay in the locked Python 3.11 environment.
+### Real3D-AD calibration and numerical differences
+
+The Stage A model matched the original weights exactly. The original calibration
+point sets were available for only one category, so the first replay sampled
+normal clouds uniformly. This changed the 90th and 99th percentiles of normal
+tail energy from (0.8591, 3.3698) to (3.3598, 9.9038). Both percentiles enter
+the refinement loss before the first Stage B update.
+
+* Restoring only these two recorded quantiles on the A100 increased point AP
+  from 50.7587% to 52.0270%. Point AUROC fell from 95.8738% to 95.8408%.
+* In a separate control, replacing only the generated pairs with the archived
+  pairs changed point AP by +0.0016 percentage points.
+* Repeating Stage B on an RTX 4090 (PyTorch 2.6.0, CUDA 12.6) with the same
+  recorded quantiles reproduced all eight original epoch losses and the exact
+  model-state digest. The A100 run (PyTorch 2.6.0, CUDA 11.8) differed by up to
+  0.000297 per parameter. Hardware and software changed together.
+
+The last row uses the archived normal checkpoint, verified identical in model
+parameters to the 4090 retraining. We rebuilt synthetic pairs and features,
+trained three new heads, and evaluated all 1,206 test objects on the A100.
+Point AP reached 52.1771% versus 52.1802% in the paper. The head weights and
+individual category results still differ slightly. Replaying recorded statistics
+does not reconstruct the missing normal calibration inputs.
+
+We separately verified coordinate and label replay in the locked Python 3.11 environment.
 See [the workflow](REPLAY.md) for commands and required assets.
 
 ## Availability
@@ -34,17 +58,17 @@ See [the workflow](REPLAY.md) for commands and required assets.
 | Real3D-AD category metric records | included |
 | Anomaly-ShapeNet original 40 training/evaluation results | included as saved per-category records |
 | Official datasets | obtain separately under original terms |
-| Aligned coordinates, frozen FPS sidecars, reference banks | required, not bundled |
+| Aligned coordinates, frozen FPS sidecars, reference banks | rebuilt from official data by the replay workflow |
 | Application of saved pose/normalization | verified on all 208 training and 2,518 test clouds with recorded transforms |
-| Full transform/FPS/checksum replay manifests | verified locally, separate bundles pending release |
+| Full transform/FPS/checksum replay manifests | [replay-v1](https://github.com/keepkeen/NOVA/releases/tag/replay-v1) |
 | ASN registration estimator | archived source recovered and included; guarded 40-class entry |
 | Historical registration environment / full pose equality | not yet independently verified |
 | Normal and head checkpoints | not bundled |
 | Context-aware bank and compatible chart trainer | recovered; bank→chart→synthesis CPU smoke passes |
-| Residual chart / boundary pretrained assets | not bundled |
+| Residual chart / boundary pretrained assets | unnecessary for the 32-pair workflow |
 | Fresh normal-model initialization | architecture JSON included, no old learned weights required |
 | Current prepared-query evaluator | included; shared point map/object maximum |
-| Historical Real3D scan-generation ancestry | 1,536 training rows reconstructed with frozen indices and jitter states; fresh calibration variants |
+| Historical Real3D scan-generation ancestry | 1,536 training rows reconstructed with frozen indices and jitter states; regenerated variants or recorded quantiles |
 | ASN alignment invocation | portable equivalent included; original server paths removed |
 | GPU replay with recorded inputs | ASN40 matched on the original software stack; full clean-install verification pending |
 | Complete external-detector reproductions | outside this snapshot |

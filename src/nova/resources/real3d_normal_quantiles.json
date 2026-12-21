@@ -1,0 +1,27 @@
+{
+  "parent_model_state_sha256": "7e7a98ee142ae5e49dc3d55c6e0edf0635d66a6f7b43428d4051ed48855ae0be",
+  "calibration_objects_per_class": 32,
+  "point_stride": 8,
+  "official_labels_loaded": false,
+  "calibration": {
+    "minimum_scale": 1e-06,
+    "q90": 0.8590795636177069,
+    "q99": 3.369831423759459,
+    "scale": 2.5107518601417524
+  },
+  "source_sha256": "d948f56d090dc2f6fc9625b95587b319737d57cee0d9f45bbb1ea3b9f28652c4",
+  "classes": [
+    "airplane",
+    "candybar",
+    "car",
+    "chicken",
+    "diamond",
+    "duck",
+    "fish",
+    "gemstone",
+    "seahorse",
+    "shell",
+    "starfish",
+    "toffees"
+  ]
+}

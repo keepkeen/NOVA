@@ -1,10 +1,11 @@
-"""Refine the freshly fitted Real3D model with regenerated normal calibration variants."""
+"""Refine a Real3D model with regenerated normals or the recorded normal quantiles."""
 
 import argparse
 import hashlib
 import json
 import random
 import time
+from importlib.resources import files
 from pathlib import Path
 
 import numpy as np
@@ -14,12 +15,27 @@ from scipy.spatial import cKDTree
 from core.detection.flow_canonical_offset_repair import build_reference_patch_frame
 from core.detection.tail_calibration import LCOConditionalTailCalibration
 from core.training import gradients, refinement
+from core.training.digests import _model_state_sha256
 from core.training.optimizer import StageBCosineAdamW
 from entries.refine_real3d_geometry import normal_triplet_loss
 from .preprocess import load_xyz
 from .real_normal import CLASSES, SEED, batch
 
 CALIBRATION_SEED = 20260925
+QUANTILES_SHA256 = "d900632910e4a7e2ed3ae301adfbf3069f8f22a0b1aa0c6f77d90227dde8dade"
+
+
+def recorded_quantiles(state):
+    """Only replay the published calibration on its original Stage A model."""
+    raw = files("nova").joinpath("resources/real3d_normal_quantiles.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != QUANTILES_SHA256:
+        raise ValueError("Real3D calibration record checksum mismatch")
+    record = json.loads(raw)
+    if _model_state_sha256(state) != record["parent_model_state_sha256"]:
+        raise ValueError(
+            "Stage A differs from the recorded model. Use --calibration with fresh normals."
+        )
+    return LCOConditionalTailCalibration.from_mapping(record["calibration"])
 
 
 def schedule(epoch):
@@ -91,7 +107,9 @@ def calibrate(model, cells, calibration, device):
     )
 
 
-def refine(pool, initial, calibration, output, smoke):
+def refine(pool, initial, calibration, output, smoke, *, replay_quantiles=False):
+    if (calibration is None) != replay_quantiles:
+        raise ValueError("Select exactly one normal calibration source")
     checkpoint = torch.load(initial, map_location="cpu", weights_only=True)
     if (
         checkpoint["classes"] != CLASSES
@@ -100,6 +118,17 @@ def refine(pool, initial, calibration, output, smoke):
         or checkpoint["official_labels_loaded"]
     ):
         raise ValueError("expected a fresh four-epoch initial model")
+    if replay_quantiles:
+        cal = recorded_quantiles(checkpoint["model_state"])
+        provenance = dict(
+            calibration_source="recorded_normal_quantiles",
+            calibration_seed=None,
+            calibration_record_sha256=QUANTILES_SHA256,
+        )
+    else:
+        provenance = dict(
+            calibration_source="regenerated_train_variants", calibration_seed=CALIBRATION_SEED
+        )
     output.mkdir(parents=True)
     torch.set_num_threads(4)
     torch.manual_seed(SEED)
@@ -121,7 +150,8 @@ def refine(pool, initial, calibration, output, smoke):
     ).to(device)
     model.load_state_dict(checkpoint["model_state"], strict=True)
     torch.cuda.reset_peak_memory_stats()
-    cal = calibrate(model, cells, calibration, device)
+    if not replay_quantiles:
+        cal = calibrate(model, cells, calibration, device)
     optimizer = StageBCosineAdamW(model.parameters())
     history = []
     model.train()
@@ -159,6 +189,7 @@ def refine(pool, initial, calibration, output, smoke):
                             points=16384,
                             logical_batch=8,
                             calibration=cal.as_dict(),
+                            **provenance,
                         )
                     )
                 )
@@ -178,6 +209,7 @@ def refine(pool, initial, calibration, output, smoke):
                 optimizer=optimizer.state_dict(),
                 history=history,
                 calibration=cal.as_dict(),
+                **provenance,
             ),
             output / f"epoch{epoch}.pt",
         )
@@ -193,8 +225,7 @@ def refine(pool, initial, calibration, output, smoke):
             stage_b_updates=len(optimizer.used_learning_rates),
             initial_sha256=hashlib.sha256(initial.read_bytes()).hexdigest(),
             calibration=cal.as_dict(),
-            calibration_source="regenerated_train_variants",
-            calibration_seed=CALIBRATION_SEED,
+            **provenance,
             official_labels_loaded=False,
             anomaly_members_loaded=False,
             learned_checkpoint_weights_loaded=False,
@@ -209,12 +240,19 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     for action, keys in [
         ("variants", ("pool", "processed", "output")),
-        ("refine", ("pool", "initial", "calibration", "output")),
+        ("refine", ("pool", "initial", "output")),
     ]:
         cmd = sub.add_parser(action)
         for k in keys:
             cmd.add_argument("--" + k, type=Path, required=True)
         if action == "refine":
+            source = cmd.add_mutually_exclusive_group(required=True)
+            source.add_argument("--calibration", type=Path, help="Normal variants directory")
+            source.add_argument(
+                "--replay-quantiles",
+                action="store_true",
+                help="Reuse the two recorded normal quantiles after checking Stage A weights",
+            )
             cmd.add_argument("--smoke", action="store_true")
     args = vars(parser.parse_args())
     op = args.pop("action")

@@ -20,6 +20,7 @@ from core.geometry.normal_residual_chart import (
     estimate_oriented_normals,
     graph_event_support_from_distance,
 )
+from nova.protocol import class_streams
 from core.synthesis.carriers import CLASSES, _load_carriers
 
 
@@ -267,7 +268,7 @@ def main() -> None:
         parser.error("validation centers must be between zero and centers per source")
     rows = [
         _class_bank(args, class_name, class_index)
-        for class_index, class_name in enumerate(args.classes)
+        for class_index, class_name in zip(class_streams(args.classes), args.classes, strict=True)
     ]
     _write_json(
         args.output_root / "manifest.json",

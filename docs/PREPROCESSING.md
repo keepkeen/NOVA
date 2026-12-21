@@ -119,6 +119,17 @@ bundled. The ASN pose-estimation source has been recovered and included, but a
 fresh full-dataset registration has not been compared against every original
 transform. Consequently, the package does not claim to align new scans exactly
 as the historical run did, nor to reproduce all paper results from a fresh raw
-download. The decision not to add historical Real3D training clipping means
-strict replay checks can reject original clipped training objects; only the
-three named unambiguous probes above are verified, not all48 training objects.
+download.
+
+The original Real3D-AD training records specify symmetric clipping after
+normalization. Export with `clean_transform` to preserve this bound. In an audit
+of 48 training clouds, seven required clipping to recover the archived rows.
+ASN training uses no clipping. Always check the output coordinate hash.
+
+For Real3D-AD test rows with original text labels, set `gt_mapping` to
+`real3d_raw`, `gt_delimiter` to JSON null, and supply `point_mask_sha256` for
+the complete dense mask. Set `gt_subset` for the recorded subset projections.
+This mode first matches raw coordinates at 1e-5 resolution, retaining duplicate
+rows in file order. For subsets or incomplete matches it projects onto the first
+matching row and uses a bounded nearest neighbor for unmatched coordinates.
+Check the dense mask digest before subsampling. Clipped coordinates can coincide.

@@ -128,3 +128,75 @@ def test_mixed_normal_paths_are_deduplicated(tmp_path):
         "a_aligned_norm.ply",
         "b_aligned_norm.ply",
     ]
+
+
+def test_real_training_clip_is_applied_after_normalization():
+    t = transform()
+    record = {
+        "step1_center_only": {"center0": t["center0"]},
+        "step2_alignment": {"align_T": t["align_T"]},
+        "step3_class_normalization": {"norm_center": t["norm_center"], "norm_scale": [2]},
+        "clip_stats": {"bounds": {"lower": -0.999999, "upper": 0.999999}},
+    }
+    clean = clean_transform(record)
+    assert clean_transform(clean) == clean
+    x = np.array([[5, 4, 4], [1, 2, 3]], dtype=np.float32)
+    y = replay_transform(x, t)
+    assert abs(y).max() > 1
+    np.testing.assert_array_equal(replay_transform(x, clean), np.clip(y, -0.999999, 0.999999))
+    record["clip_stats"]["bounds"]["lower"] = -0.9
+    with pytest.raises(ValueError):
+        clean_transform(record)
+
+
+def test_real_dense_duplicate_rows_and_reordered_labels():
+    from nova.preprocess import real3d_point_mask
+
+    x = np.array([[1, 2, 3], [0, 0, 0], [1, 2, 3]], dtype=np.float32)
+    gt = x[[1, 0, 2]]
+    np.testing.assert_array_equal(real3d_point_mask(x, gt, [0, 1, 1]), [1, 0, 1])
+    np.testing.assert_array_equal(real3d_point_mask(x, gt, [1, 0, 1]), [0, 1, 1])
+    np.testing.assert_array_equal(real3d_point_mask(x, gt, [1, 0, 1], subset=True), [1, 1, 0])
+
+
+def test_real_sparse_nearest_fallback_is_bounded():
+    from nova.preprocess import real3d_point_mask
+
+    x = [[0, 0, 0], [1, 1, 1], [2, 2, 2]]
+    gt = [[0.000007, 0, 0], [1.001, 1, 1]]
+    np.testing.assert_array_equal(real3d_point_mask(x, gt, [1, 1]), [1, 0, 0])
+
+
+def test_real_extra_column_keeps_column_four_and_mask_checksum(tmp_path):
+    from nova.preprocess import mask_digest
+
+    raw = np.random.default_rng(5).normal(size=(16, 3)).astype(np.float32)
+    ids = np.arange(16)
+    labels = ids % 2
+    np.save(tmp_path / "raw.npy", raw)
+    np.save(tmp_path / "fps.npy", ids)
+    np.savetxt(tmp_path / "gt.txt", np.column_stack((raw, labels, 1 - labels)))
+    (tmp_path / "transform.json").write_text(json.dumps(transform()))
+    row = dict(
+        class_name="diamond",
+        split="test",
+        stem="390_bulge_cut",
+        source="raw.npy",
+        transform="transform.json",
+        fps_indices="fps.npy",
+        gt_xyz_labels="gt.txt",
+        gt_delimiter=None,
+        object_label=1,
+        gt_mapping="real3d_raw",
+        source_xyz_sha256=xyz_digest(raw),
+        fps_sha256=index_digest(ids),
+        processed_xyz_sha256=xyz_digest(replay_transform(raw, transform())),
+        point_mask_sha256=mask_digest(labels),
+    )
+    manifest = tmp_path / "input.json"
+    manifest.write_text(json.dumps({"samples": [row]}))
+    run(manifest, tmp_path, tmp_path / "ok", ["diamond"], num_points=16)
+    row["point_mask_sha256"] = mask_digest(1 - labels)
+    manifest.write_text(json.dumps({"samples": [row]}))
+    with pytest.raises(ValueError, match="mask checksum"):
+        run(manifest, tmp_path, tmp_path / "bad", ["diamond"], num_points=16)

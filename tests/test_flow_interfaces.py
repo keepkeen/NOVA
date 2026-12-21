@@ -62,7 +62,7 @@ def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
         normal_neighbours=24,
         graph_neighbours=16,
         support_points=32,
-        centers_per_source=4,
+        centers_per_source=8,
         targets_per_source=3,
         heldout_carrier_index=3,
         split_mode="center",
@@ -109,7 +109,7 @@ def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
             "--batch-size",
             "8",
             "--validation-contexts-per-source",
-            "1",
+            "3",
             "--device",
             "cpu",
         ],
@@ -124,3 +124,17 @@ def test_recovered_bank_output_can_feed_consensus(tmp_path, monkeypatch):
         assert z["clean_xyz"].shape == (64, 16384, 3)
         assert np.isfinite(z["soft_broad_displacement"]).all()
         assert (np.linalg.norm(z["soft_broad_displacement"], axis=-1).sum(-1) > 0).all()
+    args.output_root = tmp_path / "main_only"
+    synth._materialize_class(args, "ashtray0", 0, None, {}, torch.device("cpu"))
+    with (
+        np.load(tmp_path / "panel" / "ashtray0" / "samples.npz") as original,
+        np.load(args.output_root / "ashtray0" / "samples.npz") as main,
+    ):
+        assert set(main.files) == {
+            "clean_xyz",
+            "support_indices",
+            "soft_broad_target",
+            "soft_broad_displacement",
+        }
+        for key in main.files:
+            np.testing.assert_array_equal(main[key], original[key])

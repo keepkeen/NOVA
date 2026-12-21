@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cache compact analytic-LOO features for Single/Soft count experiments."""
+"""Cache compact leave-one-out features for Single/Soft count experiments."""
 
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from numpy.lib.format import open_memmap
 
 from core.detection.anomaly_evidence_branch import (
     rich_leave_one_reference_out_feature,
+    rich_frozen_feature,
 )
 from core.training.features import (
     _reference_cross,
@@ -30,10 +31,25 @@ def _write_json(path: Path, payload: dict[str, object]) -> None:
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
 
-def _feature(base, batch: dict[str, torch.Tensor]) -> np.ndarray:
+def _expand_masks(batch):
+    valid = batch["reference_valid"]
+    if tuple(valid.shape) != (1, 1, 4) or not valid.all():
+        raise ValueError("expected one query with four available references")
+    result = dict(batch)
+    for k in ("query_roles", "query_local_index", "cross_reference_index"):
+        result[k] = batch[k].repeat(1, 4, *([1] * (batch[k].ndim - 2)))
+    result["reference_valid"] = (~torch.eye(4, device=valid.device, dtype=torch.bool))[None]
+    return result
+
+
+def _feature(base, batch: dict[str, torch.Tensor], explicit=False) -> np.ndarray:
     with torch.inference_mode():
-        output = base.forward_evidence_features(**batch)
-        value = rich_leave_one_reference_out_feature(output, include_displacement=False)[0, 0]
+        if explicit:
+            output = base.forward_evidence_features(**_expand_masks(batch))
+            value = rich_frozen_feature(output, roles=1, include_displacement=False)[0, 0]
+        else:
+            output = base.forward_evidence_features(**batch)
+            value = rich_leave_one_reference_out_feature(output, include_displacement=False)[0, 0]
     if value.shape[-1] != 233 or not bool(torch.isfinite(value).all()):
         raise RuntimeError("invalid analytic-LOO feature")
     limit = torch.finfo(torch.float16).max
@@ -61,6 +77,7 @@ def _cache_null(
     arm: str,
     output_root: Path,
     device: torch.device,
+    explicit=False,
 ) -> None:
     for class_name in classes:
         output = output_root / "loo_null" / class_name
@@ -68,6 +85,8 @@ def _cache_null(
         if manifest_path.is_file():
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
             if manifest.get("status") == "COMPLETE":
+                if manifest.get("explicit_loo", False) != explicit:
+                    raise ValueError("LOO mode mismatch; use a new cache directory")
                 print(f"[loo-null] class={class_name} REUSE", flush=True)
                 continue
         cell = ClassData(pool_root, panel_root, class_name, arm)
@@ -93,7 +112,7 @@ def _cache_null(
                 excluded_reference=None,
                 device=device,
             )
-            clean[query_index] = _feature(base, batch)
+            clean[query_index] = _feature(base, batch, explicit)
         for scan_index, query in enumerate(cell.scan):
             batch = _single_query_batch(
                 cell,
@@ -103,7 +122,7 @@ def _cache_null(
                 excluded_reference=None,
                 device=device,
             )
-            scan[scan_index] = _feature(base, batch)
+            scan[scan_index] = _feature(base, batch, explicit)
         clean.flush()
         scan.flush()
         _store_stats(output, "clean", np.asarray(clean))
@@ -118,7 +137,10 @@ def _cache_null(
                 "scan_hard": len(cell.scan),
                 "points": len(cell.references[0]),
                 "feature_dim": 233,
-                "reference_protocol": "all_R_explicit_(R-1)-of-R_masks_analytically_averaged",
+                "explicit_loo": explicit,
+                "reference_protocol": "four_explicit_masks"
+                if explicit
+                else "all_R_explicit_(R-1)-of-R_masks_analytically_averaged",
             },
         )
         print(f"[loo-null] class={class_name} COMPLETE", flush=True)
@@ -137,12 +159,15 @@ def _cache_arm(
     arm: str,
     output_root: Path,
     device: torch.device,
+    explicit=False,
 ) -> None:
     output = output_root / "loo_arms" / arm
     manifest_path = output / "manifest.json"
     if manifest_path.is_file():
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         if manifest.get("status") == "COMPLETE":
+            if manifest.get("explicit_loo", False) != explicit:
+                raise ValueError("LOO mode mismatch; use a new cache directory")
             print(f"[loo-arm] arm={arm} REUSE", flush=True)
             return
     schedules = [
@@ -185,7 +210,7 @@ def _cache_arm(
             anomaly_batch = {
                 name: value[:, :1] if name in query_keys else value for name, value in batch.items()
             }
-            feature[row] = _feature(base, _all_valid_batch(anomaly_batch))
+            feature[row] = _feature(base, _all_valid_batch(anomaly_batch), explicit)
             target[row] = torch.expm1(magnitude[0]).cpu().numpy()
             metadata["class_index"][row] = class_index
             metadata["carrier_index"][row] = int(cell.carrier_index[sample_index])
@@ -212,6 +237,7 @@ def _cache_arm(
             "rows": rows,
             "points": points,
             "feature_dim": 233,
+            "explicit_loo": explicit,
             "samples_per_class": schedules,
         },
     )
@@ -228,7 +254,9 @@ def main() -> None:
     parser.add_argument("--skip-null", action="store_true")
     parser.add_argument("--null-only", action="store_true")
     parser.add_argument("--device", default="cuda")
+    parser.add_argument("--explicit-loo", action="store_true")
     args = parser.parse_args()
+    explicit = args.explicit_loo
     classes = (
         args.classes
         or json.loads((args.panel_root / "manifest.json").read_text(encoding="utf-8"))["classes"]
@@ -244,6 +272,7 @@ def main() -> None:
             classes=classes,
             arm=str(args.arms[0]),
             output_root=args.output_root,
+            explicit=explicit,
             device=device,
         )
     if not args.null_only:
@@ -255,6 +284,7 @@ def main() -> None:
                 classes=classes,
                 arm=str(arm),
                 output_root=args.output_root,
+                explicit=explicit,
                 device=device,
             )
     _write_json(
@@ -265,7 +295,10 @@ def main() -> None:
             "classes": classes,
             "arms": [str(value) for value in args.arms],
             "feature_dim": 233,
-            "reference_contract": "all_current_train_normals_analytic_LOO",
+            "explicit_loo": explicit,
+            "reference_contract": "all_current_train_normals_explicit_LOO"
+            if explicit
+            else "all_current_train_normals_analytic_LOO",
         },
     )
 

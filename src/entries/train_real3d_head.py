@@ -525,6 +525,8 @@ def main() -> None:
                     str(cache["kind"]),
                     "rich" if args.feature_contract == "full" else "rich_nodisp",
                 )
+                if cache["kind"] == "loo_memmap" and cache["manifest"].get("explicit_loo", False):
+                    feature_name = "rich_explicit_loo_nodisp"
                 selection_token = "" if selection is None else f"__{str(args.selection_name)}"
                 name = f"{arm}__{feature_name}{selection_token}__count{count}__scan__seed{seed}"
                 endpoint = _train(

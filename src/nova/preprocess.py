@@ -27,6 +27,7 @@ def mask_digest(mask):
 
 def clean_transform(record):
     """Whitelist numerical fields, never copy private paths or free-form metadata."""
+    clip = record.get("clip_stats", {})
     if "step1_center_only" in record:
         record = {
             "center0": record["step1_center_only"]["center0"],
@@ -41,7 +42,14 @@ def clean_transform(record):
     if "input_norm_center" in record or "input_norm_scale" in record:
         for k in ("input_norm_center", "input_norm_scale"):
             result[k] = np.asarray(record[k], dtype=np.float64).tolist()
-        result["clip_stats"] = {"clip_bound": float(record["clip_stats"]["clip_bound"])}
+        result["clip_stats"] = {"clip_bound": float(clip["clip_bound"])}
+    elif "bounds" in clip:
+        lower, upper = (float(clip["bounds"][k]) for k in ("lower", "upper"))
+        if lower != -upper:
+            raise ValueError("expected symmetric training clip bounds")
+        result["clip_stats"] = {"clip_bound": upper}
+    elif "clip_bound" in clip:
+        result["clip_stats"] = {"clip_bound": float(clip["clip_bound"])}
     replay_transform(np.zeros((1, 3), dtype=np.float32), result)
     return result
 
@@ -95,7 +103,13 @@ def replay_transform(xyz, transform):
         if not 0 < bound <= 1:
             raise ValueError("invalid recorded clipping bound")
         return np.clip(current, -bound, bound).astype(np.float32)
-    return ((aligned - norm[None, :]) / scale).astype(np.float32)
+    current = ((aligned - norm[None, :]) / scale).astype(np.float32)
+    if "clip_stats" in transform:
+        bound = float(transform["clip_stats"]["clip_bound"])
+        if not 0 < bound <= 1:
+            raise ValueError("invalid recorded training clip bound")
+        return np.clip(current, -bound, bound)
+    return current
 
 
 def point_mask(points, gt_points, gt_labels, tolerance=1e-5):
@@ -155,10 +169,11 @@ def load_xyz(path):
     return validate_xyz(load_point_cloud(path))
 
 
-def run(manifest_path, data_root, output, classes, num_points=16384):
+def run(manifest_path, data_root, output, classes, num_points=16384, *, assets_root=None):
     manifest = json.loads(Path(manifest_path).read_text())
     rows = manifest["samples"]
     root = Path(data_root)
+    assets = Path(assets_root) if assets_root is not None else root
     output = Path(output)
     if output.exists():
         raise FileExistsError("use a new output directory")
@@ -182,14 +197,14 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
             raise ValueError("duplicate sample identity")
         seen.add(key)
         for field in ("source", "transform", "fps_indices"):
-            resolve(root, row[field])
+            resolve(root if field == "source" else assets, row[field])
     output.mkdir(parents=True)
     for row in rows:
         cls, split, stem = row["class_name"], row["split"], row["stem"]
         raw = load_xyz(resolve(root, row["source"]))
         if xyz_digest(raw) != row["source_xyz_sha256"]:
             raise ValueError("source coordinates/row order changed")
-        path = resolve(root, row["transform"])
+        path = resolve(assets, row["transform"])
         if path.suffix == ".json":
             transform = json.loads(path.read_text())
         else:
@@ -200,7 +215,7 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
         if xyz_digest(points) != row["processed_xyz_sha256"]:
             raise ValueError("saved transform does not reproduce expected coordinates")
         index = check_indices(
-            np.load(resolve(root, row["fps_indices"]), allow_pickle=False), len(raw), num_points
+            np.load(resolve(assets, row["fps_indices"]), allow_pickle=False), len(raw), num_points
         )
         if index_digest(index) != row["fps_sha256"]:
             raise ValueError("frozen FPS indices/order changed")
@@ -218,13 +233,29 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
             gt = np.loadtxt(
                 resolve(root, row["gt_xyz_labels"]), delimiter=row.get("gt_delimiter", ","), ndmin=2
             )
-            if gt.shape[1] != 4:
+            method = row.get("gt_mapping", "aligned")
+            # One Real3D-AD file has a fifth field. The original reader takes
+            # XYZ and column four. The full binary mask digest is checked below.
+            if gt.shape[1] != 4 and not (method == "real3d_raw" and gt.shape[1] == 5):
                 raise ValueError("GT must contain x,y,z,label")
-            mask = point_mask(points, replay_transform(gt[:, :3], transform), gt[:, 3])
+            if method == "real3d_raw":
+                mask = real3d_point_mask(
+                    raw, gt[:, :3], gt[:, 3], subset=row.get("gt_subset", False)
+                )
+                if mask_digest(mask) != row["point_mask_sha256"]:
+                    raise ValueError("Real3D dense mask checksum mismatch")
+            elif method == "asn_raw":
+                mask = point_mask(raw, gt[:, :3], gt[:, 3])
+            elif method == "aligned":
+                mask = point_mask(points, replay_transform(gt[:, :3], transform), gt[:, 3])
+            else:
+                raise ValueError("unknown GT mapping")
         elif label == 0:
             mask = np.zeros(len(raw), dtype=np.uint8)
         else:
             raise ValueError("anomalous test sample requires point GT")
+        if "point_mask_sha256" in row and mask_digest(mask) != row["point_mask_sha256"]:
+            raise ValueError("dense mask checksum mismatch")
         if bool(np.any(mask)) != bool(label):
             raise ValueError("object/point label inconsistency")
         from plyfile import PlyData, PlyElement
@@ -290,3 +321,40 @@ def run(manifest_path, data_root, output, classes, num_points=16384):
             indent=2,
         )
     )
+
+
+def real3d_point_mask(points, gt_points, gt_labels, *, subset=False, tolerance=1e-5):
+    """Replay the original dense reorder and sparse projection on raw Real3D rows."""
+    points = validate_xyz(points)
+    gt_points = validate_xyz(gt_points)
+    labels = np.asarray(gt_labels).reshape(-1)
+    if len(labels) != len(gt_points) or not np.isin(labels, [0, 1]).all():
+        raise ValueError("invalid GT labels")
+    if not np.isfinite(tolerance) or tolerance <= 0:
+        raise ValueError("invalid tolerance")
+
+    def keys(xyz):
+        cells = np.rint(xyz.astype(np.float64) / tolerance).astype(np.int64)
+        return np.ascontiguousarray(cells).view("V24").reshape(-1)
+
+    a, b = keys(points), keys(gt_points)
+    order = np.argsort(a, kind="stable")
+    result = np.zeros(len(points), dtype=np.uint8)
+    if not subset and len(a) == len(b):
+        gt_order = np.argsort(b, kind="stable")
+        if np.array_equal(a[order], b[gt_order]):
+            result[order] = labels[gt_order]
+            return result
+
+    # Projection uses the first matching PCD row, then a bounded nearest neighbor.
+    indices = order[np.minimum(np.searchsorted(a[order], b), len(a) - 1)]
+    missing = a[indices] != b
+    if missing.any():
+        indices[missing] = cKDTree(points).query(
+            gt_points[missing], k=1, distance_upper_bound=tolerance
+        )[1]
+    # Preserve file order for collisions. The last assignment wins.
+    rows, rev = np.unique(indices[::-1], return_index=True)
+    valid = rows < len(points)
+    result[rows[valid]] = labels[::-1][rev[valid]]
+    return result

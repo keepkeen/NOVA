@@ -14,8 +14,8 @@ official raw downloads using a single command.
 | Anomaly-ShapeNet original 40 training/evaluation results | included as saved per-category records |
 | Official datasets | obtain separately under original terms |
 | Aligned coordinates, frozen FPS sidecars, reference banks | required, not bundled |
-| Application of saved pose/normalization | included; three real-file probes match exactly |
-| Full transform/FPS/checksum replay manifests | not yet bundled or full-dataset verified |
+| Application of saved pose/normalization | verified on all 208 training and 2,518 test clouds with recorded transforms |
+| Full transform/FPS/checksum replay manifests | verified locally, separate bundles pending release |
 | ASN registration estimator | archived source recovered and included; guarded 40-class entry |
 | Historical registration environment / full pose equality | not yet independently verified |
 | Normal and head checkpoints | not bundled |
@@ -23,9 +23,9 @@ official raw downloads using a single command.
 | Residual chart / boundary pretrained assets | not bundled |
 | Fresh normal-model initialization | architecture JSON included, no old learned weights required |
 | Current prepared-query evaluator | included; shared point map/object maximum |
-| Historical Real3D scan-generation ancestry | incompletely recovered |
+| Historical Real3D scan-generation ancestry | 1,536 training rows reconstructed with frozen indices and jitter states; fresh calibration variants |
 | ASN alignment invocation | portable equivalent included; original server paths removed |
-| Fresh full-dataset GPU replay of this package | not performed |
+| GPU replay with recorded inputs | ASN40 matched on the original software stack; full clean-install verification pending |
 | Complete external-detector reproductions | outside this snapshot |
 
 ### Why the source names remain recognizable
@@ -57,8 +57,8 @@ See [PREPROCESSING.md](PREPROCESSING.md) for exact saved-transform replay instea
 of replacing missing registration with a new algorithm.
 For fresh ASN registration see [ASN_ALIGNMENT.md](ASN_ALIGNMENT.md). Original
 saved transform/FPS assets remain required for strict archived-coordinate replay.
-Real3D training clipping is intentionally not added to the replay path; affected
-historical objects cannot be claimed as exact matches (hash checks stay enabled).
+Real3D training replay preserves the symmetric clipping bound in the original
+per-sample records. Use the recorded coordinate hashes to verify row order.
 
 ### Reporting limits
 

@@ -80,3 +80,27 @@ loads the original scorer and data adapters from `--upstream-code-root`.
 Those external modules include `core.generative.point_scorer`,
 `core.minimal.observables` and `entries.train_eval_real3d_synthesis_quality`.
 They are not included in this repository. The CLI help check does not load these assets.
+
+### Reference neighborhoods and scan seeds
+
+Run `prepare` before `fit-normal`. Each class now includes
+`references/cross.npy` with axes (query reference, target reference, point,
+neighbor). The four nearest neighbors include within-reference entries.
+The model masks the query reference during leave-one-out training.
+
+A full ASN40 preparation with `asn_aligned_v2_frozen` preserves the category
+random streams assigned before filtering the original pool. Only the 40 selected
+classes supply data. Each class manifest records the scan seed and stream index.
+This index affects synthetic scan generation and does not change training order.
+
+To generate only the main arm from a prepared ASN40 pool and residual bank:
+
+```bash
+python -m nova run synthesize -- --main-only --pool-root artifacts/pool \
+  --bank-root artifacts/bank --output-root artifacts/main_panel --device cuda
+```
+
+The main arm uses the fixed four-dimensional residual decomposition with ridge
+0.001. Amplitude calibration uses the training contexts of the spatially
+disjoint split. The learned chart is only needed to generate the interpolation
+ablation. Select either `--main-only` or `--chart-checkpoint FILE`. ASN retains the 64-row schedule for nested count experiments. Real3D-AD uses the historical 32-row subset order. The main training recipe uses 32 pairs per class. See [recorded replay](REPLAY.md).

@@ -74,6 +74,10 @@ def run(
         for cls in classes:
             refs = np.load(pool / cls / "references/xyz.npy", allow_pickle=False)
             local = np.stack([cKDTree(p).query(p, k=16, workers=1)[1] for p in refs])
+            if dataset == "real3d":
+                frame = _real_frame(
+                    processed, pool / cls / "references", cls, provenance["samples"], refs
+                )
             reference_batch = (
                 reference_graph._prepare_references(refs, dev) if dataset == "real3d" else None
             )
@@ -117,6 +121,7 @@ def run(
                     )
                     points, _ = scored[selected_arm]
                 else:
+                    query = frame.transform_points(query)
                     scored = real._score_query(
                         base=base,
                         heads=heads,
@@ -170,3 +175,34 @@ def run(
     with out.open("x") as stream:
         json.dump(result, stream, indent=2)
     return result
+
+
+def _real_frame(processed, reference_root, cls, samples, refs):
+    """Rebuild the training frame from ordered raw-replay references only."""
+    from core.detection.flow_canonical_offset_repair import build_reference_patch_frame
+    from core.detection.io import load_point_cloud
+    from .preprocess import check_indices, index_digest
+
+    ids = json.loads((reference_root / "manifest.json").read_text())["reference_ids"]
+    train = {
+        row["stem"] + "_aligned": row
+        for row in samples
+        if row["class_name"] == cls and row["split"] == "train"
+    }
+    if len(ids) != 4 or len(train) != 4 or set(ids) != set(train):
+        raise ValueError(f"{cls}: expected the four recorded training references")
+    raw = []
+    for name in ids:
+        row = train[name]
+        path = processed / "aligned" / cls / "train" / f"{name}_norm.ply"
+        xyz = load_point_cloud(path)
+        fps = processed / "fps" / cls / "train" / f"{name}.fps_{refs.shape[1]}.npy"
+        idx = check_indices(np.load(fps, allow_pickle=False), len(xyz), refs.shape[1])
+        if xyz_digest(xyz) != row["processed_xyz_sha256"] or index_digest(idx) != row["fps_sha256"]:
+            raise ValueError(f"{cls}: reference coordinates or sampling changed")
+        raw.append(xyz[idx])
+    center = np.mean(np.stack([x.mean(axis=0) for x in raw]), axis=0).astype(np.float32)
+    frame = build_reference_patch_frame(center, np.stack(raw), reference_object_center=center)
+    if not np.array_equal(np.stack([frame.transform_points(x) for x in raw]), refs):
+        raise ValueError(f"{cls}: reference frame differs from the training pool")
+    return frame

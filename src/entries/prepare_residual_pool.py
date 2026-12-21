@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 import numpy as np
+from nova.protocol import class_streams
 from scipy.spatial import cKDTree
 
 from core.detection.dataset import deterministic_fps_indices
@@ -220,6 +221,21 @@ def _local_index(points: np.ndarray, *, workers: int) -> np.ndarray:
     )
 
 
+def _reference_cross(references: np.ndarray, workers: int) -> np.ndarray:
+    """Include the diagonal. Training masks the query's own reference later."""
+    if references.shape[1] > 65536 or references.shape[1] < 4:
+        raise ValueError("expected 4 to 65536 points per reference")
+    trees = [cKDTree(ref) for ref in references]
+    return np.stack(
+        [
+            np.stack(
+                [tree.query(query, k=4, workers=workers)[1].astype(np.uint16) for tree in trees]
+            )
+            for query in references
+        ]
+    )
+
+
 def _write_class(
     *,
     aligned_root: Path,
@@ -290,6 +306,7 @@ def _write_class(
 
     reference_root = target / "references"
     reference_root.mkdir(parents=True, exist_ok=True)
+    np.save(reference_root / "cross.npy", _reference_cross(references, query_workers))
     np.save(reference_root / "xyz.npy", references.astype(np.float32, copy=False))
     np.save(
         reference_root / "local.npy",
@@ -317,6 +334,8 @@ def _write_class(
         "scan_hard_count": int(scan_count),
         "normal_constraint_count": reference_count,
         "reference_fps_contract": fps_contract,
+        "scan_class_index": class_index,
+        "scan_seed": seed,
         "scan_source": "fresh_current_full_resolution_normals",
         "scan_variants": list(SCAN_VARIANTS),
         "old_synthetic_anomaly_loaded": False,
@@ -373,6 +392,7 @@ def main() -> None:
             if path.is_dir() and (path / "train").is_dir()
         )
     )
+    scan_ids = class_streams(classes, args.class_index_offset, args.fps_contract)
     if args.finalize_only:
         manifests = [
             json.loads(
@@ -387,7 +407,7 @@ def main() -> None:
                 reference_pool_root=args.reference_pool_root,
                 output_root=args.output_root,
                 class_name=class_name,
-                class_index=int(args.class_index_offset) + class_index,
+                class_index=scan_ids[class_index],
                 seed=int(args.seed),
                 scan_count=int(args.scan_count),
                 fps_contract=str(args.fps_contract),

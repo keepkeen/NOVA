@@ -102,16 +102,13 @@ and authoritative FPS indices. For existing experiments these assets must be
 matched to the exact archived point order; do not attach old FPS indiscriminately
 to independently recomputed alignment outputs.
 
-Full original transform/FPS asset bundles are still separate from this source
-release. The recovered code removes the missing-source obstacle; it does not by
-itself establish complete raw-data-to-paper reproduction.
+To reproduce the paper’s coordinate system, use the recorded transforms and
+sampling order from [replay-v1](https://github.com/keepkeen/NOVA/releases/tag/replay-v1)
+via the [replay workflow](REPLAY.md).
 
-## Anonymity
+## Sharing registration records
 
-The submitted source and launch instructions contain no original account names,
-machine addresses or absolute home-directory paths. The old server-specific shell
-launcher is deliberately not shipped. Like the original implementation, locally
-generated NPZ/JSON logs can contain the running user's filesystem paths. Do not
+Locally generated NPZ/JSON logs can contain filesystem paths. Do not
 upload those raw logs or NPZ metadata to a public repository. Use
 `scripts/export_saved_transform.py` to export only numerical transform fields,
 and audit any separately released artifacts before publication.

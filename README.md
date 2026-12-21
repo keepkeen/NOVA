@@ -40,11 +40,12 @@ This checks the saved category and seed records and writes ten CSVs, including [
 ```bash
 python3.10 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev]' 'numpy==1.26.4'
 python -m nova stages
 python -m pytest -q
 ```
 
+The CPU example pins NumPy 1.26.4 to avoid macOS matrix multiplication warnings.
 For a small CPU example of paired training, calibration and evaluation, run `python -m pytest -q tests/test_scratch_integration.py`. The test uses a diagnostic fixture. For PCD input, install `python -m pip install -e '.[data]'`. On macOS, run Open3D preprocessing separately from PyTorch. Raw Anomaly-ShapeNet registration also requires [TEASER++](docs/ASN_ALIGNMENT.md).
 
 ## Reproducing the experiments

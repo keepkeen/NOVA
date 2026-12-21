@@ -16,6 +16,7 @@ EXCLUDED = {
     "__pycache__",
     ".pytest_cache",
     "outputs",
+    "artifacts",  # Local replay downloads are verified by nova.reproduce.
     "build",
     "dist",
 }

@@ -95,9 +95,9 @@ changing checkpoint formats or scientific defaults.
   to official point labels. A freshly sampled or reordered point set is not an
   interchangeable input to an old checkpoint's recorded metrics.
 
-Do not fill absent artifacts with dummy checkpoints or random model weights and
-claim the resulting run reproduces the manuscript. Publish assets only after
-checking their licenses, metadata, checksums and public download access.
+The [release archives](https://github.com/keepkeen/NOVA/releases/tag/replay-v1)
+contain numerical replay records only. The runner verifies the downloaded
+files against fixed SHA-256 digests before processing any clouds.
 See [PREPROCESSING.md](PREPROCESSING.md) for exact saved-transform replay instead
 of replacing missing registration with a new algorithm.
 For fresh ASN registration see [ASN_ALIGNMENT.md](ASN_ALIGNMENT.md). Original

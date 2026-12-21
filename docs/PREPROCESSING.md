@@ -106,20 +106,14 @@ checkpoint/pool lineage and the full protocol still need a separate audit.
 
 ## Verification and remaining coverage
 
-Three real-file probes reproduce archived coordinates exactly in the tested CPU
-environment: an Anomaly-ShapeNet training object (44,766 points), a Real3D-AD
-training object (383,913 points), and a Real3D-AD test object (182,495 points).
-Each has maximum absolute coordinate difference zero. These are representative
-checks, **not a full-dataset assertion**. The numerical Real3D-AD training records
-cover 48 objects in 12 categories, but the entire collection has not yet been
-replayed and verified by this release.
+The recorded transforms reproduced all 208 training and 2,518 test point
+clouds in the local audit. We checked the full-resolution test masks and
+frozen sampling order against their recorded hashes. See [replay commands](REPLAY.md)
+for the separate numerical bundles required to repeat this check.
 
-Complete redistributable per-sample transform/FPS/checksum manifests are not yet
-bundled. The ASN pose-estimation source has been recovered and included, but a
-fresh full-dataset registration has not been compared against every original
-transform. Consequently, the package does not claim to align new scans exactly
-as the historical run did, nor to reproduce all paper results from a fresh raw
-download.
+Pose estimation is a separate step. Re-estimating the training poses selected
+different reference objects for 28 of the 40 Anomaly-ShapeNet categories.
+Use the recorded poses to compare detection results in the paper's coordinate system.
 
 The original Real3D-AD training records specify symmetric clipping after
 normalization. Export with `clean_transform` to preserve this bound. In an audit

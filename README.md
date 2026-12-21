@@ -66,7 +66,15 @@ Start with [the 13 CLI stages](src/nova/cli.py). Each stage has one [entry point
 | Train the paired scoring head and evaluate | [Commands](docs/USAGE.md) | [Detector](src/core/detection/) · [Scoring](src/nova/scoring.py) |
 | Compare runs across datasets and seeds | [Protocol](docs/PROTOCOL.md) | [Configurations](configs/) · [Saved metrics](results/) |
 
-The release includes the NOVA implementation, experiment entry points, CPU tests and saved metrics. Full benchmark runs require the official datasets, aligned inputs, reference banks and frozen sampling indices. Pretrained weights and complete per-object preprocessing records are not distributed here. See [available assets](docs/REPRODUCIBILITY.md) and [validation scope](docs/VALIDATION.md) before reproducing a run.
+For commands from raw point clouds through evaluation, see [Recorded-input replay](docs/REPLAY.md).
+The source checkout includes the training and evaluation code, tests and paper metrics.
+The official datasets and separate pose and sampling bundles are required for exact input replay.
+The bundles are pending release.
+
+A three-seed run with fresh weights matched the Anomaly-ShapeNet 40-category
+results using recorded poses and sampling. On Real3D-AD, the run with regenerated
+calibration variants reached 50.76% point AP versus 52.18% in the paper.
+See [validation results and limitations](docs/REPRODUCIBILITY.md).
 
 See the [module migration guide](docs/MIGRATION.md) for the mapping from earlier filenames.
 

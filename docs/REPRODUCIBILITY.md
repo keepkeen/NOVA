@@ -1,8 +1,29 @@
 # Reproducibility status and remaining assets
 
-This source snapshot is organized for inspection and component testing. It is
-not a claim that every historical artifact can already be regenerated from the
-official raw downloads using a single command.
+## Benchmark checks
+
+We trained the normal model and scoring heads from scratch on an A100 using
+recorded transforms and point indices. Each row averages the same 32-pair setting
+over three head seeds. We first average over categories within each seed.
+
+| Dataset | Run | Object AUROC | Object AP | Point AUROC | Point AP |
+|---|---|---:|---:|---:|---:|
+| Anomaly-ShapeNet (40) | Paper | 0.9637 | 0.9800 | 0.9716 | 0.7682 |
+| Anomaly-ShapeNet (40) | Replay | 0.9637 | 0.9800 | 0.9716 | 0.7682 |
+| Real3D-AD (12) | Paper | 0.9128 | 0.8959 | 0.9599 | 0.5218 |
+| Real3D-AD (12) | Replay | 0.9081 | 0.8941 | 0.9587 | 0.5076 |
+
+On Anomaly-ShapeNet all 480 category, seed and metric comparisons agreed within
+floating-point precision. Real3D-AD used regenerated calibration variants because
+the original calibration inputs were incomplete. Its synthetic displacements
+also showed small numerical differences. The contribution of each change to the
+1.42 percentage point gap in point AP remains under investigation.
+
+These checks used the original training software environment. We separately
+verified coordinate and label replay in the locked Python 3.11 environment.
+See [the workflow](REPLAY.md) for commands and required assets.
+
+## Availability
 
 | Item | Status |
 |---|---|

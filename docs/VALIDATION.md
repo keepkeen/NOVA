@@ -1,5 +1,9 @@
 # Release validation
 
+See [benchmark replay results](REPRODUCIBILITY.md) for full training and evaluation.
+
+## Component checks
+
 The original implementation was installed into a fresh Python 3.10 environment. The following
 checks are component checks, not new full-dataset training or inference.
 
@@ -33,8 +37,7 @@ training/evaluation protocol. Run `python -m pytest` for the current test count.
   These do not establish a complete fresh TEASER alignment experiment.
   A fresh robust-center calculation on one real object differs from its saved
   center by up to 2.98e-8; exact replay therefore still uses recorded parameters.
-- Three archived real-data objects are checked independently against saved
-  coordinates; all match exactly. See PREPROCESSING.md for scope and point counts.
+- See [preprocessing](PREPROCESSING.md) for the dataset-wide coordinate and mask audit.
 - Source hashes, category partitions, syntax, forbidden artifacts, machine paths
   and common secret patterns are checked by `scripts/check_release.py`.
 
